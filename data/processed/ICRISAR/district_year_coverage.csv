@@ -1,0 +1,561 @@
+State Name,Dist Name,Start_Year,End_Year,Available_Years,Expected_Years,Missing_Years
+Andhra Pradesh,Anantapur,1990,2015,26,26,0
+Andhra Pradesh,Chittoor,1990,2015,26,26,0
+Andhra Pradesh,East Godavari,1990,2015,26,26,0
+Andhra Pradesh,Guntur,1990,2015,26,26,0
+Andhra Pradesh,Kadapa YSR,1990,2015,26,26,0
+Andhra Pradesh,Krishna,1990,2015,26,26,0
+Andhra Pradesh,Kurnool,1990,2015,26,26,0
+Andhra Pradesh,Prakasam,1990,2015,26,26,0
+Andhra Pradesh,S.P.S. Nellore,1990,2015,26,26,0
+Andhra Pradesh,Srikakulam,1990,2015,26,26,0
+Andhra Pradesh,Visakhapatnam,1990,2015,26,26,0
+Andhra Pradesh,Vizianagaram,1990,2015,26,26,0
+Andhra Pradesh,West Godavari,1990,2015,26,26,0
+Assam,Baksa,2005,2015,11,11,0
+Assam,Barpeta,1990,2015,26,26,0
+Assam,Bongaigaon,1990,2015,26,26,0
+Assam,Cachar,1990,2015,26,26,0
+Assam,Chirang,2005,2015,11,11,0
+Assam,Darrang,1990,2015,26,26,0
+Assam,Dhemaji,1990,2015,26,26,0
+Assam,Dhubri,1990,2015,26,26,0
+Assam,Dibrugarh,1990,2015,26,26,0
+Assam,Goalpara,1990,2015,26,26,0
+Assam,Golaghat,1990,2015,26,26,0
+Assam,Hailakandi,1990,2015,26,26,0
+Assam,Jorhat,1990,2015,26,26,0
+Assam,Kamrup,1990,2015,26,26,0
+Assam,Kamrup (Metro),2005,2015,10,11,1
+Assam,Karbi Anglong,1990,2015,26,26,0
+Assam,Karimganj,1990,2015,26,26,0
+Assam,Kokrajhar,1990,2015,26,26,0
+Assam,Lakhimpur,1990,2015,26,26,0
+Assam,Marigaon,1990,2015,26,26,0
+Assam,Nagaon,1990,2015,26,26,0
+Assam,Nalbari,1990,2015,26,26,0
+Assam,North Cachar Hil,1990,2015,26,26,0
+Assam,Sibsagar,1990,2015,26,26,0
+Assam,Sonitpur,1990,2015,26,26,0
+Assam,Tinsukia,1990,2015,26,26,0
+Assam,Udalguri,2005,2015,11,11,0
+Bihar,Araria,1990,2015,26,26,0
+Bihar,Arwal,2001,2015,15,15,0
+Bihar,Aurangabad,1990,2015,26,26,0
+Bihar,Banka,1992,2015,24,24,0
+Bihar,Begusarai,1990,2015,26,26,0
+Bihar,Bhabhua / Kaimur,1992,2015,24,24,0
+Bihar,Bhagalpur,1990,2015,26,26,0
+Bihar,Bhojpur,1990,2015,26,26,0
+Bihar,Buxar,1992,2015,24,24,0
+Bihar,Champaran (East),1990,2015,26,26,0
+Bihar,Champaran (West),1990,2015,26,26,0
+Bihar,Darbhanga,1990,2015,26,26,0
+Bihar,Gaya,1990,2015,26,26,0
+Bihar,Gopalganj,1990,2015,26,26,0
+Bihar,Jamui,1992,2015,24,24,0
+Bihar,Jehanabad,1990,2015,26,26,0
+Bihar,Katihar,1990,2015,26,26,0
+Bihar,Khagaria,1990,2015,26,26,0
+Bihar,Kishanganj,1990,2015,26,26,0
+Bihar,Lakhisarai,1995,2015,21,21,0
+Bihar,Madhepura,1990,2015,26,26,0
+Bihar,Madhubani,1990,2015,26,26,0
+Bihar,Mungair,1990,2015,26,26,0
+Bihar,Muzaffarpur,1990,2015,26,26,0
+Bihar,Nalanda,1990,2015,26,26,0
+Bihar,Nawada,1990,2015,26,26,0
+Bihar,Patna,1990,2015,26,26,0
+Bihar,Purnea,1990,2015,26,26,0
+Bihar,Rohtas,1990,2015,26,26,0
+Bihar,Saharsa,1990,2015,26,26,0
+Bihar,Samastipur,1990,2015,26,26,0
+Bihar,Saran,1990,2015,26,26,0
+Bihar,Sheikapura,1995,2015,21,21,0
+Bihar,Sheohar,1995,2015,21,21,0
+Bihar,Sitamarhi,1990,2015,26,26,0
+Bihar,Siwan,1990,2015,26,26,0
+Bihar,Supaul,1992,2015,24,24,0
+Bihar,Vaishali,1990,2015,26,26,0
+Chhattisgarh,Balod,2011,2015,5,5,0
+Chhattisgarh,Baloda Bazar,2011,2015,5,5,0
+Chhattisgarh,Balrampur,2011,2015,5,5,0
+Chhattisgarh,Bastar,1990,2015,26,26,0
+Chhattisgarh,Bemetra,2011,2015,5,5,0
+Chhattisgarh,Bijapur,2007,2015,9,9,0
+Chhattisgarh,Bilaspur,1990,2015,26,26,0
+Chhattisgarh,Dantewara,1998,2015,18,18,0
+Chhattisgarh,Dhamtari,1998,2015,18,18,0
+Chhattisgarh,Durg,1990,2015,26,26,0
+Chhattisgarh,Gariaband,2011,2015,5,5,0
+Chhattisgarh,Janjgir,1998,2015,18,18,0
+Chhattisgarh,Jashpur,1998,2015,18,18,0
+Chhattisgarh,Kanker,1998,2015,18,18,0
+Chhattisgarh,Kawardha,1998,2015,18,18,0
+Chhattisgarh,Kondagaon,2011,2015,5,5,0
+Chhattisgarh,Korba,1998,2015,18,18,0
+Chhattisgarh,Koriya,1998,2015,18,18,0
+Chhattisgarh,Mahasmund,1998,2015,18,18,0
+Chhattisgarh,Mungli,2011,2015,5,5,0
+Chhattisgarh,Narayanpur,2007,2015,9,9,0
+Chhattisgarh,Raigarh,1990,2015,26,26,0
+Chhattisgarh,Raipur,1990,2015,26,26,0
+Chhattisgarh,Rajnandgaon,1990,2015,26,26,0
+Chhattisgarh,Sukma,2011,2015,5,5,0
+Chhattisgarh,Surajpur,2011,2015,5,5,0
+Chhattisgarh,Surguja,1990,2015,26,26,0
+Gujarat,Ahmedabad,1990,2015,26,26,0
+Gujarat,Amreli,1990,2015,26,26,0
+Gujarat,Anand,2000,2015,16,16,0
+Gujarat,Aravalli,2014,2015,2,2,0
+Gujarat,Banaskantha,1990,2015,26,26,0
+Gujarat,Bharuch,1990,2015,26,26,0
+Gujarat,Bhavnagar,1990,2015,26,26,0
+Gujarat,Botad,2014,2015,2,2,0
+Gujarat,Chhota Udaipur,2014,2015,2,2,0
+Gujarat,Dahod,2000,2015,16,16,0
+Gujarat,Dangs,1990,2015,26,26,0
+Gujarat,Devbhoomi Dwarka,2014,2015,2,2,0
+Gujarat,Gandhinagar,1990,2015,26,26,0
+Gujarat,Gir Somnath,2014,2015,2,2,0
+Gujarat,Jamnagar,1990,2015,26,26,0
+Gujarat,Junagadh,1990,2015,26,26,0
+Gujarat,Kheda,1990,2015,26,26,0
+Gujarat,Kutch,1990,2015,26,26,0
+Gujarat,Mahisagar,2014,2015,2,2,0
+Gujarat,Mehsana,1990,2015,26,26,0
+Gujarat,Morbi,2014,2015,2,2,0
+Gujarat,Narmada,2000,2015,16,16,0
+Gujarat,Navsari,2000,2015,16,16,0
+Gujarat,Panchmahal,1990,2015,26,26,0
+Gujarat,Patan,2000,2015,16,16,0
+Gujarat,Porbandar,2000,2015,16,16,0
+Gujarat,Rajkot,1990,2015,26,26,0
+Gujarat,Sabarkantha,1990,2015,26,26,0
+Gujarat,Surat,1990,2015,26,26,0
+Gujarat,Surendranagar,1990,2015,26,26,0
+Gujarat,Tapi,2007,2015,9,9,0
+Gujarat,Vadodara,1990,2015,26,26,0
+Gujarat,Valsad,1990,2015,26,26,0
+Haryana,Ambala,1990,2015,26,26,0
+Haryana,Bhiwani,1990,2015,26,26,0
+Haryana,Faridabad,1990,2015,26,26,0
+Haryana,Fatehabad,1997,2015,19,19,0
+Haryana,Gurgaon,1990,2015,26,26,0
+Haryana,Hissar,1990,2015,26,26,0
+Haryana,Jhajjar,1997,2015,19,19,0
+Haryana,Jind,1990,2015,26,26,0
+Haryana,Kaithal,1990,2015,26,26,0
+Haryana,Karnal,1990,2015,26,26,0
+Haryana,Kurukshetra,1990,2015,26,26,0
+Haryana,Mahendragarh,1990,2015,26,26,0
+Haryana,Mewat,2005,2015,11,11,0
+Haryana,Palwal,2008,2015,8,8,0
+Haryana,Panchkula,1995,2015,21,21,0
+Haryana,Panipat,1990,2015,26,26,0
+Haryana,Rewari,1990,2015,26,26,0
+Haryana,Rohtak,1990,2015,26,26,0
+Haryana,Sirsa,1990,2015,26,26,0
+Haryana,Sonepat,1990,2015,26,26,0
+Haryana,Yamunanagar,1990,2015,26,26,0
+Himachal Pradesh,Bilashpur,1990,2015,26,26,0
+Himachal Pradesh,Chamba,1990,2015,26,26,0
+Himachal Pradesh,Hamirpur,1990,2015,26,26,0
+Himachal Pradesh,Kangra,1990,2015,26,26,0
+Himachal Pradesh,Kinnaur,1990,2015,26,26,0
+Himachal Pradesh,Kullu,1990,2015,26,26,0
+Himachal Pradesh,Lahul & Spiti,1990,2015,26,26,0
+Himachal Pradesh,Mandi,1990,2015,26,26,0
+Himachal Pradesh,Shimla,1990,2015,26,26,0
+Himachal Pradesh,Sirmaur,1990,2015,26,26,0
+Himachal Pradesh,Solan,1990,2015,26,26,0
+Himachal Pradesh,Una,1990,2015,26,26,0
+Jharkhand,Bokaro,1992,2015,22,24,2
+Jharkhand,Chatra,1992,2015,22,24,2
+Jharkhand,Devghar / Deogarh,1990,2015,24,26,2
+Jharkhand,Dhanbad,1990,2015,24,26,2
+Jharkhand,Gadva / Garhwa,1992,2015,22,24,2
+Jharkhand,Giridih,1990,2015,24,26,2
+Jharkhand,Godda,1990,2015,24,26,2
+Jharkhand,Gumla,1990,2015,24,26,2
+Jharkhand,Hazaribagh,1990,2015,24,26,2
+Jharkhand,Jamtara,2001,2015,14,15,1
+Jharkhand,Khodrama / Koderma,1997,2015,19,19,0
+Jharkhand,Khunti,2008,2015,8,8,0
+Jharkhand,Latehar,2000,2015,16,16,0
+Jharkhand,Lohardagga,1990,2015,24,26,2
+Jharkhand,Pakund / Pakur,1997,2015,19,19,0
+Jharkhand,Palamau,1990,2015,23,26,3
+Jharkhand,Ramgadh,2008,2015,8,8,0
+Jharkhand,Ranchi,1990,2015,24,26,2
+Jharkhand,Sahebganj,1990,2015,24,26,2
+Jharkhand,Santhal Paragana / Dumka,1990,2015,24,26,2
+Jharkhand,Sariakela / Kharsawan,2001,2015,15,15,0
+Jharkhand,Simdega,2001,2015,15,15,0
+Jharkhand,Singhbhum East,1990,2015,24,26,2
+Jharkhand,Singhbhum West,1990,2015,24,26,2
+Karnataka,Bagalkote,1998,2015,18,18,0
+Karnataka,Bangalore (Rural),1990,2015,26,26,0
+Karnataka,Bangalore (Urban),1990,2015,26,26,0
+Karnataka,Belgaum,1990,2015,26,26,0
+Karnataka,Bellary,1990,2015,26,26,0
+Karnataka,Bidar,1990,2015,26,26,0
+Karnataka,Bijapur,1990,2015,26,26,0
+Karnataka,Chamaraja Nagar,1998,2015,18,18,0
+Karnataka,Chickmagalur,1990,2015,26,26,0
+Karnataka,Chikkaballapur,2007,2015,9,9,0
+Karnataka,Chitradurga,1990,2015,26,26,0
+Karnataka,Dakshina Kannada,1990,2015,26,26,0
+Karnataka,Davanagere,1998,2015,18,18,0
+Karnataka,Dharwad,1990,2015,26,26,0
+Karnataka,Gadag,1998,2015,18,18,0
+Karnataka,Gulbarga,1990,2015,26,26,0
+Karnataka,Hassan,1990,2015,26,26,0
+Karnataka,Haveri,1998,2015,18,18,0
+Karnataka,Kodagu,1990,2015,26,26,0
+Karnataka,Kolar,1990,2015,26,26,0
+Karnataka,Koppal,1998,2015,18,18,0
+Karnataka,Mandya,1990,2015,26,26,0
+Karnataka,Mysore,1990,2015,26,26,0
+Karnataka,Raichur,1990,2015,26,26,0
+Karnataka,Ramanagaram,2007,2015,9,9,0
+Karnataka,Shimoge,1990,2015,26,26,0
+Karnataka,Tumkur,1990,2015,26,26,0
+Karnataka,Udupi,1998,2015,18,18,0
+Karnataka,Uttara Kannada,1990,2015,26,26,0
+Karnataka,Yadagiri,2010,2015,6,6,0
+Kerala,Alappuzha,1990,2015,26,26,0
+Kerala,Eranakulam,1990,2015,26,26,0
+Kerala,Idukki,1990,2015,26,26,0
+Kerala,Kannur,1990,2015,26,26,0
+Kerala,Kasaragod,1990,2015,26,26,0
+Kerala,Kollam,1990,2015,26,26,0
+Kerala,Kottayam,1990,2015,26,26,0
+Kerala,Kozhikode,1990,2015,26,26,0
+Kerala,Malappuram,1990,2015,26,26,0
+Kerala,Palakkad,1990,2015,26,26,0
+Kerala,Pathanamthitta,1990,2015,26,26,0
+Kerala,Thiruvananthapuram,1990,2015,26,26,0
+Kerala,Thrissur,1990,2015,26,26,0
+Kerala,Wayanad,1990,2015,26,26,0
+Madhya Pradesh,Agar Malwa,2013,2015,3,3,0
+Madhya Pradesh,Alirajpur,2008,2015,8,8,0
+Madhya Pradesh,Anuppur,2003,2015,13,13,0
+Madhya Pradesh,Ashoknagar,2003,2015,13,13,0
+Madhya Pradesh,Balaghat,1990,2015,26,26,0
+Madhya Pradesh,Barwani,1998,2015,18,18,0
+Madhya Pradesh,Betul,1990,2015,26,26,0
+Madhya Pradesh,Bhind,1990,2015,26,26,0
+Madhya Pradesh,Bhopal,1990,2015,26,26,0
+Madhya Pradesh,Burhanpur,2003,2015,13,13,0
+Madhya Pradesh,Chhatarpur,1990,2015,26,26,0
+Madhya Pradesh,Chhindwara,1990,2015,26,26,0
+Madhya Pradesh,Damoh,1990,2015,26,26,0
+Madhya Pradesh,Datia,1990,2015,26,26,0
+Madhya Pradesh,Dewas,1990,2015,26,26,0
+Madhya Pradesh,Dhar,1990,2015,26,26,0
+Madhya Pradesh,Dindori,1998,2015,18,18,0
+Madhya Pradesh,Guna,1990,2015,26,26,0
+Madhya Pradesh,Gwalior,1990,2015,26,26,0
+Madhya Pradesh,Harda,1998,2015,18,18,0
+Madhya Pradesh,Hoshangabad,1990,2015,26,26,0
+Madhya Pradesh,Indore,1990,2015,26,26,0
+Madhya Pradesh,Jabalpur,1990,2015,26,26,0
+Madhya Pradesh,Jhabua,1990,2015,26,26,0
+Madhya Pradesh,Katni,1998,2015,18,18,0
+Madhya Pradesh,Khandwa,1990,2015,26,26,0
+Madhya Pradesh,Khargone,1990,2015,26,26,0
+Madhya Pradesh,Mandla,1990,2015,26,26,0
+Madhya Pradesh,Mandsaur,1990,2015,26,26,0
+Madhya Pradesh,Morena,1990,2015,26,26,0
+Madhya Pradesh,Narsinghpur,1990,2015,26,26,0
+Madhya Pradesh,Neemuch,1998,2015,18,18,0
+Madhya Pradesh,Panna,1990,2015,26,26,0
+Madhya Pradesh,Raisen,1990,2015,26,26,0
+Madhya Pradesh,Rajgarh,1990,2015,26,26,0
+Madhya Pradesh,Ratlam,1990,2015,26,26,0
+Madhya Pradesh,Rewa,1990,2015,26,26,0
+Madhya Pradesh,Sagar,1990,2015,26,26,0
+Madhya Pradesh,Satna,1990,2015,26,26,0
+Madhya Pradesh,Sehore,1990,2015,26,26,0
+Madhya Pradesh,Seoni,1990,2015,26,26,0
+Madhya Pradesh,Shahdol,1990,2015,26,26,0
+Madhya Pradesh,Shajapur,1990,2015,26,26,0
+Madhya Pradesh,Sheopur Kalan,1998,2015,18,18,0
+Madhya Pradesh,Shivpuri,1990,2015,26,26,0
+Madhya Pradesh,Sidhi,1990,2015,26,26,0
+Madhya Pradesh,Singrauli,2008,2015,8,8,0
+Madhya Pradesh,Tikamgarh,1990,2015,26,26,0
+Madhya Pradesh,Ujjain,1990,2015,26,26,0
+Madhya Pradesh,Umaria,1998,2015,18,18,0
+Madhya Pradesh,Vidisha,1990,2015,26,26,0
+Maharashtra,Ahmednagar,1990,2015,26,26,0
+Maharashtra,Akola,1990,2015,26,26,0
+Maharashtra,Amarawati,1990,2015,26,26,0
+Maharashtra,Aurangabad,1990,2015,26,26,0
+Maharashtra,Beed,1990,2015,26,26,0
+Maharashtra,Bhandara,1990,2015,26,26,0
+Maharashtra,Buldhana,1990,2015,26,26,0
+Maharashtra,Chandrapur,1990,2015,26,26,0
+Maharashtra,Dhule,1990,2015,26,26,0
+Maharashtra,Gadchiroli,1990,2015,26,26,0
+Maharashtra,Gondia,1999,2015,17,17,0
+Maharashtra,Hingoli,1999,2015,17,17,0
+Maharashtra,Jalgaon,1990,2015,26,26,0
+Maharashtra,Jalna,1990,2015,26,26,0
+Maharashtra,Kolhapur,1990,2015,26,26,0
+Maharashtra,Latur,1990,2015,26,26,0
+Maharashtra,Mumbai City,1990,2009,10,20,10
+Maharashtra,Mumbai sub,1998,2012,14,15,1
+Maharashtra,Nagpur,1990,2015,26,26,0
+Maharashtra,Nanded,1990,2015,26,26,0
+Maharashtra,Nandurbar,1998,2015,18,18,0
+Maharashtra,Nasik,1990,2015,26,26,0
+Maharashtra,Osmanabad,1990,2015,26,26,0
+Maharashtra,Palghar,2014,2015,2,2,0
+Maharashtra,Parbhani,1990,2015,26,26,0
+Maharashtra,Pune,1990,2015,26,26,0
+Maharashtra,Raigad,1990,2015,26,26,0
+Maharashtra,Ratnagiri,1990,2015,26,26,0
+Maharashtra,Sangli,1990,2015,26,26,0
+Maharashtra,Satara,1990,2015,26,26,0
+Maharashtra,Sindhudurg,1990,2015,26,26,0
+Maharashtra,Solapur,1990,2015,26,26,0
+Maharashtra,Thane,1990,2015,26,26,0
+Maharashtra,Wardha,1990,2015,26,26,0
+Maharashtra,Washim,1998,2015,18,18,0
+Maharashtra,Yeotmal,1990,2015,26,26,0
+Orissa,Angul,1995,2015,21,21,0
+Orissa,Balasore,1990,2015,26,26,0
+Orissa,Bargarh,1995,2015,21,21,0
+Orissa,Bhadrak,1995,2015,21,21,0
+Orissa,Bolangir,1990,2015,26,26,0
+Orissa,Boudh,1995,2015,21,21,0
+Orissa,Cuttack,1990,2015,26,26,0
+Orissa,Deogarh,1995,2015,21,21,0
+Orissa,Dhenkanal,1990,2015,26,26,0
+Orissa,Gajapati,1995,2015,21,21,0
+Orissa,Ganjam,1990,2015,26,26,0
+Orissa,Jagatsinghapur,1995,2015,21,21,0
+Orissa,Jajapur,1995,2015,21,21,0
+Orissa,Jharsuguda,1995,2015,21,21,0
+Orissa,Kalahandi,1990,2015,26,26,0
+Orissa,Kendrapara,1995,2015,21,21,0
+Orissa,Keonjhar,1990,2015,26,26,0
+Orissa,Khurda,1995,2015,21,21,0
+Orissa,Koraput,1990,2015,26,26,0
+Orissa,Malkangiri,1995,2015,21,21,0
+Orissa,Mayurbhanja,1990,2015,26,26,0
+Orissa,Nawarangpur,1995,2015,21,21,0
+Orissa,Nayagarh,1995,2015,21,21,0
+Orissa,Nuapada,1995,2015,21,21,0
+Orissa,Phulbani ( Kandhamal ),1990,2015,26,26,0
+Orissa,Puri,1990,2015,26,26,0
+Orissa,Rayagada,1995,2015,21,21,0
+Orissa,Sambalpur,1990,2015,26,26,0
+Orissa,Sonepur,1995,2015,21,21,0
+Orissa,Sundargarh,1990,2015,26,26,0
+Punjab,Amritsar,1990,2015,26,26,0
+Punjab,Barnala,2006,2015,10,10,0
+Punjab,Bhatinda,1990,2015,26,26,0
+Punjab,Faridkot,1990,2015,26,26,0
+Punjab,Fatehgarh Sahib,1992,2015,24,24,0
+Punjab,Fazilka,2011,2015,5,5,0
+Punjab,Ferozpur,1990,2015,26,26,0
+Punjab,Gurdaspur,1990,2015,26,26,0
+Punjab,Hoshiarpur,1990,2015,26,26,0
+Punjab,Jalandhar,1990,2015,26,26,0
+Punjab,Kapurthala,1990,2015,26,26,0
+Punjab,Ludhiana,1990,2015,26,26,0
+Punjab,Mansa,1992,2015,24,24,0
+Punjab,Moga,1995,2015,21,21,0
+Punjab,Pathankot,2011,2015,5,5,0
+Punjab,Patiala,1990,2015,26,26,0
+Punjab,Roopnagar,1990,2015,26,26,0
+Punjab,S.A.S Nagar,2005,2015,11,11,0
+Punjab,S.B.S Nagar,1995,2015,21,21,0
+Punjab,Sangrur,1990,2015,26,26,0
+Punjab,Shri Mukatsar Sahib,1995,2015,21,21,0
+Punjab,Taran Taran,2005,2015,11,11,0
+Rajasthan,Ajmer,1990,2015,26,26,0
+Rajasthan,Alwar,1990,2015,26,26,0
+Rajasthan,Banswara,1990,2015,26,26,0
+Rajasthan,Baran,1990,2015,26,26,0
+Rajasthan,Barmer,1990,2015,26,26,0
+Rajasthan,Bharatpur,1990,2015,26,26,0
+Rajasthan,Bhilwara,1990,2015,26,26,0
+Rajasthan,Bikaner,1990,2015,26,26,0
+Rajasthan,Bundi,1990,2015,26,26,0
+Rajasthan,Chittorgarh,1990,2015,26,26,0
+Rajasthan,Churu,1990,2015,26,26,0
+Rajasthan,Dausa,1990,2015,26,26,0
+Rajasthan,Dholpur,1990,2015,26,26,0
+Rajasthan,Dungarpur,1990,2015,26,26,0
+Rajasthan,Ganganagar,1990,2015,26,26,0
+Rajasthan,Hanumangarh,1993,2015,23,23,0
+Rajasthan,Jaipur,1990,2015,26,26,0
+Rajasthan,Jaisalmer,1990,2015,26,26,0
+Rajasthan,Jalore,1990,2015,26,26,0
+Rajasthan,Jhalawar,1990,2015,26,26,0
+Rajasthan,Jhunjhunu,1990,2015,26,26,0
+Rajasthan,Jodhpur,1990,2015,26,26,0
+Rajasthan,Karoli,1997,2015,19,19,0
+Rajasthan,Kota,1990,2015,26,26,0
+Rajasthan,Nagaur,1990,2015,26,26,0
+Rajasthan,Pali,1990,2015,26,26,0
+Rajasthan,Pratapgarh,2008,2015,8,8,0
+Rajasthan,Rajsamand,1990,2015,26,26,0
+Rajasthan,Sikar,1990,2015,26,26,0
+Rajasthan,Sirohi,1990,2015,26,26,0
+Rajasthan,Swami Madhopur,1990,2015,26,26,0
+Rajasthan,Tonk,1990,2015,26,26,0
+Rajasthan,Udaipur,1990,2015,26,26,0
+Tamil Nadu,Ariyalur,2008,2015,8,8,0
+Tamil Nadu,Chengalpattu MGR / Kancheepuram,1990,2015,26,26,0
+Tamil Nadu,Chennai,1998,2008,11,11,0
+Tamil Nadu,Chidambanar / Toothukudi,1990,2015,26,26,0
+Tamil Nadu,Coimbatore,1990,2015,26,26,0
+Tamil Nadu,Dharmapuri,1990,2015,26,26,0
+Tamil Nadu,Dindigul Anna,1990,2015,26,26,0
+Tamil Nadu,Kanyakumari,1990,2015,26,26,0
+Tamil Nadu,Karur,1996,2015,20,20,0
+Tamil Nadu,Krishnagiri,2003,2015,13,13,0
+Tamil Nadu,Madurai,1990,2015,26,26,0
+Tamil Nadu,Nagapattinam,1992,2015,24,24,0
+Tamil Nadu,Namakkal,1996,2015,20,20,0
+Tamil Nadu,North Arcot / Vellore,1990,2015,26,26,0
+Tamil Nadu,Perambular,1996,2015,20,20,0
+Tamil Nadu,Periyar (Erode),1990,2015,26,26,0
+Tamil Nadu,Pudukkottai,1990,2015,26,26,0
+Tamil Nadu,Ramananthapuram,1990,2015,26,26,0
+Tamil Nadu,Salem,1990,2015,26,26,0
+Tamil Nadu,Sivagangai / Pasumpon,1990,2015,26,26,0
+Tamil Nadu,South Arcot / Cuddalore,1990,2015,26,26,0
+Tamil Nadu,Thanjavur,1990,2015,26,26,0
+Tamil Nadu,The Nilgiris,1990,2015,26,26,0
+Tamil Nadu,Theni,1996,2015,20,20,0
+Tamil Nadu,Thirunelveli,1990,2015,26,26,0
+Tamil Nadu,Thiruppur,2008,2015,8,8,0
+Tamil Nadu,Thiruvallur,1996,2015,20,20,0
+Tamil Nadu,Thiruvannamalai,1990,2015,26,26,0
+Tamil Nadu,Tiruchirapalli / Trichy,1990,2015,26,26,0
+Tamil Nadu,Tiruvarur,1996,2015,20,20,0
+Tamil Nadu,Villupuram,1994,2015,22,22,0
+Tamil Nadu,Virudhunagar / Kamarajar,1990,2015,26,26,0
+Telangana,Adilabad,1990,2015,26,26,0
+Telangana,Hyderabad,1990,2015,26,26,0
+Telangana,Karimnagar,1990,2015,26,26,0
+Telangana,Khammam,1990,2015,26,26,0
+Telangana,Mahabubnagar,1990,2015,26,26,0
+Telangana,Medak,1990,2015,26,26,0
+Telangana,Nalgonda,1990,2015,26,26,0
+Telangana,Nizamabad,1990,2015,26,26,0
+Telangana,Rangareddy,1990,2015,26,26,0
+Telangana,Warangal,1990,2015,26,26,0
+Uttar Pradesh,Agra,1990,2015,26,26,0
+Uttar Pradesh,Aligarh,1990,2015,26,26,0
+Uttar Pradesh,Allahabad,1990,2015,26,26,0
+Uttar Pradesh,Ambedkar Nagar,1995,2015,21,21,0
+Uttar Pradesh,Amethi/C.S.M. Nagar,2010,2015,6,6,0
+Uttar Pradesh,Amroha/J.B.Fulenagar,1997,2015,19,19,0
+Uttar Pradesh,Auraiya,1997,2015,19,19,0
+Uttar Pradesh,Azamgarh,1990,2015,26,26,0
+Uttar Pradesh,Bagpat,1997,2015,19,19,0
+Uttar Pradesh,Bahraich,1990,2015,26,26,0
+Uttar Pradesh,Ballia,1990,2015,26,26,0
+Uttar Pradesh,Balrampur,1997,2015,19,19,0
+Uttar Pradesh,Banda,1990,2015,26,26,0
+Uttar Pradesh,Barabanki,1990,2015,26,26,0
+Uttar Pradesh,Bareilly,1990,2015,26,26,0
+Uttar Pradesh,Basti,1990,2015,26,26,0
+Uttar Pradesh,Bijnor,1990,2015,26,26,0
+Uttar Pradesh,Budaun,1990,2015,26,26,0
+Uttar Pradesh,Buland Shahar,1990,2015,26,26,0
+Uttar Pradesh,Chandauli,1997,2015,19,19,0
+Uttar Pradesh,Chitrakoot,1997,2015,19,19,0
+Uttar Pradesh,Deoria,1990,2015,26,26,0
+Uttar Pradesh,Etah,1990,2015,26,26,0
+Uttar Pradesh,Etawah,1990,2015,26,26,0
+Uttar Pradesh,Faizabad,1990,2015,26,26,0
+Uttar Pradesh,Farrukhabad,1990,2015,26,26,0
+Uttar Pradesh,Fatehpur,1990,2015,26,26,0
+Uttar Pradesh,Firozabad,1990,2015,26,26,0
+Uttar Pradesh,G.B.Nagar,1997,2015,19,19,0
+Uttar Pradesh,Ghaziabad,1990,2015,26,26,0
+Uttar Pradesh,Ghazipur,1990,2015,26,26,0
+Uttar Pradesh,Gonda,1990,2015,26,26,0
+Uttar Pradesh,Gorakhpur,1990,2015,26,26,0
+Uttar Pradesh,Hamirpur,1990,2015,26,26,0
+Uttar Pradesh,Hapur,2011,2015,5,5,0
+Uttar Pradesh,Hardoi,1990,2015,26,26,0
+Uttar Pradesh,Hathras,1997,2015,19,19,0
+Uttar Pradesh,Jalaun,1990,2015,26,26,0
+Uttar Pradesh,Jaunpur,1990,2015,26,26,0
+Uttar Pradesh,Jhansi,1990,2015,26,26,0
+Uttar Pradesh,Kannauj,1997,2015,19,19,0
+Uttar Pradesh,Kanpur Dehat,1990,2015,26,26,0
+Uttar Pradesh,Kanpur Nagar,1990,2015,26,26,0
+Uttar Pradesh,Kasganj/Khansi Ram Nagar,2008,2015,8,8,0
+Uttar Pradesh,Kheri,1990,2015,26,26,0
+Uttar Pradesh,Kushambi,1997,2015,19,19,0
+Uttar Pradesh,Kushi Nagar / Padrauna,1992,2015,24,24,0
+Uttar Pradesh,Lalitpur,1990,2015,26,26,0
+Uttar Pradesh,Lucknow,1990,2015,26,26,0
+Uttar Pradesh,Mahoba,1992,2015,24,24,0
+Uttar Pradesh,Mahrajgani,1990,2015,26,26,0
+Uttar Pradesh,Mainpuri,1990,2015,26,26,0
+Uttar Pradesh,Mathura,1990,2015,26,26,0
+Uttar Pradesh,Mau,1990,2015,26,26,0
+Uttar Pradesh,Meerut,1990,2015,26,26,0
+Uttar Pradesh,Mirzpur,1990,2015,26,26,0
+Uttar Pradesh,Moradabad,1990,2015,26,26,0
+Uttar Pradesh,Muzaffarnagar,1990,2015,26,26,0
+Uttar Pradesh,Pilibhit,1990,2015,26,26,0
+Uttar Pradesh,Pratapgarh,1990,2015,26,26,0
+Uttar Pradesh,Rae-Bareily,1990,2015,26,26,0
+Uttar Pradesh,Rampur,1990,2015,26,26,0
+Uttar Pradesh,Saharanpur,1990,2015,26,26,0
+Uttar Pradesh,Sambhal,2011,2015,5,5,0
+Uttar Pradesh,Santh Kabir Nagar,1997,2015,19,19,0
+Uttar Pradesh,Santh Ravi Das Nagar / Bhadoi,1992,2015,24,24,0
+Uttar Pradesh,Shahjahanpur,1990,2015,26,26,0
+Uttar Pradesh,Shamli,2011,2015,5,5,0
+Uttar Pradesh,Shravasti,1997,2015,19,19,0
+Uttar Pradesh,Sidharthnagar,1990,2015,26,26,0
+Uttar Pradesh,Sitapur,1990,2015,26,26,0
+Uttar Pradesh,Sonbhadra,1990,2015,26,26,0
+Uttar Pradesh,Sultanpur,1990,2015,26,26,0
+Uttar Pradesh,Unnao,1990,2015,26,26,0
+Uttar Pradesh,Varanasi,1990,2015,26,26,0
+Uttarakhand,Almorah,1990,2015,26,26,0
+Uttarakhand,Bageshwar,1997,2015,19,19,0
+Uttarakhand,Chamoli,1990,2015,26,26,0
+Uttarakhand,Champavat,1997,2015,19,19,0
+Uttarakhand,Dehradun,1990,2015,26,26,0
+Uttarakhand,Garhwal,1990,2015,26,26,0
+Uttarakhand,Haridwar,1990,2015,26,26,0
+Uttarakhand,Nainital,1990,2015,26,26,0
+Uttarakhand,Pithorgarh,1990,2015,26,26,0
+Uttarakhand,Rudraprayag,1997,2015,19,19,0
+Uttarakhand,Tehri Garhwal,1990,2015,26,26,0
+Uttarakhand,Udham Singh Nagar,1996,2015,20,20,0
+Uttarakhand,Uttar Kashi,1990,2015,26,26,0
+West Bengal,24-Paraganas North,1990,2015,26,26,0
+West Bengal,24-Paraganas South,1990,2015,26,26,0
+West Bengal,Alipurduar,2014,2015,2,2,0
+West Bengal,Bankura,1990,2015,26,26,0
+West Bengal,Birbhum,1990,2015,26,26,0
+West Bengal,Burdwan,1990,2015,26,26,0
+West Bengal,Cooch Behar,1990,2015,26,26,0
+West Bengal,Dakshin Dinajpur,1996,2015,20,20,0
+West Bengal,Darjeeling,1990,2015,26,26,0
+West Bengal,East Midnapore / Purba Midnapore,1990,2015,26,26,0
+West Bengal,Hooghly,1990,2015,26,26,0
+West Bengal,Jalpaiguri,1990,2015,26,26,0
+West Bengal,Jhargram,1990,2015,26,26,0
+West Bengal,Malda,1990,2015,26,26,0
+West Bengal,Murshidabad,1990,2015,26,26,0
+West Bengal,Nadia,1990,2015,26,26,0
+West Bengal,Purulia,1990,2015,26,26,0
+West Bengal,Uttar Dinajpur,1996,2015,20,20,0
+West Bengal,West Midnapore,1990,2015,26,26,0
