@@ -199,7 +199,7 @@ feature_columns = [
 # - Valid correlation
 
 stats = stats.filter(
-    (col("Observation_Count") >= 2) &
+    (col("Observation_Count") >= 18) &
     (col("Mean_Yield") > 0) &
     (col("Yield_Std").isNotNull()) &
     (col("Year_Std") > 0) &

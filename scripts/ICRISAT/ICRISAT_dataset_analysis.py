@@ -2,7 +2,7 @@ import pandas as pd
 import numpy as np
 
 # Load dataset
-data = pd.read_csv("data/raw/ICRISAT.csv")
+data = pd.read_csv("data/raw/ICRISAT/ICRISAT.csv")
 
 # Clean column names and text fields
 data.columns = data.columns.str.strip()
