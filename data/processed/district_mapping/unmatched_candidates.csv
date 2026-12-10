@@ -1,0 +1,253 @@
+ICRISAT_State,ICRISAT_District,Candidate_State,Candidate_District,Candidate_Code,Similarity
+Andhra Pradesh,Visakhapatnam,Andhra Pradesh,Visakhapatanam,520,96.2962962962963
+Andhra Pradesh,Visakhapatnam,Andhra Pradesh,Vizianagaram,521,56.00000000000001
+Andhra Pradesh,Visakhapatnam,Andhra Pradesh,Krishna,510,50.0
+Andhra Pradesh,S.P.S. Nellore,Andhra Pradesh,Spsr Nellore,515,95.23809523809523
+Andhra Pradesh,S.P.S. Nellore,Andhra Pradesh,Y.S.R.,504,30.76923076923077
+Andhra Pradesh,S.P.S. Nellore,Andhra Pradesh,East Godavari,505,27.27272727272727
+Andhra Pradesh,Kadapa YSR,Andhra Pradesh,Y.S.R.,504,50.0
+Andhra Pradesh,Kadapa YSR,Andhra Pradesh,East Godavari,505,47.61904761904761
+Andhra Pradesh,Kadapa YSR,Andhra Pradesh,Anantapur,502,44.44444444444444
+Bihar,Purnea,Bihar,Purnia,214,83.33333333333334
+Bihar,Purnea,Bihar,Patna,212,54.54545454545454
+Bihar,Purnea,Bihar,Madhepura,205,53.333333333333336
+Bihar,Mungair,Bihar,Munger,207,76.92307692307692
+Bihar,Mungair,Bihar,Buxar,194,50.0
+Bihar,Mungair,Bihar,Jamui,198,50.0
+Bihar,Champaran (East),Bihar,Purbi Champaran,213,66.66666666666667
+Bihar,Champaran (East),Bihar,Pashchim Champaran,211,60.0
+Bihar,Champaran (East),Bihar,Khagaria,202,47.61904761904761
+Bihar,Champaran (West),Bihar,Purbi Champaran,213,66.66666666666667
+Bihar,Champaran (West),Bihar,Pashchim Champaran,211,60.0
+Bihar,Champaran (West),Bihar,Khagaria,202,47.61904761904761
+Bihar,Bhabhua / Kaimur,Bihar,Bhagalpur,192,54.54545454545454
+Bihar,Bhabhua / Kaimur,Bihar,Kaimur (Bhabua),200,48.0
+Bihar,Bhabhua / Kaimur,Bihar,Begusarai,191,45.45454545454546
+Bihar,Sheikapura,Bihar,Sheikhpura,219,90.0
+Bihar,Sheikapura,Bihar,Madhepura,205,63.1578947368421
+Bihar,Sheikapura,Bihar,Saharsa,216,58.82352941176471
+Gujarat,Ahmedabad,Gujarat,Ahmadabad,438,88.88888888888889
+Gujarat,Ahmedabad,Gujarat,Mahesana,451,58.82352941176471
+Gujarat,Ahmedabad,Gujarat,Kheda,450,57.14285714285714
+Gujarat,Dangs,Gujarat,Dang,444,88.88888888888889
+Gujarat,Dangs,Gujarat,Jamnagar,447,46.15384615384615
+Gujarat,Dangs,Gujarat,Surendranagar,460,44.44444444444444
+Gujarat,Kutch,Gujarat,Bharuch,442,50.0
+Gujarat,Kutch,Gujarat,Kachchh,449,50.0
+Gujarat,Kutch,Gujarat,Kheda,450,40.0
+Gujarat,Mehsana,Gujarat,Mahesana,451,80.0
+Gujarat,Mehsana,Gujarat,Mahisagar,669,62.5
+Gujarat,Mehsana,Gujarat,Anand,440,50.0
+Gujarat,Panchmahal,Gujarat,Panch Mahals,454,95.23809523809523
+Gujarat,Panchmahal,Gujarat,Ahmadabad,438,52.63157894736843
+Gujarat,Panchmahal,Gujarat,Banas Kantha,441,47.61904761904761
+Haryana,Hissar,Haryana,Hisar,063,90.9090909090909
+Haryana,Hissar,Haryana,Sirsa,074,54.54545454545454
+Haryana,Hissar,Haryana,Charki Dadri,701,47.05882352941176
+Haryana,Gurgaon,Haryana,Gurugram,062,66.66666666666667
+Haryana,Gurgaon,Haryana,Kurukshetra,068,33.333333333333336
+Haryana,Gurgaon,Haryana,Sirsa,074,33.333333333333336
+Haryana,Sonepat,Haryana,Sonipat,075,85.71428571428572
+Haryana,Sonepat,Haryana,Panipat,071,57.14285714285714
+Haryana,Sonepat,Haryana,Hisar,063,33.333333333333336
+Karnataka,Tumkur,Karnataka,Tumakuru,548,85.71428571428572
+Karnataka,Tumkur,Karnataka,Mysuru,545,50.0
+Karnataka,Tumkur,Karnataka,Kalaburagi,538,37.5
+Karnataka,Mysore,Karnataka,Mysuru,545,66.66666666666667
+Karnataka,Mysore,Karnataka,Kolar,542,36.36363636363637
+Karnataka,Mysore,Karnataka,Mandya,544,33.333333333333336
+Karnataka,Shimoge,Karnataka,Shivamogga,547,70.58823529411764
+Karnataka,Shimoge,Karnataka,Chikkamagaluru,532,38.095238095238095
+Karnataka,Shimoge,Karnataka,Chitradurga,533,33.333333333333336
+Karnataka,Chickmagalur,Karnataka,Chikkamagaluru,532,84.61538461538461
+Karnataka,Chickmagalur,Karnataka,Chikkaballapura,630,66.66666666666667
+Karnataka,Chickmagalur,Karnataka,Chitradurga,533,52.17391304347826
+Karnataka,Bellary,Karnataka,Ballari,528,71.42857142857143
+Karnataka,Bellary,Karnataka,Belagavi,527,53.333333333333336
+Karnataka,Bellary,Karnataka,Bidar,529,50.0
+Karnataka,Belgaum,Karnataka,Belagavi,527,66.66666666666667
+Karnataka,Belgaum,Karnataka,Bengaluru Urban,525,47.61904761904761
+Karnataka,Belgaum,Karnataka,Bengaluru Rural,526,47.61904761904761
+Karnataka,Bijapur,Karnataka,Vijayapura,530,70.58823529411764
+Karnataka,Bijapur,Karnataka,Bidar,529,66.66666666666667
+Karnataka,Bijapur,Karnataka,Chikkaballapura,630,45.45454545454546
+Karnataka,Gulbarga,Karnataka,Belagavi,527,50.0
+Karnataka,Gulbarga,Karnataka,Bagalkote,524,47.05882352941176
+Karnataka,Gulbarga,Karnataka,Bidar,529,46.15384615384615
+Karnataka,Bangalore (Rural),Karnataka,Bengaluru Rural,526,78.57142857142857
+Karnataka,Bangalore (Rural),Karnataka,Bengaluru Urban,525,64.28571428571428
+Karnataka,Bangalore (Rural),Karnataka,Bagalkote,524,60.86956521739131
+Karnataka,Bangalore (Urban),Karnataka,Bengaluru Urban,525,78.57142857142857
+Karnataka,Bangalore (Urban),Karnataka,Bengaluru Rural,526,64.28571428571428
+Karnataka,Bangalore (Urban),Karnataka,Bagalkote,524,60.86956521739131
+Madhya Pradesh,Khandwa,Madhya Pradesh,Harda,408,66.66666666666667
+Madhya Pradesh,Khandwa,Madhya Pradesh,Mandla,415,61.53846153846154
+Madhya Pradesh,Khandwa,Madhya Pradesh,Chhindwara,399,58.82352941176471
+Madhya Pradesh,Hoshangabad,Madhya Pradesh,Sagar,425,50.0
+Madhya Pradesh,Hoshangabad,Madhya Pradesh,Satna,426,50.0
+Madhya Pradesh,Hoshangabad,Madhya Pradesh,Ashoknagar,391,47.61904761904761
+Maharashtra,Nasik,Maharashtra,Nashik,487,90.9090909090909
+Maharashtra,Nasik,Maharashtra,Washim,499,54.54545454545454
+Maharashtra,Nasik,Maharashtra,Ratnagiri,492,42.85714285714286
+Maharashtra,Amarawati,Maharashtra,Amravati,468,82.35294117647058
+Maharashtra,Amarawati,Maharashtra,Satara,494,53.333333333333336
+Maharashtra,Amarawati,Maharashtra,Bhandara,471,47.05882352941176
+Maharashtra,Yeotmal,Maharashtra,Yavatmal,500,66.66666666666667
+Maharashtra,Yeotmal,Maharashtra,Osmanabad,488,37.5
+Maharashtra,Yeotmal,Maharashtra,Akola,467,33.333333333333336
+Punjab,Roopnagar,Punjab,Rupnagar,042,82.35294117647058
+Punjab,Roopnagar,Punjab,S.A.S Nagar,608,58.82352941176471
+Punjab,Roopnagar,Punjab,Barnala,605,50.0
+Punjab,Ferozpur,Punjab,Ferozepur,031,94.11764705882352
+Punjab,Ferozpur,Punjab,Gurdaspur,032,47.05882352941176
+Punjab,Ferozpur,Punjab,Hoshiarpur,033,44.44444444444444
+Punjab,Bhatinda,Punjab,Bathinda,028,87.5
+Punjab,Bhatinda,Punjab,Patiala,041,53.333333333333336
+Punjab,Bhatinda,Punjab,Barnala,605,53.333333333333336
+Punjab,S.B.S Nagar,Punjab,S.A.S Nagar,608,87.5
+Punjab,S.B.S Nagar,Punjab,Rupnagar,042,62.5
+Punjab,S.B.S Nagar,Punjab,Shahid Bhagat Singh Nagar,040,53.333333333333336
+Punjab,Shri Mukatsar Sahib,Punjab,Sri Muktsar Sahib,039,93.75
+Punjab,Shri Mukatsar Sahib,Punjab,Fatehgarh Sahib,030,58.06451612903225
+Punjab,Shri Mukatsar Sahib,Punjab,Amritsar,027,48.0
+Rajasthan,Swami Madhopur,Rajasthan,Sawai Madhopur,113,92.3076923076923
+Rajasthan,Swami Madhopur,Rajasthan,Dholpur,098,60.0
+Rajasthan,Swami Madhopur,Rajasthan,Jaipur,102,52.63157894736843
+Tamil Nadu,Chengalpattu MGR / Kancheepuram,Tamil Nadu,Chengalpattu,730,61.53846153846154
+Tamil Nadu,Chengalpattu MGR / Kancheepuram,Tamil Nadu,Kanchipuram,574,52.63157894736843
+Tamil Nadu,Chengalpattu MGR / Kancheepuram,Tamil Nadu,Nagapattinam,579,51.28205128205128
+Tamil Nadu,South Arcot / Cuddalore,Tamil Nadu,Cuddalore,570,64.28571428571428
+Tamil Nadu,South Arcot / Cuddalore,Tamil Nadu,Thiruvallur,589,46.666666666666664
+Tamil Nadu,South Arcot / Cuddalore,Tamil Nadu,Thiruvarur,590,41.379310344827594
+Tamil Nadu,North Arcot / Vellore,Tamil Nadu,Vellore,595,58.33333333333333
+Tamil Nadu,North Arcot / Vellore,Tamil Nadu,Thiruvallur,589,50.0
+Tamil Nadu,North Arcot / Vellore,Tamil Nadu,Coimbatore,569,44.44444444444444
+Tamil Nadu,Tiruchirapalli / Trichy,Tamil Nadu,Tiruchirappalli,591,80.0
+Tamil Nadu,Tiruchirapalli / Trichy,Tamil Nadu,Tirupathur,732,53.333333333333336
+Tamil Nadu,Tiruchirapalli / Trichy,Tamil Nadu,Thiruvallur,589,51.61290322580645
+Tamil Nadu,Ramananthapuram,Tamil Nadu,Ramanathapuram,583,96.55172413793103
+Tamil Nadu,Ramananthapuram,Tamil Nadu,Kanchipuram,574,61.53846153846154
+Tamil Nadu,Ramananthapuram,Tamil Nadu,Dharmapuri,571,48.0
+Tamil Nadu,Thirunelveli,Tamil Nadu,Tirunelveli,592,95.65217391304348
+Tamil Nadu,Thirunelveli,Tamil Nadu,Thiruvallur,589,60.86956521739131
+Tamil Nadu,Thirunelveli,Tamil Nadu,Thiruvarur,590,54.54545454545454
+Tamil Nadu,Kanyakumari,Tamil Nadu,Kanniyakumari,575,91.66666666666666
+Tamil Nadu,Kanyakumari,Tamil Nadu,Kallakurichi,729,60.86956521739131
+Tamil Nadu,Kanyakumari,Tamil Nadu,Ariyalur,610,52.63157894736843
+Tamil Nadu,Periyar (Erode),Tamil Nadu,Erode,573,58.82352941176471
+Tamil Nadu,Periyar (Erode),Tamil Nadu,Ariyalur,610,50.0
+Tamil Nadu,Periyar (Erode),Tamil Nadu,Perambalur,581,45.45454545454546
+Tamil Nadu,Dindigul Anna,Tamil Nadu,Dindigul,572,80.0
+Tamil Nadu,Dindigul Anna,Tamil Nadu,Sivaganga,585,47.61904761904761
+Tamil Nadu,Dindigul Anna,Tamil Nadu,Tiruvannamalai,593,46.15384615384615
+Tamil Nadu,Virudhunagar / Kamarajar,Tamil Nadu,Virudhunagar,597,72.72727272727273
+Tamil Nadu,Virudhunagar / Kamarajar,Tamil Nadu,Tiruvannamalai,593,45.714285714285715
+Tamil Nadu,Virudhunagar / Kamarajar,Tamil Nadu,Dharmapuri,571,45.16129032258065
+Tamil Nadu,Sivagangai / Pasumpon,Tamil Nadu,Sivaganga,585,66.66666666666667
+Tamil Nadu,Sivagangai / Pasumpon,Tamil Nadu,Nagapattinam,579,46.666666666666664
+Tamil Nadu,Sivagangai / Pasumpon,Tamil Nadu,Ramanathapuram,583,43.75
+Tamil Nadu,Chidambanar / Toothukudi,Tamil Nadu,Ramanathapuram,583,45.714285714285715
+Tamil Nadu,Chidambanar / Toothukudi,Tamil Nadu,Coimbatore,569,45.16129032258065
+Tamil Nadu,Chidambanar / Toothukudi,Tamil Nadu,Chengalpattu,730,42.42424242424242
+Tamil Nadu,Thiruvannamalai,Tamil Nadu,Tiruvannamalai,593,96.55172413793103
+Tamil Nadu,Thiruvannamalai,Tamil Nadu,Thiruvallur,589,61.53846153846154
+Tamil Nadu,Thiruvannamalai,Tamil Nadu,Thiruvarur,590,56.00000000000001
+Tamil Nadu,Perambular,Tamil Nadu,Perambalur,581,80.0
+Tamil Nadu,Perambular,Tamil Nadu,Ariyalur,610,44.44444444444444
+Tamil Nadu,Perambular,Tamil Nadu,Ramanathapuram,583,41.666666666666664
+Tamil Nadu,Tiruvarur,Tamil Nadu,Thiruvarur,590,94.73684210526316
+Tamil Nadu,Tiruvarur,Tamil Nadu,Thiruvallur,589,80.0
+Tamil Nadu,Tiruvarur,Tamil Nadu,Tirupathur,732,73.6842105263158
+Uttar Pradesh,Buland Shahar,Uttar Pradesh,Bulandshahr,134,95.65217391304348
+Uttar Pradesh,Buland Shahar,Uttar Pradesh,Banda,128,58.82352941176471
+Uttar Pradesh,Buland Shahar,Uttar Pradesh,Kushi Nagar,160,54.54545454545454
+Uttar Pradesh,Allahabad,Uttar Pradesh,Farrukhabad,141,60.0
+Uttar Pradesh,Allahabad,Uttar Pradesh,Ghaziabad,145,55.55555555555556
+Uttar Pradesh,Allahabad,Uttar Pradesh,Moradabad,171,55.55555555555556
+Uttar Pradesh,Mirzpur,Uttar Pradesh,Mirzapur,170,93.33333333333333
+Uttar Pradesh,Mirzpur,Uttar Pradesh,Hamirpur,149,80.0
+Uttar Pradesh,Mirzpur,Uttar Pradesh,Mainpuri,166,66.66666666666667
+Uttar Pradesh,Rae-Bareily,Uttar Pradesh,Rae Bareli,175,84.21052631578947
+Uttar Pradesh,Rae-Bareily,Uttar Pradesh,Bareilly,130,77.77777777777779
+Uttar Pradesh,Rae-Bareily,Uttar Pradesh,Barabanki,129,52.63157894736843
+Uttar Pradesh,Faizabad,Uttar Pradesh,Firozabad,143,82.35294117647058
+Uttar Pradesh,Faizabad,Uttar Pradesh,Ghaziabad,145,70.58823529411764
+Uttar Pradesh,Faizabad,Uttar Pradesh,Farrukhabad,141,63.1578947368421
+Uttar Pradesh,Mahrajgani,Uttar Pradesh,Maharajganj,164,85.71428571428572
+Uttar Pradesh,Mahrajgani,Uttar Pradesh,Barabanki,129,63.1578947368421
+Uttar Pradesh,Mahrajgani,Uttar Pradesh,Mathura,167,58.82352941176471
+Uttar Pradesh,Sidharthnagar,Uttar Pradesh,Siddharth Nagar,182,96.2962962962963
+Uttar Pradesh,Sidharthnagar,Uttar Pradesh,Ambedkar Nagar,121,61.53846153846154
+Uttar Pradesh,Sidharthnagar,Uttar Pradesh,Kushi Nagar,160,60.86956521739131
+Uttar Pradesh,Kushi Nagar / Padrauna,Uttar Pradesh,Kushi Nagar,160,71.42857142857143
+Uttar Pradesh,Kushi Nagar / Padrauna,Uttar Pradesh,Kanpur Nagar,157,48.275862068965516
+Uttar Pradesh,Kushi Nagar / Padrauna,Uttar Pradesh,Sonbhadra,184,44.44444444444444
+Uttar Pradesh,Santh Ravi Das Nagar / Bhadoi,Uttar Pradesh,Sant Kabeer Nagar,178,52.63157894736843
+Uttar Pradesh,Santh Ravi Das Nagar / Bhadoi,Uttar Pradesh,Gautam Buddha Nagar,144,50.0
+Uttar Pradesh,Santh Ravi Das Nagar / Bhadoi,Uttar Pradesh,Shravasti,181,50.0
+West Bengal,Burdwan,West Bengal,Bankura,305,57.14285714285714
+West Bengal,Burdwan,West Bengal,Purba Bardhaman,306,47.61904761904761
+West Bengal,Burdwan,West Bengal,Alipurduar,664,47.05882352941176
+West Bengal,Malda,West Bengal,Maldah,316,90.9090909090909
+West Bengal,Malda,West Bengal,Nadia,320,60.0
+West Bengal,Malda,West Bengal,Alipurduar,664,53.333333333333336
+West Bengal,Uttar Dinajpur,West Bengal,Dinajpur Uttar,311,61.53846153846154
+West Bengal,Uttar Dinajpur,West Bengal,Dinajpur Dakshin,310,57.14285714285714
+West Bengal,Uttar Dinajpur,West Bengal,Medinipur East,317,46.15384615384615
+West Bengal,Dakshin Dinajpur,West Bengal,Dinajpur Uttar,311,57.14285714285714
+West Bengal,Dakshin Dinajpur,West Bengal,Dinajpur Dakshin,310,53.333333333333336
+West Bengal,Dakshin Dinajpur,West Bengal,Medinipur East,317,50.0
+West Bengal,East Midnapore / Purba Midnapore,West Bengal,Alipurduar,664,43.24324324324324
+West Bengal,East Midnapore / Purba Midnapore,West Bengal,Dinajpur Dakshin,310,42.85714285714286
+West Bengal,East Midnapore / Purba Midnapore,West Bengal,Dinajpur Uttar,311,40.0
+West Bengal,West Midnapore,West Bengal,Medinipur East,317,46.15384615384615
+West Bengal,West Midnapore,West Bengal,Medinipur West,318,46.15384615384615
+West Bengal,West Midnapore,West Bengal,Dinajpur Uttar,311,38.46153846153846
+Jharkhand,Santhal Paragana / Dumka,Jharkhand,Saraikela Kharsawan,341,47.36842105263158
+Jharkhand,Santhal Paragana / Dumka,Jharkhand,Lohardaga,336,41.379310344827594
+Jharkhand,Santhal Paragana / Dumka,Jharkhand,Sahebganj,340,41.379310344827594
+Jharkhand,Palamau,Jharkhand,Palamu,338,92.3076923076923
+Jharkhand,Palamau,Jharkhand,Pakur,337,50.0
+Jharkhand,Palamau,Jharkhand,Jamtara,333,42.85714285714286
+Jharkhand,Devghar / Deogarh,Jharkhand,Deoghar,324,57.14285714285714
+Jharkhand,Devghar / Deogarh,Jharkhand,Lohardaga,336,52.17391304347826
+Jharkhand,Devghar / Deogarh,Jharkhand,Ramgarh,607,47.61904761904761
+Jharkhand,Lohardagga,Jharkhand,Lohardaga,336,94.73684210526316
+Jharkhand,Lohardagga,Jharkhand,Chatra,323,50.0
+Jharkhand,Lohardagga,Jharkhand,Hazaribagh,332,50.0
+Jharkhand,Singhbhum East,Jharkhand,West Singhbhum,343,69.23076923076923
+Jharkhand,Singhbhum East,Jharkhand,East Singhbum,327,64.0
+Jharkhand,Singhbhum East,Jharkhand,Simdega,342,50.0
+Jharkhand,Singhbhum West,Jharkhand,West Singhbhum,343,69.23076923076923
+Jharkhand,Singhbhum West,Jharkhand,East Singhbum,327,64.0
+Jharkhand,Singhbhum West,Jharkhand,Simdega,342,40.0
+Jharkhand,Gadva / Garhwa,Jharkhand,Garhwa,328,70.58823529411764
+Jharkhand,Gadva / Garhwa,Jharkhand,Ramgarh,607,55.55555555555556
+Jharkhand,Gadva / Garhwa,Jharkhand,Lohardaga,336,50.0
+Uttarakhand,Almorah,Uttarakhand,Almora,045,92.3076923076923
+Uttarakhand,Almorah,Uttarakhand,Uttar Kashi,057,47.05882352941176
+Uttarakhand,Almorah,Uttarakhand,Pithoragarh,053,44.44444444444444
+Uttarakhand,Pithorgarh,Uttarakhand,Pithoragarh,053,95.23809523809523
+Uttarakhand,Pithorgarh,Uttarakhand,Tehri Garhwal,055,63.63636363636363
+Uttarakhand,Pithorgarh,Uttarakhand,Pauri Garhwal,052,54.54545454545454
+Uttarakhand,Garhwal,Uttarakhand,Pauri Garhwal,052,73.6842105263158
+Uttarakhand,Garhwal,Uttarakhand,Tehri Garhwal,055,73.6842105263158
+Uttarakhand,Garhwal,Uttarakhand,Haridwar,050,53.333333333333336
+Uttarakhand,Udham Singh Nagar,Uttarakhand,Udam Singh Nagar,056,96.55172413793103
+Uttarakhand,Udham Singh Nagar,Uttarakhand,Pithoragarh,053,46.15384615384615
+Uttarakhand,Udham Singh Nagar,Uttarakhand,Haridwar,050,43.47826086956522
+Assam,North Cachar Hil,Assam,Cachar,282,60.0
+Assam,North Cachar Hil,Assam,Kokrajhar,294,52.17391304347826
+Assam,North Cachar Hil,Assam,South Salmara Mancachar,707,51.42857142857142
+Assam,Sibsagar,Assam,Sivasagar,300,82.35294117647058
+Assam,Sibsagar,Assam,Dibrugarh,286,58.82352941176471
+Assam,Sibsagar,Assam,Biswanath,705,47.05882352941176
+Himachal Pradesh,Bilashpur,Himachal Pradesh,Bilaspur,015,94.11764705882352
+Himachal Pradesh,Bilashpur,Himachal Pradesh,Kinnaur,019,50.0
+Himachal Pradesh,Bilashpur,Himachal Pradesh,Sirmaur,024,50.0
+Himachal Pradesh,Lahul & Spiti,Himachal Pradesh,Lahul And Spiti,021,86.95652173913044
+Himachal Pradesh,Lahul & Spiti,Himachal Pradesh,Bilaspur,015,44.44444444444444
+Himachal Pradesh,Lahul & Spiti,Himachal Pradesh,Kullu,020,26.66666666666667
+Kerala,Eranakulam,Kerala,Ernakulam,555,94.73684210526316
+Kerala,Eranakulam,Kerala,Kollam,559,50.0
+Kerala,Eranakulam,Kerala,Malappuram,562,50.0

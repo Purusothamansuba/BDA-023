@@ -1,0 +1,448 @@
+ICRISAT_State,ICRISAT_District,NWIC_Districts,NWIC_Codes,Match_Type,Match_Status,Remarks
+Andhra Pradesh,Srikakulam,Srikakulam,519,exact,approved,Normalized exact state + district match
+Andhra Pradesh,East Godavari,East Godavari,505,exact,approved,Normalized exact state + district match
+Andhra Pradesh,West Godavari,West Godavari,523,exact,approved,Normalized exact state + district match
+Andhra Pradesh,Krishna,Krishna,510,exact,approved,Normalized exact state + district match
+Andhra Pradesh,Guntur,Guntur,506,exact,approved,Normalized exact state + district match
+Andhra Pradesh,Kurnool,Kurnool,511,exact,approved,Normalized exact state + district match
+Andhra Pradesh,Anantapur,Anantapur,502,exact,approved,Normalized exact state + district match
+Andhra Pradesh,Chittoor,Chittoor,503,exact,approved,Normalized exact state + district match
+Andhra Pradesh,Vizianagaram,Vizianagaram,521,exact,approved,Normalized exact state + district match
+Andhra Pradesh,Prakasam,Prakasam,517,exact,approved,Normalized exact state + district match
+Bihar,Muzaffarpur,Muzaffarpur,208,exact,approved,Normalized exact state + district match
+Bihar,Darbhanga,Darbhanga,195,exact,approved,Normalized exact state + district match
+Bihar,Saharsa,Saharsa,216,exact,approved,Normalized exact state + district match
+Bihar,Saran,Saran,218,exact,approved,Normalized exact state + district match
+Bihar,Patna,Patna,212,exact,approved,Normalized exact state + district match
+Bihar,Bhagalpur,Bhagalpur,192,exact,approved,Normalized exact state + district match
+Bihar,Gaya,Gaya,196,exact,approved,Normalized exact state + district match
+Bihar,Nalanda,Nalanda,209,exact,approved,Normalized exact state + district match
+Bihar,Nawada,Nawada,210,exact,approved,Normalized exact state + district match
+Bihar,Aurangabad,Aurangabad,189,exact,approved,Normalized exact state + district match
+Bihar,Bhojpur,Bhojpur,193,exact,approved,Normalized exact state + district match
+Bihar,Rohtas,Rohtas,215,exact,approved,Normalized exact state + district match
+Bihar,Siwan,Siwan,222,exact,approved,Normalized exact state + district match
+Bihar,Gopalganj,Gopalganj,197,exact,approved,Normalized exact state + district match
+Bihar,Vaishali,Vaishali,224,exact,approved,Normalized exact state + district match
+Bihar,Sitamarhi,Sitamarhi,221,exact,approved,Normalized exact state + district match
+Bihar,Madhubani,Madhubani,206,exact,approved,Normalized exact state + district match
+Bihar,Samastipur,Samastipur,217,exact,approved,Normalized exact state + district match
+Bihar,Begusarai,Begusarai,191,exact,approved,Normalized exact state + district match
+Bihar,Katihar,Katihar,201,exact,approved,Normalized exact state + district match
+Bihar,Jehanabad,Jehanabad,199,exact,approved,Normalized exact state + district match
+Bihar,Madhepura,Madhepura,205,exact,approved,Normalized exact state + district match
+Bihar,Khagaria,Khagaria,202,exact,approved,Normalized exact state + district match
+Bihar,Araria,Araria,188,exact,approved,Normalized exact state + district match
+Bihar,Kishanganj,Kishanganj,203,exact,approved,Normalized exact state + district match
+Bihar,Buxar,Buxar,194,exact,approved,Normalized exact state + district match
+Bihar,Banka,Banka,190,exact,approved,Normalized exact state + district match
+Bihar,Jamui,Jamui,198,exact,approved,Normalized exact state + district match
+Bihar,Supaul,Supaul,223,exact,approved,Normalized exact state + district match
+Bihar,Lakhisarai,Lakhisarai,204,exact,approved,Normalized exact state + district match
+Bihar,Sheohar,Sheohar,220,exact,approved,Normalized exact state + district match
+Gujarat,Amreli,Amreli,439,exact,approved,Normalized exact state + district match
+Gujarat,Banaskantha,Banaskantha,441,exact,approved,Normalized exact state + district match
+Gujarat,Bharuch,Bharuch,442,exact,approved,Normalized exact state + district match
+Gujarat,Vadodara,Vadodara,461,exact,approved,Normalized exact state + district match
+Gujarat,Bhavnagar,Bhavnagar,443,exact,approved,Normalized exact state + district match
+Gujarat,Valsad,Valsad,462,exact,approved,Normalized exact state + district match
+Gujarat,Jamnagar,Jamnagar,447,exact,approved,Normalized exact state + district match
+Gujarat,Junagadh,Junagadh,448,exact,approved,Normalized exact state + district match
+Gujarat,Kheda,Kheda,450,exact,approved,Normalized exact state + district match
+Gujarat,Rajkot,Rajkot,457,exact,approved,Normalized exact state + district match
+Gujarat,Sabarkantha,Sabarkantha,458,exact,approved,Normalized exact state + district match
+Gujarat,Surat,Surat,459,exact,approved,Normalized exact state + district match
+Gujarat,Surendranagar,Surendranagar,460,exact,approved,Normalized exact state + district match
+Gujarat,Gandhinagar,Gandhinagar,446,exact,approved,Normalized exact state + district match
+Haryana,Sirsa,Sirsa,74,exact,approved,Normalized exact state + district match
+Haryana,Bhiwani,Bhiwani,59,exact,approved,Normalized exact state + district match
+Haryana,Jind,Jind,65,exact,approved,Normalized exact state + district match
+Haryana,Mahendragarh,Mahendragarh,69,exact,approved,Normalized exact state + district match
+Haryana,Ambala,Ambala,58,exact,approved,Normalized exact state + district match
+Haryana,Karnal,Karnal,67,exact,approved,Normalized exact state + district match
+Haryana,Kurukshetra,Kurukshetra,68,exact,approved,Normalized exact state + district match
+Haryana,Rohtak,Rohtak,73,exact,approved,Normalized exact state + district match
+Haryana,Faridabad,Faridabad,60,exact,approved,Normalized exact state + district match
+Haryana,Yamunanagar,Yamunanagar,76,exact,approved,Normalized exact state + district match
+Haryana,Kaithal,Kaithal,66,exact,approved,Normalized exact state + district match
+Haryana,Panipat,Panipat,71,exact,approved,Normalized exact state + district match
+Haryana,Rewari,Rewari,72,exact,approved,Normalized exact state + district match
+Haryana,Panchkula,Panchkula,70,exact,approved,Normalized exact state + district match
+Karnataka,Kolar,Kolar,542,exact,approved,Normalized exact state + district match
+Karnataka,Mandya,Mandya,544,exact,approved,Normalized exact state + district match
+Karnataka,Hassan,Hassan,539,exact,approved,Normalized exact state + district match
+Karnataka,Chitradurga,Chitradurga,533,exact,approved,Normalized exact state + district match
+Karnataka,Dharwad,Dharwad,536,exact,approved,Normalized exact state + district match
+Karnataka,Bidar,Bidar,529,exact,approved,Normalized exact state + district match
+Karnataka,Raichur,Raichur,546,exact,approved,Normalized exact state + district match
+Karnataka,Dakshina Kannada,Dakshina Kannada,534,exact,approved,Normalized exact state + district match
+Karnataka,Uttara Kannada,Uttara Kannada,550,exact,approved,Normalized exact state + district match
+Karnataka,Kodagu,Kodagu,541,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Jabalpur,Jabalpur,411,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Balaghat,Balaghat,392,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Chhindwara,Chhindwara,399,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Narsinghpur,Narsinghpur,418,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Seoni,Seoni,428,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Mandla,Mandla,415,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Sagar,Sagar,425,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Damoh,Damoh,400,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Tikamgarh,Tikamgarh,434,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Chhatarpur,Chhatarpur,398,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Panna,Panna,420,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Rewa,Rewa,424,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Sidhi,Sidhi,433,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Satna,Satna,426,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Shahdol,Shahdol,429,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Gwalior,Gwalior,407,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Shivpuri,Shivpuri,432,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Guna,Guna,406,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Datia,Datia,401,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Morena,Morena,417,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Bhind,Bhind,395,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Indore,Indore,410,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Ratlam,Ratlam,423,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Ujjain,Ujjain,435,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Mandsaur,Mandsaur,416,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Dewas,Dewas,402,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Dhar,Dhar,403,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Jhabua,Jhabua,412,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Khargone,Khargone,414,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Sehore,Sehore,427,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Raisen,Raisen,421,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Vidisha,Vidisha,437,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Betul,Betul,394,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Rajgarh,Rajgarh,422,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Shajapur,Shajapur,430,exact,approved,Normalized exact state + district match
+Madhya Pradesh,Bhopal,Bhopal,396,exact,approved,Normalized exact state + district match
+Maharashtra,Thane,Thane,497,exact,approved,Normalized exact state + district match
+Maharashtra,Raigad,Raigad,491,exact,approved,Normalized exact state + district match
+Maharashtra,Ratnagiri,Ratnagiri,492,exact,approved,Normalized exact state + district match
+Maharashtra,Dhule,Dhule,474,exact,approved,Normalized exact state + district match
+Maharashtra,Jalgaon,Jalgaon,478,exact,approved,Normalized exact state + district match
+Maharashtra,Ahmednagar,Ahmednagar,466,exact,approved,Normalized exact state + district match
+Maharashtra,Pune,Pune,490,exact,approved,Normalized exact state + district match
+Maharashtra,Satara,Satara,494,exact,approved,Normalized exact state + district match
+Maharashtra,Sangli,Sangli,493,exact,approved,Normalized exact state + district match
+Maharashtra,Solapur,Solapur,496,exact,approved,Normalized exact state + district match
+Maharashtra,Kolhapur,Kolhapur,480,exact,approved,Normalized exact state + district match
+Maharashtra,Aurangabad,Aurangabad,469,exact,approved,Normalized exact state + district match
+Maharashtra,Parbhani,Parbhani,489,exact,approved,Normalized exact state + district match
+Maharashtra,Beed,Beed,470,exact,approved,Normalized exact state + district match
+Maharashtra,Nanded,Nanded,485,exact,approved,Normalized exact state + district match
+Maharashtra,Osmanabad,Osmanabad,488,exact,approved,Normalized exact state + district match
+Maharashtra,Buldhana,Buldhana,472,exact,approved,Normalized exact state + district match
+Maharashtra,Akola,Akola,467,exact,approved,Normalized exact state + district match
+Maharashtra,Wardha,Wardha,498,exact,approved,Normalized exact state + district match
+Maharashtra,Nagpur,Nagpur,484,exact,approved,Normalized exact state + district match
+Maharashtra,Bhandara,Bhandara,471,exact,approved,Normalized exact state + district match
+Maharashtra,Chandrapur,Chandrapur,473,exact,approved,Normalized exact state + district match
+Maharashtra,Jalna,Jalna,479,exact,approved,Normalized exact state + district match
+Maharashtra,Latur,Latur,481,exact,approved,Normalized exact state + district match
+Maharashtra,Gadchiroli,Gadchiroli,475,exact,approved,Normalized exact state + district match
+Maharashtra,Sindhudurg,Sindhudurg,495,exact,approved,Normalized exact state + district match
+Punjab,Gurdaspur,Gurdaspur,32,exact,approved,Normalized exact state + district match
+Punjab,Amritsar,Amritsar,27,exact,approved,Normalized exact state + district match
+Punjab,Kapurthala,Kapurthala,35,exact,approved,Normalized exact state + district match
+Punjab,Jalandhar,Jalandhar,34,exact,approved,Normalized exact state + district match
+Punjab,Hoshiarpur,Hoshiarpur,33,exact,approved,Normalized exact state + district match
+Punjab,Ludhiana,Ludhiana,36,exact,approved,Normalized exact state + district match
+Punjab,Faridkot,Faridkot,29,exact,approved,Normalized exact state + district match
+Punjab,Sangrur,Sangrur,43,exact,approved,Normalized exact state + district match
+Punjab,Patiala,Patiala,41,exact,approved,Normalized exact state + district match
+Punjab,Mansa,Mansa,37,exact,approved,Normalized exact state + district match
+Punjab,Fatehgarh Sahib,Fatehgarh Sahib,30,exact,approved,Normalized exact state + district match
+Punjab,Moga,Moga,38,exact,approved,Normalized exact state + district match
+Rajasthan,Ajmer,Ajmer,86,exact,approved,Normalized exact state + district match
+Rajasthan,Alwar,Alwar,87,exact,approved,Normalized exact state + district match
+Rajasthan,Banswara,Banswara,88,exact,approved,Normalized exact state + district match
+Rajasthan,Barmer,Barmer,90,exact,approved,Normalized exact state + district match
+Rajasthan,Bharatpur,Bharatpur,91,exact,approved,Normalized exact state + district match
+Rajasthan,Bhilwara,Bhilwara,92,exact,approved,Normalized exact state + district match
+Rajasthan,Bikaner,Bikaner,93,exact,approved,Normalized exact state + district match
+Rajasthan,Bundi,Bundi,94,exact,approved,Normalized exact state + district match
+Rajasthan,Chittorgarh,Chittorgarh,95,exact,approved,Normalized exact state + district match
+Rajasthan,Churu,Churu,96,exact,approved,Normalized exact state + district match
+Rajasthan,Dungarpur,Dungarpur,99,exact,approved,Normalized exact state + district match
+Rajasthan,Ganganagar,Ganganagar,100,exact,approved,Normalized exact state + district match
+Rajasthan,Jaipur,Jaipur,102,exact,approved,Normalized exact state + district match
+Rajasthan,Jaisalmer,Jaisalmer,103,exact,approved,Normalized exact state + district match
+Rajasthan,Jalore,Jalore,104,exact,approved,Normalized exact state + district match
+Rajasthan,Jhalawar,Jhalawar,105,exact,approved,Normalized exact state + district match
+Rajasthan,Jhunjhunu,Jhunjhunu,106,exact,approved,Normalized exact state + district match
+Rajasthan,Jodhpur,Jodhpur,107,exact,approved,Normalized exact state + district match
+Rajasthan,Kota,Kota,109,exact,approved,Normalized exact state + district match
+Rajasthan,Nagaur,Nagaur,110,exact,approved,Normalized exact state + district match
+Rajasthan,Pali,Pali,111,exact,approved,Normalized exact state + district match
+Rajasthan,Sikar,Sikar,114,exact,approved,Normalized exact state + district match
+Rajasthan,Sirohi,Sirohi,115,exact,approved,Normalized exact state + district match
+Rajasthan,Tonk,Tonk,116,exact,approved,Normalized exact state + district match
+Rajasthan,Udaipur,Udaipur,117,exact,approved,Normalized exact state + district match
+Rajasthan,Dholpur,Dholpur,98,exact,approved,Normalized exact state + district match
+Rajasthan,Baran,Baran,89,exact,approved,Normalized exact state + district match
+Rajasthan,Dausa,Dausa,97,exact,approved,Normalized exact state + district match
+Rajasthan,Rajsamand,Rajsamand,112,exact,approved,Normalized exact state + district match
+Rajasthan,Hanumangarh,Hanumangarh,101,exact,approved,Normalized exact state + district match
+Tamil Nadu,Salem,Salem,584,exact,approved,Normalized exact state + district match
+Tamil Nadu,Coimbatore,Coimbatore,569,exact,approved,Normalized exact state + district match
+Tamil Nadu,Thanjavur,Thanjavur,586,exact,approved,Normalized exact state + district match
+Tamil Nadu,Madurai,Madurai,578,exact,approved,Normalized exact state + district match
+Tamil Nadu,The Nilgiris,The Nilgiris,587,exact,approved,Normalized exact state + district match
+Tamil Nadu,Dharmapuri,Dharmapuri,571,exact,approved,Normalized exact state + district match
+Tamil Nadu,Pudukkottai,Pudukkottai,582,exact,approved,Normalized exact state + district match
+Tamil Nadu,Nagapattinam,Nagapattinam,579,exact,approved,Normalized exact state + district match
+Tamil Nadu,Villupuram,Villupuram,596,exact,approved,Normalized exact state + district match
+Tamil Nadu,Karur,Karur,576,exact,approved,Normalized exact state + district match
+Tamil Nadu,Namakkal,Namakkal,580,exact,approved,Normalized exact state + district match
+Tamil Nadu,Theni,Theni,588,exact,approved,Normalized exact state + district match
+Tamil Nadu,Thiruvallur,Thiruvallur,589,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Saharanpur,Saharanpur,177,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Muzaffarnagar,Muzaffarnagar,172,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Meerut,Meerut,169,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Ghaziabad,Ghaziabad,145,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Aligarh,Aligarh,119,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Mathura,Mathura,167,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Agra,Agra,118,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Mainpuri,Mainpuri,166,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Etah,Etah,138,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Bareilly,Bareilly,130,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Budaun,Budaun,133,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Moradabad,Moradabad,171,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Shahjahanpur,Shahjahanpur,180,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Pilibhit,Pilibhit,173,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Rampur,Rampur,176,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Bijnor,Bijnor,132,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Farrukhabad,Farrukhabad,141,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Etawah,Etawah,139,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Fatehpur,Fatehpur,142,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Jhansi,Jhansi,153,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Lalitpur,Lalitpur,161,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Jalaun,Jalaun,151,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Hamirpur,Hamirpur,149,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Banda,Banda,128,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Varanasi,Varanasi,187,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Jaunpur,Jaunpur,152,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Ghazipur,Ghazipur,146,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Ballia,Ballia,126,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Gorakhpur,Gorakhpur,148,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Deoria,Deoria,137,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Basti,Basti,131,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Azamgarh,Azamgarh,123,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Lucknow,Lucknow,162,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Unnao,Unnao,186,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Sitapur,Sitapur,183,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Hardoi,Hardoi,150,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Kheri,Kheri,159,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Gonda,Gonda,147,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Bahraich,Bahraich,125,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Sultanpur,Sultanpur,185,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Pratapgarh,Pratapgarh,174,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Barabanki,Barabanki,129,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Firozabad,Firozabad,143,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Sonbhadra,Sonbhadra,184,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Mau,Mau,168,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Mahoba,Mahoba,165,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Kanpur Nagar,Kanpur Nagar,157,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Kanpur Dehat,Kanpur Dehat,156,exact,approved,Normalized exact state + district match
+Uttar Pradesh,Ambedkar Nagar,Ambedkar Nagar,121,exact,approved,Normalized exact state + district match
+West Bengal,24-Paraganas South,24-Paraganas South,304,exact,approved,Normalized exact state + district match
+West Bengal,24-Paraganas North,24-Paraganas North,303,exact,approved,Normalized exact state + district match
+West Bengal,Nadia,Nadia,320,exact,approved,Normalized exact state + district match
+West Bengal,Murshidabad,Murshidabad,319,exact,approved,Normalized exact state + district match
+West Bengal,Birbhum,Birbhum,307,exact,approved,Normalized exact state + district match
+West Bengal,Bankura,Bankura,305,exact,approved,Normalized exact state + district match
+West Bengal,Hooghly,Hooghly,312,exact,approved,Normalized exact state + district match
+West Bengal,Jhargram,Jhargram,703,exact,approved,Normalized exact state + district match
+West Bengal,Jalpaiguri,Jalpaiguri,314,exact,approved,Normalized exact state + district match
+West Bengal,Darjeeling,Darjeeling,309,exact,approved,Normalized exact state + district match
+West Bengal,Cooch Behar,Cooch Behar,308,exact,approved,Normalized exact state + district match
+West Bengal,Purulia,Purulia,321,exact,approved,Normalized exact state + district match
+Chhattisgarh,Durg,Durg,378,exact,approved,Normalized exact state + district match
+Chhattisgarh,Bastar,Bastar,374,exact,approved,Normalized exact state + district match
+Chhattisgarh,Raipur,Raipur,387,exact,approved,Normalized exact state + district match
+Chhattisgarh,Bilaspur,Bilaspur,375,exact,approved,Normalized exact state + district match
+Chhattisgarh,Raigarh,Raigarh,386,exact,approved,Normalized exact state + district match
+Chhattisgarh,Surguja,Surguja,389,exact,approved,Normalized exact state + district match
+Chhattisgarh,Rajnandgaon,Rajnandgaon,388,exact,approved,Normalized exact state + district match
+Jharkhand,Hazaribagh,Hazaribagh,332,exact,approved,Normalized exact state + district match
+Jharkhand,Dhanbad,Dhanbad,325,exact,approved,Normalized exact state + district match
+Jharkhand,Ranchi,Ranchi,339,exact,approved,Normalized exact state + district match
+Jharkhand,Giridih,Giridih,329,exact,approved,Normalized exact state + district match
+Jharkhand,Godda,Godda,330,exact,approved,Normalized exact state + district match
+Jharkhand,Sahebganj,Sahebganj,340,exact,approved,Normalized exact state + district match
+Jharkhand,Gumla,Gumla,331,exact,approved,Normalized exact state + district match
+Jharkhand,Chatra,Chatra,323,exact,approved,Normalized exact state + district match
+Jharkhand,Bokaro,Bokaro,322,exact,approved,Normalized exact state + district match
+Uttarakhand,Nainital,Nainital,51,exact,approved,Normalized exact state + district match
+Uttarakhand,Chamoli,Chamoli,47,exact,approved,Normalized exact state + district match
+Uttarakhand,Uttar Kashi,Uttar Kashi,57,exact,approved,Normalized exact state + district match
+Uttarakhand,Tehri Garhwal,Tehri Garhwal,55,exact,approved,Normalized exact state + district match
+Uttarakhand,Dehradun,Dehradun,49,exact,approved,Normalized exact state + district match
+Uttarakhand,Haridwar,Haridwar,50,exact,approved,Normalized exact state + district match
+Assam,Cachar,Cachar,282,exact,approved,Normalized exact state + district match
+Assam,Darrang,Darrang,283,exact,approved,Normalized exact state + district match
+Assam,Dibrugarh,Dibrugarh,286,exact,approved,Normalized exact state + district match
+Assam,Goalpara,Goalpara,287,exact,approved,Normalized exact state + district match
+Assam,Kamrup,Kamrup,291,exact,approved,Normalized exact state + district match
+Assam,Karbi Anglong,Karbi Anglong,292,exact,approved,Normalized exact state + district match
+Assam,Lakhimpur,Lakhimpur,295,exact,approved,Normalized exact state + district match
+Assam,Nagaon,Nagaon,297,exact,approved,Normalized exact state + district match
+Assam,Barpeta,Barpeta,280,exact,approved,Normalized exact state + district match
+Assam,Dhubri,Dhubri,285,exact,approved,Normalized exact state + district match
+Assam,Golaghat,Golaghat,288,exact,approved,Normalized exact state + district match
+Assam,Jorhat,Jorhat,290,exact,approved,Normalized exact state + district match
+Assam,Karimganj,Karimganj,293,exact,approved,Normalized exact state + district match
+Assam,Kokrajhar,Kokrajhar,294,exact,approved,Normalized exact state + district match
+Assam,Nalbari,Nalbari,298,exact,approved,Normalized exact state + district match
+Assam,Sonitpur,Sonitpur,301,exact,approved,Normalized exact state + district match
+Assam,Bongaigaon,Bongaigaon,281,exact,approved,Normalized exact state + district match
+Assam,Dhemaji,Dhemaji,284,exact,approved,Normalized exact state + district match
+Assam,Hailakandi,Hailakandi,289,exact,approved,Normalized exact state + district match
+Assam,Marigaon,Marigaon,296,exact,approved,Normalized exact state + district match
+Assam,Tinsukia,Tinsukia,302,exact,approved,Normalized exact state + district match
+Himachal Pradesh,Chamba,Chamba,16,exact,approved,Normalized exact state + district match
+Himachal Pradesh,Hamirpur,Hamirpur,17,exact,approved,Normalized exact state + district match
+Himachal Pradesh,Kangra,Kangra,18,exact,approved,Normalized exact state + district match
+Himachal Pradesh,Kinnaur,Kinnaur,19,exact,approved,Normalized exact state + district match
+Himachal Pradesh,Kullu,Kullu,20,exact,approved,Normalized exact state + district match
+Himachal Pradesh,Solan,Solan,25,exact,approved,Normalized exact state + district match
+Himachal Pradesh,Mandi,Mandi,22,exact,approved,Normalized exact state + district match
+Himachal Pradesh,Shimla,Shimla,23,exact,approved,Normalized exact state + district match
+Himachal Pradesh,Sirmaur,Sirmaur,24,exact,approved,Normalized exact state + district match
+Himachal Pradesh,Una,Una,26,exact,approved,Normalized exact state + district match
+Kerala,Alappuzha,Alappuzha,554,exact,approved,Normalized exact state + district match
+Kerala,Kannur,Kannur,557,exact,approved,Normalized exact state + district match
+Kerala,Idukki,Idukki,556,exact,approved,Normalized exact state + district match
+Kerala,Kottayam,Kottayam,560,exact,approved,Normalized exact state + district match
+Kerala,Kozhikode,Kozhikode,561,exact,approved,Normalized exact state + district match
+Kerala,Malappuram,Malappuram,562,exact,approved,Normalized exact state + district match
+Kerala,Palakkad,Palakkad,563,exact,approved,Normalized exact state + district match
+Kerala,Kollam,Kollam,559,exact,approved,Normalized exact state + district match
+Kerala,Thrissur,Thrissur,566,exact,approved,Normalized exact state + district match
+Kerala,Thiruvananthapuram,Thiruvananthapuram,565,exact,approved,Normalized exact state + district match
+Kerala,Kasaragod,Kasaragod,558,exact,approved,Normalized exact state + district match
+Kerala,Pathanamthitta,Pathanamthitta,564,exact,approved,Normalized exact state + district match
+Kerala,Wayanad,Wayanad,567,exact,approved,Normalized exact state + district match
+Telangana,Hyderabad,Hyderabad,507,exact,approved,Normalized exact state + district match
+Telangana,Nizamabad,Nizamabad,516,exact,approved,Normalized exact state + district match
+Telangana,Medak,Medak,513,exact,approved,Normalized exact state + district match
+Telangana,Mahabubnagar,Mahabubnagar,512,exact,approved,Normalized exact state + district match
+Telangana,Nalgonda,Nalgonda,514,exact,approved,Normalized exact state + district match
+Telangana,Warangal,Warangal,522,exact,approved,Normalized exact state + district match
+Telangana,Khammam,Khammam,509,exact,approved,Normalized exact state + district match
+Telangana,Karimnagar,Karimnagar,508,exact,approved,Normalized exact state + district match
+Telangana,Adilabad,Adilabad,501,exact,approved,Normalized exact state + district match
+Telangana,Rangareddy,Rangareddy,518,exact,approved,Normalized exact state + district match
+Andhra Pradesh,Visakhapatnam,Visakhapatanam,520,spelling,approved,High fuzzy score (96.3%); verify spelling variant; auto-approved after geometry verification
+Andhra Pradesh,S.P.S. Nellore,Spsr Nellore,515,spelling,approved,High fuzzy score (95.2%); verify spelling variant; auto-approved after geometry verification
+Andhra Pradesh,Kadapa YSR,Y.S.R.,504,uncertain,pending,Top fuzzy score 50.0%; manual boundary/name audit required
+Bihar,Purnea,Purnia,214,spelling,approved,High fuzzy score (83.3%); verify spelling variant; auto-approved after geometry verification
+Bihar,Mungair,Munger,207,uncertain,pending,Top fuzzy score 76.9%; manual boundary/name audit required
+Bihar,Champaran (East),Purbi Champaran,213,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required
+Bihar,Champaran (West),Purbi Champaran,213,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required
+Bihar,Bhabhua / Kaimur,Bhagalpur,192,uncertain,pending,Top fuzzy score 54.5%; manual boundary/name audit required
+Bihar,Sheikapura,Sheikhpura,219,spelling,approved,High fuzzy score (90.0%); verify spelling variant; auto-approved after geometry verification
+Gujarat,Ahmedabad,Ahmadabad,438,spelling,approved,High fuzzy score (88.9%); verify spelling variant; auto-approved after geometry verification
+Gujarat,Dangs,Dang,444,spelling,approved,High fuzzy score (88.9%); verify spelling variant; auto-approved after geometry verification
+Gujarat,Kutch,Bharuch,442,uncertain,pending,Top fuzzy score 50.0%; manual boundary/name audit required
+Gujarat,Mehsana,Mahesana,451,spelling,approved,High fuzzy score (80.0%); verify spelling variant; auto-approved after geometry verification
+Gujarat,Panchmahal,Panch Mahals,454,spelling,approved,High fuzzy score (95.2%); verify spelling variant; auto-approved after geometry verification
+Haryana,Hissar,Hisar,63,spelling,approved,High fuzzy score (90.9%); verify spelling variant; auto-approved after geometry verification
+Haryana,Gurgaon,Gurugram,62,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required
+Haryana,Sonepat,Sonipat,75,spelling,approved,High fuzzy score (85.7%); verify spelling variant; auto-approved after geometry verification
+Karnataka,Tumkur,Tumakuru,548,spelling,approved,High fuzzy score (85.7%); verify spelling variant; auto-approved after geometry verification
+Karnataka,Mysore,Mysuru,545,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required
+Karnataka,Shimoge,Shivamogga,547,uncertain,pending,Top fuzzy score 70.6%; manual boundary/name audit required
+Karnataka,Chickmagalur,Chikkamagaluru,532,spelling,approved,High fuzzy score (84.6%); verify spelling variant; auto-approved after geometry verification
+Karnataka,Bellary,Ballari,528,uncertain,pending,Top fuzzy score 71.4%; manual boundary/name audit required
+Karnataka,Belgaum,Belagavi,527,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required
+Karnataka,Bijapur,Vijayapura,530,uncertain,pending,Top fuzzy score 70.6%; manual boundary/name audit required
+Karnataka,Gulbarga,Kalaburagi,538,renamed,approved,Known district rename; confirm boundary continuity; auto-approved after geometry verification
+Karnataka,Bangalore (Rural),Bengaluru Rural,526,split,pending,Historical split/reorganization; verify descendant polygons before union
+Karnataka,Bangalore (Urban),Bengaluru Urban,525,split,pending,Historical split/reorganization; verify descendant polygons before union
+Madhya Pradesh,Khandwa,Harda,408,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required
+Madhya Pradesh,Hoshangabad,Narmadapuram,409,renamed,approved,Known district rename; confirm boundary continuity; auto-approved after geometry verification
+Maharashtra,Nasik,Nashik,487,spelling,approved,High fuzzy score (90.9%); verify spelling variant; auto-approved after geometry verification
+Maharashtra,Amarawati,Amravati,468,spelling,approved,High fuzzy score (82.4%); verify spelling variant; auto-approved after geometry verification
+Maharashtra,Yeotmal,Yavatmal,500,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required
+Orissa,Balasore,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Bolangir,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Cuttack,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Dhenkanal,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Ganjam,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Kalahandi,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Keonjhar,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Koraput,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Mayurbhanja,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Phulbani ( Kandhamal ),,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Puri,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Sambalpur,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Sundargarh,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Bhadrak,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Jagatsinghapur,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Jajapur,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Kendrapara,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Angul,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Gajapati,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Nuapada,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Malkangiri,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Nawarangpur,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Rayagada,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Khurda,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Nayagarh,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Boudh,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Bargarh,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Deogarh,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Jharsuguda,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Orissa,Sonepur,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required
+Punjab,Roopnagar,Rupnagar,42,spelling,approved,High fuzzy score (82.4%); verify spelling variant; auto-approved after geometry verification
+Punjab,Ferozpur,Ferozepur,31,spelling,approved,High fuzzy score (94.1%); verify spelling variant; auto-approved after geometry verification
+Punjab,Bhatinda,Bathinda,28,spelling,approved,High fuzzy score (87.5%); verify spelling variant; auto-approved after geometry verification
+Punjab,S.B.S Nagar,S.A.S Nagar,608,spelling,approved,High fuzzy score (87.5%); verify spelling variant; auto-approved after geometry verification
+Punjab,Shri Mukatsar Sahib,Sri Muktsar Sahib,39,spelling,approved,High fuzzy score (93.8%); verify spelling variant; auto-approved after geometry verification
+Rajasthan,Swami Madhopur,Sawai Madhopur,113,spelling,approved,High fuzzy score (92.3%); verify spelling variant; auto-approved after geometry verification
+Tamil Nadu,Chengalpattu MGR / Kancheepuram,Kanchipuram | Chengalpattu,574 | 730,split,pending,Historical split/reorganization; verify descendant polygons before union
+Tamil Nadu,South Arcot / Cuddalore,Cuddalore,570,split,pending,Historical split/reorganization; verify descendant polygons before union
+Tamil Nadu,North Arcot / Vellore,Vellore,595,split,pending,Historical split/reorganization; verify descendant polygons before union
+Tamil Nadu,Tiruchirapalli / Trichy,Tiruchirappalli,591,spelling,approved,High fuzzy score (80.0%); verify spelling variant; auto-approved after geometry verification
+Tamil Nadu,Ramananthapuram,Ramanathapuram,583,spelling,approved,High fuzzy score (96.6%); verify spelling variant; auto-approved after geometry verification
+Tamil Nadu,Thirunelveli,Tirunelveli,592,spelling,approved,High fuzzy score (95.7%); verify spelling variant; auto-approved after geometry verification
+Tamil Nadu,Kanyakumari,Kanniyakumari,575,spelling,approved,High fuzzy score (91.7%); verify spelling variant; auto-approved after geometry verification
+Tamil Nadu,Periyar (Erode),Erode,573,uncertain,pending,Top fuzzy score 58.8%; manual boundary/name audit required
+Tamil Nadu,Dindigul Anna,Dindigul,572,spelling,approved,High fuzzy score (80.0%); verify spelling variant; auto-approved after geometry verification
+Tamil Nadu,Virudhunagar / Kamarajar,Virudhunagar,597,uncertain,pending,Top fuzzy score 72.7%; manual boundary/name audit required
+Tamil Nadu,Sivagangai / Pasumpon,Sivaganga,585,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required
+Tamil Nadu,Chidambanar / Toothukudi,Thoothukudi,,renamed,pending,Known district rename; confirm boundary continuity; needs NWIC_Codes fix before approval
+Tamil Nadu,Thiruvannamalai,Tiruvannamalai,593,spelling,approved,High fuzzy score (96.6%); verify spelling variant; auto-approved after geometry verification
+Tamil Nadu,Perambular,Perambalur,581,spelling,approved,High fuzzy score (80.0%); verify spelling variant; auto-approved after geometry verification
+Tamil Nadu,Tiruvarur,Thiruvarur,590,spelling,approved,High fuzzy score (94.7%); verify spelling variant; auto-approved after geometry verification
+Uttar Pradesh,Buland Shahar,Bulandshahr,134,spelling,approved,High fuzzy score (95.7%); verify spelling variant; auto-approved after geometry verification
+Uttar Pradesh,Allahabad,Prayagraj,120,renamed,approved,Known district rename; confirm boundary continuity; auto-approved after geometry verification
+Uttar Pradesh,Mirzpur,Mirzapur,170,spelling,approved,High fuzzy score (93.3%); verify spelling variant; auto-approved after geometry verification
+Uttar Pradesh,Rae-Bareily,Rae Bareli,175,spelling,approved,High fuzzy score (84.2%); verify spelling variant; auto-approved after geometry verification
+Uttar Pradesh,Faizabad,Ayodhya,140,renamed,approved,Known district rename; confirm boundary continuity; auto-approved after geometry verification
+Uttar Pradesh,Mahrajgani,Maharajganj,164,spelling,approved,High fuzzy score (85.7%); verify spelling variant; auto-approved after geometry verification
+Uttar Pradesh,Sidharthnagar,Siddharth Nagar,182,spelling,approved,High fuzzy score (96.3%); verify spelling variant; auto-approved after geometry verification
+Uttar Pradesh,Kushi Nagar / Padrauna,Kushi Nagar,160,uncertain,pending,Top fuzzy score 71.4%; manual boundary/name audit required
+Uttar Pradesh,Santh Ravi Das Nagar / Bhadoi,Sant Kabeer Nagar,178,uncertain,pending,Top fuzzy score 52.6%; manual boundary/name audit required
+West Bengal,Burdwan,Purba Bardhaman | Paschim Bardhaman,306 | 704,split,pending,Historical split/reorganization; verify descendant polygons before union
+West Bengal,Malda,Maldah,316,spelling,approved,High fuzzy score (90.9%); verify spelling variant; auto-approved after geometry verification
+West Bengal,Uttar Dinajpur,Dinajpur Uttar,311,uncertain,pending,Top fuzzy score 61.5%; manual boundary/name audit required
+West Bengal,Dakshin Dinajpur,Dinajpur Uttar,311,uncertain,pending,Top fuzzy score 57.1%; manual boundary/name audit required
+West Bengal,East Midnapore / Purba Midnapore,Alipurduar,664,uncertain,pending,Top fuzzy score 43.2%; manual boundary/name audit required
+West Bengal,West Midnapore,Medinipur East,317,uncertain,pending,Top fuzzy score 46.2%; manual boundary/name audit required
+Jharkhand,Santhal Paragana / Dumka,Saraikela Kharsawan,341,uncertain,pending,Top fuzzy score 47.4%; manual boundary/name audit required
+Jharkhand,Palamau,Palamu,338,spelling,approved,High fuzzy score (92.3%); verify spelling variant; auto-approved after geometry verification
+Jharkhand,Devghar / Deogarh,Deoghar,324,uncertain,pending,Top fuzzy score 57.1%; manual boundary/name audit required
+Jharkhand,Lohardagga,Lohardaga,336,spelling,approved,High fuzzy score (94.7%); verify spelling variant; auto-approved after geometry verification
+Jharkhand,Singhbhum East,West Singhbhum,343,uncertain,pending,Top fuzzy score 69.2%; manual boundary/name audit required
+Jharkhand,Singhbhum West,West Singhbhum,343,uncertain,pending,Top fuzzy score 69.2%; manual boundary/name audit required
+Jharkhand,Gadva / Garhwa,Garhwa,328,uncertain,pending,Top fuzzy score 70.6%; manual boundary/name audit required
+Uttarakhand,Almorah,Almora,45,spelling,approved,High fuzzy score (92.3%); verify spelling variant; auto-approved after geometry verification
+Uttarakhand,Pithorgarh,Pithoragarh,53,spelling,approved,High fuzzy score (95.2%); verify spelling variant; auto-approved after geometry verification
+Uttarakhand,Garhwal,Pauri Garhwal,52,uncertain,pending,Top fuzzy score 73.7%; manual boundary/name audit required
+Uttarakhand,Udham Singh Nagar,Udam Singh Nagar,56,spelling,approved,High fuzzy score (96.6%); verify spelling variant; auto-approved after geometry verification
+Assam,North Cachar Hil,Cachar,282,uncertain,pending,Top fuzzy score 60.0%; manual boundary/name audit required
+Assam,Sibsagar,Sivasagar,300,spelling,approved,High fuzzy score (82.4%); verify spelling variant; auto-approved after geometry verification
+Himachal Pradesh,Bilashpur,Bilaspur,15,spelling,approved,High fuzzy score (94.1%); verify spelling variant; auto-approved after geometry verification
+Himachal Pradesh,Lahul & Spiti,Lahul And Spiti,21,spelling,approved,High fuzzy score (87.0%); verify spelling variant; auto-approved after geometry verification
+Kerala,Eranakulam,Ernakulam,555,spelling,approved,High fuzzy score (94.7%); verify spelling variant; auto-approved after geometry verification

@@ -1,0 +1,115 @@
+ICRISAT_State,ICRISAT_District,NWIC_Districts,NWIC_Codes,Match_Type,Match_Status,Remarks,n_polygons,missing_codes,geometry_status
+Andhra Pradesh,Visakhapatnam,Visakhapatanam,520,spelling,pending,High fuzzy score (96.3%); verify spelling variant,1,,resolved
+Andhra Pradesh,S.P.S. Nellore,Spsr Nellore,515,spelling,pending,High fuzzy score (95.2%); verify spelling variant,1,,resolved
+Andhra Pradesh,Kadapa YSR,Y.S.R.,504,uncertain,pending,Top fuzzy score 50.0%; manual boundary/name audit required,1,,resolved
+Bihar,Purnea,Purnia,214,spelling,pending,High fuzzy score (83.3%); verify spelling variant,1,,resolved
+Bihar,Mungair,Munger,207,uncertain,pending,Top fuzzy score 76.9%; manual boundary/name audit required,1,,resolved
+Bihar,Champaran (East),Purbi Champaran,213,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required,1,,resolved
+Bihar,Champaran (West),Purbi Champaran,213,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required,1,,resolved
+Bihar,Bhabhua / Kaimur,Bhagalpur,192,uncertain,pending,Top fuzzy score 54.5%; manual boundary/name audit required,1,,resolved
+Bihar,Sheikapura,Sheikhpura,219,spelling,pending,High fuzzy score (90.0%); verify spelling variant,1,,resolved
+Gujarat,Ahmedabad,Ahmadabad,438,spelling,pending,High fuzzy score (88.9%); verify spelling variant,1,,resolved
+Gujarat,Dangs,Dang,444,spelling,pending,High fuzzy score (88.9%); verify spelling variant,1,,resolved
+Gujarat,Kutch,Bharuch,442,uncertain,pending,Top fuzzy score 50.0%; manual boundary/name audit required,1,,resolved
+Gujarat,Mehsana,Mahesana,451,spelling,pending,High fuzzy score (80.0%); verify spelling variant,1,,resolved
+Gujarat,Panchmahal,Panch Mahals,454,spelling,pending,High fuzzy score (95.2%); verify spelling variant,1,,resolved
+Haryana,Hissar,Hisar,63,spelling,pending,High fuzzy score (90.9%); verify spelling variant,1,,resolved
+Haryana,Gurgaon,Gurugram,62,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required,1,,resolved
+Haryana,Sonepat,Sonipat,75,spelling,pending,High fuzzy score (85.7%); verify spelling variant,1,,resolved
+Karnataka,Tumkur,Tumakuru,548,spelling,pending,High fuzzy score (85.7%); verify spelling variant,1,,resolved
+Karnataka,Mysore,Mysuru,545,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required,1,,resolved
+Karnataka,Shimoge,Shivamogga,547,uncertain,pending,Top fuzzy score 70.6%; manual boundary/name audit required,1,,resolved
+Karnataka,Chickmagalur,Chikkamagaluru,532,spelling,pending,High fuzzy score (84.6%); verify spelling variant,1,,resolved
+Karnataka,Bellary,Ballari,528,uncertain,pending,Top fuzzy score 71.4%; manual boundary/name audit required,1,,resolved
+Karnataka,Belgaum,Belagavi,527,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required,1,,resolved
+Karnataka,Bijapur,Vijayapura,530,uncertain,pending,Top fuzzy score 70.6%; manual boundary/name audit required,1,,resolved
+Karnataka,Gulbarga,Kalaburagi,538,renamed,pending,Known district rename; confirm boundary continuity,1,,resolved
+Karnataka,Bangalore (Rural),Bengaluru Rural,526,split,pending,Historical split/reorganization; verify descendant polygons before union,1,,resolved
+Karnataka,Bangalore (Urban),Bengaluru Urban,525,split,pending,Historical split/reorganization; verify descendant polygons before union,1,,resolved
+Madhya Pradesh,Khandwa,Harda,408,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required,1,,resolved
+Madhya Pradesh,Hoshangabad,Narmadapuram,409,renamed,pending,Known district rename; confirm boundary continuity,1,,resolved
+Maharashtra,Nasik,Nashik,487,spelling,pending,High fuzzy score (90.9%); verify spelling variant,1,,resolved
+Maharashtra,Amarawati,Amravati,468,spelling,pending,High fuzzy score (82.4%); verify spelling variant,1,,resolved
+Maharashtra,Yeotmal,Yavatmal,500,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required,1,,resolved
+Orissa,Balasore,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Bolangir,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Cuttack,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Dhenkanal,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Ganjam,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Kalahandi,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Keonjhar,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Koraput,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Mayurbhanja,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Phulbani ( Kandhamal ),,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Puri,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Sambalpur,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Sundargarh,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Bhadrak,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Jagatsinghapur,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Jajapur,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Kendrapara,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Angul,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Gajapati,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Nuapada,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Malkangiri,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Nawarangpur,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Rayagada,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Khurda,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Nayagarh,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Boudh,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Bargarh,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Deogarh,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Jharsuguda,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Orissa,Sonepur,,,uncertain,pending,Top fuzzy score 0.0%; manual boundary/name audit required,0,,missing_geometry
+Punjab,Roopnagar,Rupnagar,42,spelling,pending,High fuzzy score (82.4%); verify spelling variant,1,,resolved
+Punjab,Ferozpur,Ferozepur,31,spelling,pending,High fuzzy score (94.1%); verify spelling variant,1,,resolved
+Punjab,Bhatinda,Bathinda,28,spelling,pending,High fuzzy score (87.5%); verify spelling variant,1,,resolved
+Punjab,S.B.S Nagar,S.A.S Nagar,608,spelling,pending,High fuzzy score (87.5%); verify spelling variant,1,,resolved
+Punjab,Shri Mukatsar Sahib,Sri Muktsar Sahib,39,spelling,pending,High fuzzy score (93.8%); verify spelling variant,1,,resolved
+Rajasthan,Swami Madhopur,Sawai Madhopur,113,spelling,pending,High fuzzy score (92.3%); verify spelling variant,1,,resolved
+Tamil Nadu,Chengalpattu MGR / Kancheepuram,Kanchipuram | Chengalpattu,574 | 730,split,pending,Historical split/reorganization; verify descendant polygons before union,2,,resolved
+Tamil Nadu,South Arcot / Cuddalore,Cuddalore,570,split,pending,Historical split/reorganization; verify descendant polygons before union,1,,resolved
+Tamil Nadu,North Arcot / Vellore,Vellore,595,split,pending,Historical split/reorganization; verify descendant polygons before union,1,,resolved
+Tamil Nadu,Tiruchirapalli / Trichy,Tiruchirappalli,591,spelling,pending,High fuzzy score (80.0%); verify spelling variant,1,,resolved
+Tamil Nadu,Ramananthapuram,Ramanathapuram,583,spelling,pending,High fuzzy score (96.6%); verify spelling variant,1,,resolved
+Tamil Nadu,Thirunelveli,Tirunelveli,592,spelling,pending,High fuzzy score (95.7%); verify spelling variant,1,,resolved
+Tamil Nadu,Kanyakumari,Kanniyakumari,575,spelling,pending,High fuzzy score (91.7%); verify spelling variant,1,,resolved
+Tamil Nadu,Periyar (Erode),Erode,573,uncertain,pending,Top fuzzy score 58.8%; manual boundary/name audit required,1,,resolved
+Tamil Nadu,Dindigul Anna,Dindigul,572,spelling,pending,High fuzzy score (80.0%); verify spelling variant,1,,resolved
+Tamil Nadu,Virudhunagar / Kamarajar,Virudhunagar,597,uncertain,pending,Top fuzzy score 72.7%; manual boundary/name audit required,1,,resolved
+Tamil Nadu,Sivagangai / Pasumpon,Sivaganga,585,uncertain,pending,Top fuzzy score 66.7%; manual boundary/name audit required,1,,resolved
+Tamil Nadu,Chidambanar / Toothukudi,Thoothukudi,,renamed,pending,Known district rename; confirm boundary continuity,0,,missing_geometry
+Tamil Nadu,Thiruvannamalai,Tiruvannamalai,593,spelling,pending,High fuzzy score (96.6%); verify spelling variant,1,,resolved
+Tamil Nadu,Perambular,Perambalur,581,spelling,pending,High fuzzy score (80.0%); verify spelling variant,1,,resolved
+Tamil Nadu,Tiruvarur,Thiruvarur,590,spelling,pending,High fuzzy score (94.7%); verify spelling variant,1,,resolved
+Uttar Pradesh,Buland Shahar,Bulandshahr,134,spelling,pending,High fuzzy score (95.7%); verify spelling variant,1,,resolved
+Uttar Pradesh,Allahabad,Prayagraj,120,renamed,pending,Known district rename; confirm boundary continuity,1,,resolved
+Uttar Pradesh,Mirzpur,Mirzapur,170,spelling,pending,High fuzzy score (93.3%); verify spelling variant,1,,resolved
+Uttar Pradesh,Rae-Bareily,Rae Bareli,175,spelling,pending,High fuzzy score (84.2%); verify spelling variant,1,,resolved
+Uttar Pradesh,Faizabad,Ayodhya,140,renamed,pending,Known district rename; confirm boundary continuity,1,,resolved
+Uttar Pradesh,Mahrajgani,Maharajganj,164,spelling,pending,High fuzzy score (85.7%); verify spelling variant,1,,resolved
+Uttar Pradesh,Sidharthnagar,Siddharth Nagar,182,spelling,pending,High fuzzy score (96.3%); verify spelling variant,1,,resolved
+Uttar Pradesh,Kushi Nagar / Padrauna,Kushi Nagar,160,uncertain,pending,Top fuzzy score 71.4%; manual boundary/name audit required,1,,resolved
+Uttar Pradesh,Santh Ravi Das Nagar / Bhadoi,Sant Kabeer Nagar,178,uncertain,pending,Top fuzzy score 52.6%; manual boundary/name audit required,1,,resolved
+West Bengal,Burdwan,Purba Bardhaman | Paschim Bardhaman,306 | 704,split,pending,Historical split/reorganization; verify descendant polygons before union,2,,resolved
+West Bengal,Malda,Maldah,316,spelling,pending,High fuzzy score (90.9%); verify spelling variant,1,,resolved
+West Bengal,Uttar Dinajpur,Dinajpur Uttar,311,uncertain,pending,Top fuzzy score 61.5%; manual boundary/name audit required,1,,resolved
+West Bengal,Dakshin Dinajpur,Dinajpur Uttar,311,uncertain,pending,Top fuzzy score 57.1%; manual boundary/name audit required,1,,resolved
+West Bengal,East Midnapore / Purba Midnapore,Alipurduar,664,uncertain,pending,Top fuzzy score 43.2%; manual boundary/name audit required,1,,resolved
+West Bengal,West Midnapore,Medinipur East,317,uncertain,pending,Top fuzzy score 46.2%; manual boundary/name audit required,1,,resolved
+Jharkhand,Santhal Paragana / Dumka,Saraikela Kharsawan,341,uncertain,pending,Top fuzzy score 47.4%; manual boundary/name audit required,1,,resolved
+Jharkhand,Palamau,Palamu,338,spelling,pending,High fuzzy score (92.3%); verify spelling variant,1,,resolved
+Jharkhand,Devghar / Deogarh,Deoghar,324,uncertain,pending,Top fuzzy score 57.1%; manual boundary/name audit required,1,,resolved
+Jharkhand,Lohardagga,Lohardaga,336,spelling,pending,High fuzzy score (94.7%); verify spelling variant,1,,resolved
+Jharkhand,Singhbhum East,West Singhbhum,343,uncertain,pending,Top fuzzy score 69.2%; manual boundary/name audit required,1,,resolved
+Jharkhand,Singhbhum West,West Singhbhum,343,uncertain,pending,Top fuzzy score 69.2%; manual boundary/name audit required,1,,resolved
+Jharkhand,Gadva / Garhwa,Garhwa,328,uncertain,pending,Top fuzzy score 70.6%; manual boundary/name audit required,1,,resolved
+Uttarakhand,Almorah,Almora,45,spelling,pending,High fuzzy score (92.3%); verify spelling variant,1,,resolved
+Uttarakhand,Pithorgarh,Pithoragarh,53,spelling,pending,High fuzzy score (95.2%); verify spelling variant,1,,resolved
+Uttarakhand,Garhwal,Pauri Garhwal,52,uncertain,pending,Top fuzzy score 73.7%; manual boundary/name audit required,1,,resolved
+Uttarakhand,Udham Singh Nagar,Udam Singh Nagar,56,spelling,pending,High fuzzy score (96.6%); verify spelling variant,1,,resolved
+Assam,North Cachar Hil,Cachar,282,uncertain,pending,Top fuzzy score 60.0%; manual boundary/name audit required,1,,resolved
+Assam,Sibsagar,Sivasagar,300,spelling,pending,High fuzzy score (82.4%); verify spelling variant,1,,resolved
+Himachal Pradesh,Bilashpur,Bilaspur,15,spelling,pending,High fuzzy score (94.1%); verify spelling variant,1,,resolved
+Himachal Pradesh,Lahul & Spiti,Lahul And Spiti,21,spelling,pending,High fuzzy score (87.0%); verify spelling variant,1,,resolved
+Kerala,Eranakulam,Ernakulam,555,spelling,pending,High fuzzy score (94.7%); verify spelling variant,1,,resolved

@@ -1,0 +1,115 @@
+State Code,Dist Code,State Name,Dist Name
+1,45,Andhra Pradesh,Visakhapatnam
+1,50,Andhra Pradesh,S.P.S. Nellore
+1,53,Andhra Pradesh,Kadapa YSR
+2,905,Bihar,Purnea
+2,908,Bihar,Mungair
+2,925,Bihar,Champaran (East)
+2,926,Bihar,Champaran (West)
+2,948,Bihar,Bhabhua / Kaimur
+2,958,Bihar,Sheikapura
+3,121,Gujarat,Ahmedabad
+3,128,Gujarat,Dangs
+3,132,Gujarat,Kutch
+3,133,Gujarat,Mehsana
+3,134,Gujarat,Panchmahal
+4,177,Haryana,Hissar
+4,180,Haryana,Gurgaon
+4,187,Haryana,Sonepat
+5,66,Karnataka,Tumkur
+5,67,Karnataka,Mysore
+5,70,Karnataka,Shimoge
+5,71,Karnataka,Chickmagalur
+5,73,Karnataka,Bellary
+5,75,Karnataka,Belgaum
+5,76,Karnataka,Bijapur
+5,79,Karnataka,Gulbarga
+5,549,Karnataka,Bangalore (Rural)
+5,550,Karnataka,Bangalore (Urban)
+6,36,Madhya Pradesh,Khandwa
+6,43,Madhya Pradesh,Hoshangabad
+7,99,Maharashtra,Nasik
+7,115,Maharashtra,Amarawati
+7,116,Maharashtra,Yeotmal
+8,701,Orissa,Balasore
+8,702,Orissa,Bolangir
+8,703,Orissa,Cuttack
+8,704,Orissa,Dhenkanal
+8,705,Orissa,Ganjam
+8,706,Orissa,Kalahandi
+8,707,Orissa,Keonjhar
+8,708,Orissa,Koraput
+8,709,Orissa,Mayurbhanja
+8,710,Orissa,Phulbani ( Kandhamal )
+8,711,Orissa,Puri
+8,712,Orissa,Sambalpur
+8,713,Orissa,Sundargarh
+8,714,Orissa,Bhadrak
+8,716,Orissa,Jagatsinghapur
+8,717,Orissa,Jajapur
+8,718,Orissa,Kendrapara
+8,719,Orissa,Angul
+8,720,Orissa,Gajapati
+8,721,Orissa,Nuapada
+8,722,Orissa,Malkangiri
+8,723,Orissa,Nawarangpur
+8,724,Orissa,Rayagada
+8,725,Orissa,Khurda
+8,726,Orissa,Nayagarh
+8,728,Orissa,Boudh
+8,729,Orissa,Bargarh
+8,730,Orissa,Deogarh
+8,731,Orissa,Jharsuguda
+8,732,Orissa,Sonepur
+9,170,Punjab,Roopnagar
+9,172,Punjab,Ferozpur
+9,174,Punjab,Bhatinda
+9,1017,Punjab,S.B.S Nagar
+9,1018,Punjab,Shri Mukatsar Sahib
+10,160,Rajasthan,Swami Madhopur
+11,83,Tamil Nadu,Chengalpattu MGR / Kancheepuram
+11,84,Tamil Nadu,South Arcot / Cuddalore
+11,85,Tamil Nadu,North Arcot / Vellore
+11,88,Tamil Nadu,Tiruchirapalli / Trichy
+11,91,Tamil Nadu,Ramananthapuram
+11,92,Tamil Nadu,Thirunelveli
+11,94,Tamil Nadu,Kanyakumari
+11,507,Tamil Nadu,Periyar (Erode)
+11,509,Tamil Nadu,Dindigul Anna
+11,510,Tamil Nadu,Virudhunagar / Kamarajar
+11,512,Tamil Nadu,Sivagangai / Pasumpon
+11,513,Tamil Nadu,Chidambanar / Toothukudi
+11,521,Tamil Nadu,Thiruvannamalai
+11,1024,Tamil Nadu,Perambular
+11,1026,Tamil Nadu,Tiruvarur
+12,192,Uttar Pradesh,Buland Shahar
+12,210,Uttar Pradesh,Allahabad
+12,217,Uttar Pradesh,Mirzpur
+12,227,Uttar Pradesh,Rae-Bareily
+12,231,Uttar Pradesh,Faizabad
+12,531,Uttar Pradesh,Mahrajgani
+12,532,Uttar Pradesh,Sidharthnagar
+12,1029,Uttar Pradesh,Kushi Nagar / Padrauna
+12,1044,Uttar Pradesh,Santh Ravi Das Nagar / Bhadoi
+13,805,West Bengal,Burdwan
+13,814,West Bengal,Malda
+13,819,West Bengal,Uttar Dinajpur
+13,820,West Bengal,Dakshin Dinajpur
+13,823,West Bengal,East Midnapore / Purba Midnapore
+13,824,West Bengal,West Midnapore
+15,910,Jharkhand,Santhal Paragana / Dumka
+15,915,Jharkhand,Palamau
+15,940,Jharkhand,Devghar / Deogarh
+15,941,Jharkhand,Lohardagga
+15,943,Jharkhand,Singhbhum East
+15,944,Jharkhand,Singhbhum West
+15,954,Jharkhand,Gadva / Garhwa
+16,238,Uttarakhand,Almorah
+16,239,Uttarakhand,Pithorgarh
+16,243,Uttarakhand,Garhwal
+16,1030,Uttarakhand,Udham Singh Nagar
+17,608,Assam,North Cachar Hil
+17,610,Assam,Sibsagar
+18,626,Himachal Pradesh,Bilashpur
+18,632,Himachal Pradesh,Lahul & Spiti
+19,653,Kerala,Eranakulam

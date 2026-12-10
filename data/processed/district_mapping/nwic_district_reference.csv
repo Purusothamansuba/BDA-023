@@ -1,0 +1,734 @@
+state_name,district,dtcode
+Manipur,Kamjong,717
+Madhya Pradesh,Anuppur,390
+Madhya Pradesh,Ashoknagar,391
+Madhya Pradesh,Balaghat,392
+Madhya Pradesh,Harda,408
+Madhya Pradesh,Narmadapuram,409
+Madhya Pradesh,Indore,410
+Madhya Pradesh,Jabalpur,411
+Madhya Pradesh,Jhabua,412
+Madhya Pradesh,Katni,413
+Madhya Pradesh,Khargone,414
+Madhya Pradesh,Mandla,415
+Puducherry,Pondicherry,600
+Puducherry,Yanam,601
+Rajasthan,Jaipur,102
+Rajasthan,Jaisalmer,103
+Rajasthan,Jalore,104
+Rajasthan,Jhalawar,105
+Rajasthan,Jhunjhunu,106
+Rajasthan,Jodhpur,107
+Rajasthan,Karauli,108
+Rajasthan,Kota,109
+Rajasthan,Nagaur,110
+Rajasthan,Pali,111
+Rajasthan,Rajsamand,112
+Rajasthan,Sawai Madhopur,113
+Uttar Pradesh,Siddharth Nagar,182
+Uttar Pradesh,Sitapur,183
+Uttar Pradesh,Sonbhadra,184
+Uttar Pradesh,Sultanpur,185
+Uttar Pradesh,Unnao,186
+Uttar Pradesh,Varanasi,187
+Uttar Pradesh,Kasganj,633
+Uttar Pradesh,Amethi,640
+Uttar Pradesh,Sambhal,659
+Uttar Pradesh,Shamli,660
+Uttar Pradesh,Hapur,661
+West Bengal,24 Paraganas North,303
+West Bengal,24 Paraganas South,304
+West Bengal,Bankura,305
+West Bengal,Purba Bardhaman,306
+West Bengal,Birbhum,307
+West Bengal,Coochbehar,308
+West Bengal,Darjeeling,309
+West Bengal,Dinajpur Dakshin,310
+Andaman & Nicobar Island,South Andamans,602
+Andaman & Nicobar Island,Nicobars,603
+Andaman & Nicobar Island,North And Middle Andaman,632
+Andhra Pradesh,Anantapur,502
+Andhra Pradesh,Chittoor,503
+Andhra Pradesh,Y.S.R.,504
+Andhra Pradesh,East Godavari,505
+Andhra Pradesh,Guntur,506
+Andhra Pradesh,Krishna,510
+Andhra Pradesh,Kurnool,511
+Andhra Pradesh,Spsr Nellore,515
+Andhra Pradesh,Prakasam,517
+Andhra Pradesh,Srikakulam,519
+Andhra Pradesh,Visakhapatanam,520
+Andhra Pradesh,Vizianagaram,521
+Andhra Pradesh,West Godavari,523
+Arunanchal Pradesh,Changlang,229
+Arunanchal Pradesh,Dibang Valley,230
+Arunanchal Pradesh,East Kameng,231
+Arunanchal Pradesh,Lohit,234
+Arunanchal Pradesh,Lower Dibang Valley,235
+Arunanchal Pradesh,Lower Subansiri,236
+Arunanchal Pradesh,East Siang,232
+Arunanchal Pradesh,Kurung Kumey,233
+Arunanchal Pradesh,Papum Pare,237
+Arunanchal Pradesh,Tawang,238
+Arunanchal Pradesh,Tirap,239
+Arunanchal Pradesh,Upper Siang,240
+Arunanchal Pradesh,Upper Subansiri,241
+Arunanchal Pradesh,West Kameng,242
+Arunanchal Pradesh,West Siang,243
+Arunanchal Pradesh,Anjaw,628
+Arunanchal Pradesh,Longding,666
+Arunanchal Pradesh,Kra Daadi,677
+Arunanchal Pradesh,Namsai,678
+Arunanchal Pradesh,Siang,679
+Bihar,Araria,188
+Bihar,Aurangabad,189
+Arunanchal Pradesh,Kamle,718
+Arunanchal Pradesh,Lower Siang,719
+Bihar,Banka,190
+Bihar,Begusarai,191
+Bihar,Bhagalpur,192
+Bihar,Bhojpur,193
+Bihar,Buxar,194
+Bihar,Darbhanga,195
+Bihar,Gaya,196
+Bihar,Gopalganj,197
+Arunanchal Pradesh,Pakke Kessang,723
+Bihar,Jamui,198
+Bihar,Jehanabad,199
+Arunanchal Pradesh,Leparada,724
+Bihar,Kaimur (Bhabua),200
+Bihar,Katihar,201
+Arunanchal Pradesh,Shi Yomi,725
+Assam,Barpeta,280
+Assam,Bongaigaon,281
+Assam,Cachar,282
+Assam,Darrang,283
+Assam,Dhemaji,284
+Assam,Dhubri,285
+Assam,Dibrugarh,286
+Assam,Goalpara,287
+Assam,Golaghat,288
+Assam,Hailakandi,289
+Assam,Jorhat,290
+Assam,Kamrup,291
+Assam,Karbi Anglong,292
+Assam,Karimganj,293
+Assam,Kokrajhar,294
+Assam,Lakhimpur,295
+Assam,Marigaon,296
+Assam,Nagaon,297
+Assam,Nalbari,298
+Assam,Dima Hasao,299
+Assam,Sivasagar,300
+Assam,Sonitpur,301
+Assam,Tinsukia,302
+Assam,Chirang,612
+Assam,Baksa,616
+Assam,Udalguri,617
+Assam,Kamrup Metro,618
+Assam,Biswanath,705
+Assam,Majuli,706
+Assam,South Salmara Mancachar,707
+Assam,Charaideo,708
+Assam,Hojai,709
+Assam,West Karbi Anglong,710
+Bihar,Khagaria,202
+Bihar,Kishanganj,203
+Bihar,Lakhisarai,204
+Bihar,Madhepura,205
+Bihar,Madhubani,206
+Bihar,Munger,207
+Bihar,Muzaffarpur,208
+Bihar,Nalanda,209
+Bihar,Nawada,210
+Bihar,Pashchim Champaran,211
+Bihar,Patna,212
+Bihar,Purbi Champaran,213
+Bihar,Purnia,214
+Bihar,Rohtas,215
+Bihar,Saharsa,216
+Bihar,Samastipur,217
+Bihar,Saran,218
+Bihar,Sheikhpura,219
+Bihar,Sheohar,220
+Bihar,Sitamarhi,221
+Bihar,Siwan,222
+Bihar,Supaul,223
+Bihar,Vaishali,224
+Bihar,Arwal,611
+Chhattisgarh,Bastar,374
+Chhattisgarh,Bilaspur,375
+Chhattisgarh,Dantewada,376
+Chhattisgarh,Dhamtari,377
+Chhattisgarh,Durg,378
+Chhattisgarh,Janjgir-Champa,379
+Chhattisgarh,Jashpur,380
+Chhattisgarh,Kanker,381
+Chhattisgarh,Kabirdham,382
+Chhattisgarh,Korba,383
+Chhattisgarh,Korea,384
+Chhattisgarh,Mahasamund,385
+Chhattisgarh,Raigarh,386
+Chhattisgarh,Raipur,387
+Chhattisgarh,Rajnandgaon,388
+Chhattisgarh,Surguja,389
+Chhattisgarh,Bijapur,636
+Chhattisgarh,Narayanpur,637
+Chhattisgarh,Sukma,642
+Chhattisgarh,Kondagaon,643
+Chhattisgarh,Baloda Bazar,644
+Chhattisgarh,Gariyaband,645
+Chhattisgarh,Balod,646
+Chhattisgarh,Mungeli,647
+Chhattisgarh,Surajpur,648
+Chhattisgarh,Balrampur,649
+Chhattisgarh,Bemetara,650
+Chhattisgarh,Gaurella Pendra Marwahi,734
+Chandigarh,Chandigarh,044
+Dadra & Nagar Havelli and Daman & Diu,Daman,463
+Delhi,New Delhi,079
+Delhi,North,080
+Delhi,North East,081
+Delhi,North West,082
+Delhi,South,083
+Delhi,South West,084
+Delhi,West,085
+Delhi,South East,670
+Delhi,Shahdara,671
+Dadra & Nagar Havelli and Daman & Diu,Diu,464
+Delhi,Central,077
+Dadra & Nagar Havelli and Daman & Diu,Dadra And Nagar Haveli,465
+Goa,North Goa,551
+Goa,South Goa,552
+Gujarat,Ahmadabad,438
+Gujarat,Amreli,439
+Delhi,East,078
+Gujarat,Anand,440
+Gujarat,Banas Kantha,441
+Gujarat,Bharuch,442
+Gujarat,Bhavnagar,443
+Gujarat,Dang,444
+Gujarat,Dohad,445
+Gujarat,Gandhinagar,446
+Gujarat,Jamnagar,447
+Gujarat,Junagadh,448
+Gujarat,Kachchh,449
+Gujarat,Kheda,450
+Gujarat,Mahesana,451
+Gujarat,Narmada,452
+Gujarat,Navsari,453
+Gujarat,Panch Mahals,454
+Gujarat,Patan,455
+Gujarat,Porbandar,456
+Gujarat,Rajkot,457
+Gujarat,Sabar Kantha,458
+Gujarat,Surat,459
+Gujarat,Surendranagar,460
+Gujarat,Vadodara,461
+Gujarat,Valsad,462
+Gujarat,Tapi,641
+Gujarat,Chhotaudepur,668
+Gujarat,Mahisagar,669
+Gujarat,Arvalli,672
+Gujarat,Morbi,673
+Gujarat,Devbhumi Dwarka,674
+Gujarat,Gir Somnath,675
+Gujarat,Botad,676
+Himachal Pradesh,Bilaspur,015
+Himachal Pradesh,Chamba,016
+Himachal Pradesh,Hamirpur,017
+Himachal Pradesh,Kangra,018
+Himachal Pradesh,Kinnaur,019
+Himachal Pradesh,Kullu,020
+Himachal Pradesh,Lahul And Spiti,021
+Himachal Pradesh,Mandi,022
+Himachal Pradesh,Shimla,023
+Himachal Pradesh,Sirmaur,024
+Himachal Pradesh,Solan,025
+Himachal Pradesh,Una,026
+Haryana,Ambala,058
+Haryana,Bhiwani,059
+Haryana,Faridabad,060
+Haryana,Fatehabad,061
+Haryana,Gurugram,062
+Haryana,Hisar,063
+Haryana,Jhajjar,064
+Haryana,Jind,065
+Haryana,Kaithal,066
+Haryana,Karnal,067
+Haryana,Kurukshetra,068
+Haryana,Mahendragarh,069
+Haryana,Panchkula,070
+Haryana,Panipat,071
+Haryana,Rewari,072
+Haryana,Rohtak,073
+Haryana,Sirsa,074
+Haryana,Sonipat,075
+Haryana,Yamunanagar,076
+Haryana,Nuh,604
+Haryana,Palwal,619
+Haryana,Charki Dadri,701
+Jharkhand,Bokaro,322
+Jharkhand,Chatra,323
+Jharkhand,Deoghar,324
+Jharkhand,Dhanbad,325
+Jharkhand,Dumka,326
+Jharkhand,East Singhbum,327
+Jharkhand,Garhwa,328
+Jharkhand,Giridih,329
+Jharkhand,Godda,330
+Jharkhand,Gumla,331
+Jharkhand,Hazaribagh,332
+Jharkhand,Jamtara,333
+Jharkhand,Koderma,334
+Jharkhand,Latehar,335
+Jharkhand,Lohardaga,336
+Jharkhand,Pakur,337
+Jharkhand,Palamu,338
+Jharkhand,Ranchi,339
+Jharkhand,Sahebganj,340
+Jharkhand,Saraikela Kharsawan,341
+Jharkhand,Simdega,342
+Jharkhand,West Singhbhum,343
+Jharkhand,Khunti,606
+Jharkhand,Ramgarh,607
+Jammu & Kashmir,Anantnag,001
+Jammu & Kashmir,Budgam,002
+Jammu & Kashmir,Baramulla,003
+Jammu & Kashmir,Doda,004
+Jammu & Kashmir,Jammu,005
+Jammu & Kashmir,Kathua,007
+Jammu & Kashmir,Kupwara,008
+Jammu & Kashmir,Poonch,010
+Jammu & Kashmir,Pulwama,011
+Jammu & Kashmir,Rajouri,012
+Jammu & Kashmir,Srinagar,013
+Jammu & Kashmir,Udhampur,014
+Jammu & Kashmir,Kishtwar,620
+Jammu & Kashmir,Ramban,621
+Jammu & Kashmir,Kulgam,622
+Jammu & Kashmir,Bandipora,623
+Jammu & Kashmir,Samba,624
+Jammu & Kashmir,Shopian,625
+Jammu & Kashmir,Ganderbal,626
+Jammu & Kashmir,Reasi,627
+Karnataka,Bagalkote,524
+Karnataka,Bengaluru Urban,525
+Karnataka,Bengaluru Rural,526
+Karnataka,Belagavi,527
+Karnataka,Ballari,528
+Karnataka,Bidar,529
+Karnataka,Vijayapura,530
+Karnataka,Chamarajanagara,531
+Karnataka,Chikkamagaluru,532
+Karnataka,Chitradurga,533
+Karnataka,Dakshina Kannada,534
+Karnataka,Davangere,535
+Karnataka,Dharwad,536
+Karnataka,Gadag,537
+Karnataka,Kalaburagi,538
+Karnataka,Hassan,539
+Karnataka,Haveri,540
+Karnataka,Kodagu,541
+Karnataka,Kolar,542
+Karnataka,Koppal,543
+Karnataka,Mandya,544
+Karnataka,Mysuru,545
+Karnataka,Raichur,546
+Karnataka,Shivamogga,547
+Karnataka,Tumakuru,548
+Karnataka,Udupi,549
+Karnataka,Uttara Kannada,550
+Karnataka,Chikkaballapura,630
+Karnataka,Ramanagara,631
+Karnataka,Yadgir,635
+Kerala,Alappuzha,554
+Kerala,Ernakulam,555
+Kerala,Idukki,556
+Kerala,Kannur,557
+Kerala,Kasaragod,558
+Kerala,Kollam,559
+Kerala,Kottayam,560
+Kerala,Kozhikode,561
+Kerala,Malappuram,562
+Kerala,Palakkad,563
+Kerala,Pathanamthitta,564
+Kerala,Thiruvananthapuram,565
+Kerala,Thrissur,566
+Kerala,Wayanad,567
+Lakshadweep,Lakshadweep District,553
+Ladakh,Kargil,006
+Ladakh,Leh Ladakh,009
+Maharashtra,Ahmednagar,466
+Maharashtra,Akola,467
+Maharashtra,Amravati,468
+Maharashtra,Aurangabad,469
+Maharashtra,Beed,470
+Maharashtra,Bhandara,471
+Maharashtra,Buldhana,472
+Maharashtra,Chandrapur,473
+Maharashtra,Dhule,474
+Maharashtra,Gadchiroli,475
+Maharashtra,Gondia,476
+Maharashtra,Hingoli,477
+Maharashtra,Jalgaon,478
+Maharashtra,Jalna,479
+Maharashtra,Kolhapur,480
+Maharashtra,Latur,481
+Maharashtra,Mumbai Suburban,483
+Maharashtra,Nagpur,484
+Maharashtra,Nanded,485
+Maharashtra,Nandurbar,486
+Maharashtra,Nashik,487
+Maharashtra,Osmanabad,488
+Maharashtra,Parbhani,489
+Maharashtra,Pune,490
+Maharashtra,Raigad,491
+Maharashtra,Ratnagiri,492
+Maharashtra,Sangli,493
+Maharashtra,Satara,494
+Maharashtra,Sindhudurg,495
+Maharashtra,Solapur,496
+Maharashtra,Thane,497
+Maharashtra,Wardha,498
+Maharashtra,Washim,499
+Maharashtra,Yavatmal,500
+Maharashtra,Palghar,665
+Meghalaya,East Garo Hills,273
+Meghalaya,East Khasi Hills,274
+Meghalaya,West Jaintia Hills,275
+Meghalaya,Ri Bhoi,276
+Meghalaya,South Garo Hills,277
+Meghalaya,West Garo Hills,278
+Meghalaya,West Khasi Hills,279
+Meghalaya,North Garo Hills,656
+Meghalaya,East Jaintia Hills,657
+Meghalaya,South West Khasi Hills,658
+Meghalaya,South West Garo Hills,663
+Manipur,Imphal East,255
+Manipur,Imphal West,256
+Mizoram,Saiha,267
+Mizoram,Serchhip,268
+Nagaland,Dimapur,244
+Nagaland,Kohima,245
+Nagaland,Mokokchung,246
+Nagaland,Mon,247
+Nagaland,Phek,248
+Manipur,Bishnupur,252
+Manipur,Chandel,253
+Manipur,Churachandpur,254
+Manipur,Senapati,257
+Manipur,Tamenglong,258
+Manipur,Noney,714
+Manipur,Pherzawl,715
+Nagaland,Tuensang,249
+Manipur,Thoubal,259
+Manipur,Ukhrul,260
+Madhya Pradesh,Rajgarh,422
+Madhya Pradesh,Ratlam,423
+Madhya Pradesh,Rewa,424
+Madhya Pradesh,Sagar,425
+Madhya Pradesh,Satna,426
+Madhya Pradesh,Sehore,427
+Madhya Pradesh,Seoni,428
+Madhya Pradesh,Shahdol,429
+Madhya Pradesh,Shajapur,430
+Manipur,Kakching,711
+Manipur,Kangpokpi,712
+Manipur,Jiribam,713
+Madhya Pradesh,Sheopur,431
+Madhya Pradesh,Shivpuri,432
+Madhya Pradesh,Sidhi,433
+Madhya Pradesh,Tikamgarh,434
+Madhya Pradesh,Ujjain,435
+Madhya Pradesh,Umaria,436
+Madhya Pradesh,Vidisha,437
+Madhya Pradesh,Singrauli,638
+Madhya Pradesh,Alirajpur,639
+Madhya Pradesh,Agar Malwa,667
+Madhya Pradesh,Niwari,722
+Mizoram,Aizawl,261
+Mizoram,Champhai,262
+Mizoram,Kolasib,263
+Mizoram,Lawngtlai,264
+Mizoram,Lunglei,265
+Mizoram,Mamit,266
+Manipur,Tengnoupal,716
+Madhya Pradesh,Barwani,393
+Madhya Pradesh,Betul,394
+Madhya Pradesh,Bhind,395
+Madhya Pradesh,Bhopal,396
+Madhya Pradesh,Burhanpur,397
+Madhya Pradesh,Chhatarpur,398
+Madhya Pradesh,Chhindwara,399
+Madhya Pradesh,Damoh,400
+Madhya Pradesh,Datia,401
+Madhya Pradesh,Dewas,402
+Madhya Pradesh,Dhar,403
+Madhya Pradesh,Dindori,404
+Madhya Pradesh,East Nimar,405
+Madhya Pradesh,Guna,406
+Madhya Pradesh,Gwalior,407
+Madhya Pradesh,Mandsaur,416
+Madhya Pradesh,Morena,417
+Madhya Pradesh,Narsinghpur,418
+Madhya Pradesh,Neemuch,419
+Madhya Pradesh,Panna,420
+Madhya Pradesh,Raisen,421
+Nagaland,Wokha,250
+Nagaland,Zunheboto,251
+Nagaland,Peren,613
+Nagaland,Kiphire,614
+Nagaland,Longleng,615
+Odisha,Anugul,344
+Odisha,Balangir,345
+Odisha,Baleshwar,346
+Odisha,Bargarh,347
+Odisha,Bhadrak,348
+Odisha,Boudh,349
+Odisha,Cuttack,350
+Odisha,Deogarh,351
+Odisha,Dhenkanal,352
+Odisha,Gajapati,353
+Odisha,Ganjam,354
+Odisha,Jagatsinghapur,355
+Odisha,Jajapur,356
+Odisha,Jharsuguda,357
+Odisha,Kalahandi,358
+Odisha,Kandhamal,359
+Odisha,Kendrapara,360
+Odisha,Kendujhar,361
+Odisha,Khordha,362
+Odisha,Koraput,363
+Odisha,Malkangiri,364
+Odisha,Mayurbhanj,365
+Odisha,Nabarangpur,366
+Odisha,Nayagarh,367
+Odisha,Nuapada,368
+Odisha,Puri,369
+Odisha,Rayagada,370
+Odisha,Sambalpur,371
+Odisha,Sonepur,372
+Odisha,Sundargarh,373
+Punjab,Amritsar,027
+Punjab,Bathinda,028
+Punjab,Faridkot,029
+Punjab,Fatehgarh Sahib,030
+Punjab,Ferozepur,031
+Punjab,Gurdaspur,032
+Punjab,Hoshiarpur,033
+Punjab,Jalandhar,034
+Punjab,Kapurthala,035
+Punjab,Ludhiana,036
+Punjab,Mansa,037
+Punjab,Moga,038
+Punjab,Sri Muktsar Sahib,039
+Punjab,Shahid Bhagat Singh Nagar,040
+Punjab,Patiala,041
+Punjab,Rupnagar,042
+Punjab,Sangrur,043
+Punjab,Barnala,605
+Punjab,S.A.S Nagar,608
+Punjab,Tarn Taran,609
+Punjab,Fazilka,651
+Punjab,Pathankot,662
+Puducherry,Karaikal,598
+Puducherry,Mahe,599
+Rajasthan,Ajmer,086
+Rajasthan,Alwar,087
+Rajasthan,Banswara,088
+Rajasthan,Baran,089
+Rajasthan,Barmer,090
+Rajasthan,Bharatpur,091
+Rajasthan,Bhilwara,092
+Rajasthan,Bikaner,093
+Rajasthan,Bundi,094
+Rajasthan,Chittorgarh,095
+Rajasthan,Churu,096
+Rajasthan,Dausa,097
+Rajasthan,Dholpur,098
+Rajasthan,Dungarpur,099
+Rajasthan,Ganganagar,100
+Rajasthan,Hanumangarh,101
+Rajasthan,Sikar,114
+Rajasthan,Sirohi,115
+Rajasthan,Tonk,116
+Rajasthan,Udaipur,117
+Rajasthan,Pratapgarh,629
+Sikkim,Gangtok,225
+Sikkim,Mangan,226
+Sikkim,Namchi,227
+Sikkim,Gyalshing,228
+Tamil Nadu,Pudukkottai,582
+Tamil Nadu,Ramanathapuram,583
+Tamil Nadu,Salem,584
+Tamil Nadu,Sivaganga,585
+Tamil Nadu,Thanjavur,586
+Tamil Nadu,The Nilgiris,587
+Tamil Nadu,Theni,588
+Tamil Nadu,Thiruvallur,589
+Tamil Nadu,Thiruvarur,590
+Tamil Nadu,Chennai,568
+Tamil Nadu,Coimbatore,569
+Tamil Nadu,Cuddalore,570
+Tamil Nadu,Dharmapuri,571
+Tamil Nadu,Dindigul,572
+Tamil Nadu,Erode,573
+Tamil Nadu,Kanchipuram,574
+Tamil Nadu,Kanniyakumari,575
+Tamil Nadu,Karur,576
+Tamil Nadu,Krishnagiri,577
+Tamil Nadu,Madurai,578
+Tamil Nadu,Nagapattinam,579
+Tamil Nadu,Namakkal,580
+Tamil Nadu,Perambalur,581
+Tamil Nadu,Tiruchirappalli,591
+Tamil Nadu,Tirunelveli,592
+Tamil Nadu,Tiruvannamalai,593
+Tamil Nadu,Tuticorin,594
+Tamil Nadu,Vellore,595
+Tamil Nadu,Villupuram,596
+Tamil Nadu,Virudhunagar,597
+Tamil Nadu,Ariyalur,610
+Tamil Nadu,Tiruppur,634
+Tamil Nadu,Kallakurichi,729
+Tamil Nadu,Chengalpattu,730
+Tamil Nadu,Ranipet,731
+Tamil Nadu,Tirupathur,732
+Tamil Nadu,Tenkasi,733
+Tripura,Dhalai,269
+Tripura,North Tripura,270
+Tripura,South Tripura,271
+Tripura,West Tripura,272
+Tripura,Khowai,652
+Tripura,Sepahijala,653
+Tripura,Gomati,654
+Tripura,Unakoti,655
+Telangana,Adilabad,501
+Telangana,Hyderabad,507
+Telangana,Karimnagar,508
+Telangana,Khammam,509
+Telangana,Mahabubnagar,512
+Telangana,Medak,513
+Telangana,Nalgonda,514
+Telangana,Nizamabad,516
+Telangana,Ranga Reddy,518
+Telangana,Warangal,522
+Telangana,Nirmal,680
+Telangana,Jagitial,681
+Telangana,Peddapalli,682
+Telangana,Rajanna Sircilla,683
+Telangana,Mancherial,684
+Telangana,Kamareddy,685
+Telangana,Hanumakonda,686
+Telangana,Jayashankar Bhupalapally,687
+Telangana,Mahabubabad,688
+Telangana,Jangoan,689
+Telangana,Bhadradri Kothagudem,690
+Telangana,Sangareddy,691
+Telangana,Siddipet,692
+Telangana,Wanaparthy,693
+Telangana,Nagarkurnool,694
+Telangana,Jogulamba Gadwal,695
+Telangana,Suryapet,696
+Telangana,Yadadri Bhuvanagiri,697
+Telangana,Vikarabad,698
+Telangana,Kumuram Bheem Asifabad,699
+Telangana,Medchal Malkajgiri,700
+Telangana,Mulugu,720
+Telangana,Narayanpet,721
+Uttarakhand,Almora,045
+Uttarakhand,Bageshwar,046
+Uttarakhand,Chamoli,047
+Uttarakhand,Champawat,048
+Uttarakhand,Dehradun,049
+Uttarakhand,Haridwar,050
+Uttarakhand,Nainital,051
+Uttarakhand,Pauri Garhwal,052
+Uttarakhand,Pithoragarh,053
+Uttarakhand,Rudra Prayag,054
+Uttarakhand,Tehri Garhwal,055
+Uttarakhand,Udam Singh Nagar,056
+Uttarakhand,Uttar Kashi,057
+Uttar Pradesh,Agra,118
+Uttar Pradesh,Aligarh,119
+Uttar Pradesh,Prayagraj,120
+Uttar Pradesh,Ambedkar Nagar,121
+Uttar Pradesh,Auraiya,122
+Uttar Pradesh,Azamgarh,123
+Uttar Pradesh,Baghpat,124
+Uttar Pradesh,Bahraich,125
+Uttar Pradesh,Ballia,126
+Uttar Pradesh,Balrampur,127
+Uttar Pradesh,Banda,128
+Uttar Pradesh,Barabanki,129
+Uttar Pradesh,Bareilly,130
+Uttar Pradesh,Basti,131
+Uttar Pradesh,Bijnor,132
+Uttar Pradesh,Budaun,133
+Uttar Pradesh,Bulandshahr,134
+Uttar Pradesh,Chandauli,135
+Uttar Pradesh,Chitrakoot,136
+Uttar Pradesh,Deoria,137
+Uttar Pradesh,Etah,138
+Uttar Pradesh,Etawah,139
+Uttar Pradesh,Ayodhya,140
+Uttar Pradesh,Farrukhabad,141
+Uttar Pradesh,Fatehpur,142
+Uttar Pradesh,Firozabad,143
+Uttar Pradesh,Gautam Buddha Nagar,144
+Uttar Pradesh,Ghaziabad,145
+Uttar Pradesh,Ghazipur,146
+Uttar Pradesh,Gonda,147
+Uttar Pradesh,Gorakhpur,148
+Uttar Pradesh,Hamirpur,149
+Uttar Pradesh,Hardoi,150
+Uttar Pradesh,Jalaun,151
+Uttar Pradesh,Jaunpur,152
+Uttar Pradesh,Jhansi,153
+Uttar Pradesh,Amroha,154
+Uttar Pradesh,Kannauj,155
+Uttar Pradesh,Kanpur Dehat,156
+Uttar Pradesh,Kanpur Nagar,157
+Uttar Pradesh,Kaushambi,158
+Uttar Pradesh,Kheri,159
+Uttar Pradesh,Kushi Nagar,160
+Uttar Pradesh,Lalitpur,161
+Uttar Pradesh,Lucknow,162
+Uttar Pradesh,Hathras,163
+Uttar Pradesh,Maharajganj,164
+Uttar Pradesh,Mahoba,165
+Uttar Pradesh,Mainpuri,166
+Uttar Pradesh,Mathura,167
+Uttar Pradesh,Mau,168
+Uttar Pradesh,Meerut,169
+Uttar Pradesh,Mirzapur,170
+Uttar Pradesh,Moradabad,171
+Uttar Pradesh,Muzaffarnagar,172
+Uttar Pradesh,Pilibhit,173
+Uttar Pradesh,Pratapgarh,174
+Uttar Pradesh,Rae Bareli,175
+Uttar Pradesh,Rampur,176
+Uttar Pradesh,Saharanpur,177
+Uttar Pradesh,Sant Kabeer Nagar,178
+Uttar Pradesh,Bhadohi,179
+Uttar Pradesh,Shahjahanpur,180
+Uttar Pradesh,Shravasti,181
+West Bengal,Dinajpur Uttar,311
+West Bengal,Hooghly,312
+West Bengal,Howrah,313
+West Bengal,Jalpaiguri,314
+West Bengal,Kolkata,315
+West Bengal,Maldah,316
+West Bengal,Medinipur East,317
+West Bengal,Medinipur West,318
+West Bengal,Murshidabad,319
+West Bengal,Nadia,320
+West Bengal,Purulia,321
+West Bengal,Alipurduar,664
+West Bengal,Kalimpong,702
+West Bengal,Jhargram,703
+West Bengal,Paschim Bardhaman,704
+Jammu & Kashmir,Mirpur,999
+Jammu & Kashmir,Muzaffarabad,999
+Maharashtra,Mumbai,482

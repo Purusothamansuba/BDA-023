@@ -1,0 +1,448 @@
+row_idx,ICRISAT_State,ICRISAT_District,Match_Type,Match_Status,NWIC_Codes,n_polygons,missing_codes,geometry_status
+0,Andhra Pradesh,Srikakulam,exact,approved,519,1,,resolved
+1,Andhra Pradesh,East Godavari,exact,approved,505,1,,resolved
+2,Andhra Pradesh,West Godavari,exact,approved,523,1,,resolved
+3,Andhra Pradesh,Krishna,exact,approved,510,1,,resolved
+4,Andhra Pradesh,Guntur,exact,approved,506,1,,resolved
+5,Andhra Pradesh,Kurnool,exact,approved,511,1,,resolved
+6,Andhra Pradesh,Anantapur,exact,approved,502,1,,resolved
+7,Andhra Pradesh,Chittoor,exact,approved,503,1,,resolved
+8,Andhra Pradesh,Vizianagaram,exact,approved,521,1,,resolved
+9,Andhra Pradesh,Prakasam,exact,approved,517,1,,resolved
+10,Bihar,Muzaffarpur,exact,approved,208,1,,resolved
+11,Bihar,Darbhanga,exact,approved,195,1,,resolved
+12,Bihar,Saharsa,exact,approved,216,1,,resolved
+13,Bihar,Saran,exact,approved,218,1,,resolved
+14,Bihar,Patna,exact,approved,212,1,,resolved
+15,Bihar,Bhagalpur,exact,approved,192,1,,resolved
+16,Bihar,Gaya,exact,approved,196,1,,resolved
+17,Bihar,Nalanda,exact,approved,209,1,,resolved
+18,Bihar,Nawada,exact,approved,210,1,,resolved
+19,Bihar,Aurangabad,exact,approved,189,1,,resolved
+20,Bihar,Bhojpur,exact,approved,193,1,,resolved
+21,Bihar,Rohtas,exact,approved,215,1,,resolved
+22,Bihar,Siwan,exact,approved,222,1,,resolved
+23,Bihar,Gopalganj,exact,approved,197,1,,resolved
+24,Bihar,Vaishali,exact,approved,224,1,,resolved
+25,Bihar,Sitamarhi,exact,approved,221,1,,resolved
+26,Bihar,Madhubani,exact,approved,206,1,,resolved
+27,Bihar,Samastipur,exact,approved,217,1,,resolved
+28,Bihar,Begusarai,exact,approved,191,1,,resolved
+29,Bihar,Katihar,exact,approved,201,1,,resolved
+30,Bihar,Jehanabad,exact,approved,199,1,,resolved
+31,Bihar,Madhepura,exact,approved,205,1,,resolved
+32,Bihar,Khagaria,exact,approved,202,1,,resolved
+33,Bihar,Araria,exact,approved,188,1,,resolved
+34,Bihar,Kishanganj,exact,approved,203,1,,resolved
+35,Bihar,Buxar,exact,approved,194,1,,resolved
+36,Bihar,Banka,exact,approved,190,1,,resolved
+37,Bihar,Jamui,exact,approved,198,1,,resolved
+38,Bihar,Supaul,exact,approved,223,1,,resolved
+39,Bihar,Lakhisarai,exact,approved,204,1,,resolved
+40,Bihar,Sheohar,exact,approved,220,1,,resolved
+41,Gujarat,Amreli,exact,approved,439,1,,resolved
+42,Gujarat,Banaskantha,exact,approved,441,1,,resolved
+43,Gujarat,Bharuch,exact,approved,442,1,,resolved
+44,Gujarat,Vadodara,exact,approved,461,1,,resolved
+45,Gujarat,Bhavnagar,exact,approved,443,1,,resolved
+46,Gujarat,Valsad,exact,approved,462,1,,resolved
+47,Gujarat,Jamnagar,exact,approved,447,1,,resolved
+48,Gujarat,Junagadh,exact,approved,448,1,,resolved
+49,Gujarat,Kheda,exact,approved,450,1,,resolved
+50,Gujarat,Rajkot,exact,approved,457,1,,resolved
+51,Gujarat,Sabarkantha,exact,approved,458,1,,resolved
+52,Gujarat,Surat,exact,approved,459,1,,resolved
+53,Gujarat,Surendranagar,exact,approved,460,1,,resolved
+54,Gujarat,Gandhinagar,exact,approved,446,1,,resolved
+55,Haryana,Sirsa,exact,approved,74,1,,resolved
+56,Haryana,Bhiwani,exact,approved,59,1,,resolved
+57,Haryana,Jind,exact,approved,65,1,,resolved
+58,Haryana,Mahendragarh,exact,approved,69,1,,resolved
+59,Haryana,Ambala,exact,approved,58,1,,resolved
+60,Haryana,Karnal,exact,approved,67,1,,resolved
+61,Haryana,Kurukshetra,exact,approved,68,1,,resolved
+62,Haryana,Rohtak,exact,approved,73,1,,resolved
+63,Haryana,Faridabad,exact,approved,60,1,,resolved
+64,Haryana,Yamunanagar,exact,approved,76,1,,resolved
+65,Haryana,Kaithal,exact,approved,66,1,,resolved
+66,Haryana,Panipat,exact,approved,71,1,,resolved
+67,Haryana,Rewari,exact,approved,72,1,,resolved
+68,Haryana,Panchkula,exact,approved,70,1,,resolved
+69,Karnataka,Kolar,exact,approved,542,1,,resolved
+70,Karnataka,Mandya,exact,approved,544,1,,resolved
+71,Karnataka,Hassan,exact,approved,539,1,,resolved
+72,Karnataka,Chitradurga,exact,approved,533,1,,resolved
+73,Karnataka,Dharwad,exact,approved,536,1,,resolved
+74,Karnataka,Bidar,exact,approved,529,1,,resolved
+75,Karnataka,Raichur,exact,approved,546,1,,resolved
+76,Karnataka,Dakshina Kannada,exact,approved,534,1,,resolved
+77,Karnataka,Uttara Kannada,exact,approved,550,1,,resolved
+78,Karnataka,Kodagu,exact,approved,541,1,,resolved
+79,Madhya Pradesh,Jabalpur,exact,approved,411,1,,resolved
+80,Madhya Pradesh,Balaghat,exact,approved,392,1,,resolved
+81,Madhya Pradesh,Chhindwara,exact,approved,399,1,,resolved
+82,Madhya Pradesh,Narsinghpur,exact,approved,418,1,,resolved
+83,Madhya Pradesh,Seoni,exact,approved,428,1,,resolved
+84,Madhya Pradesh,Mandla,exact,approved,415,1,,resolved
+85,Madhya Pradesh,Sagar,exact,approved,425,1,,resolved
+86,Madhya Pradesh,Damoh,exact,approved,400,1,,resolved
+87,Madhya Pradesh,Tikamgarh,exact,approved,434,1,,resolved
+88,Madhya Pradesh,Chhatarpur,exact,approved,398,1,,resolved
+89,Madhya Pradesh,Panna,exact,approved,420,1,,resolved
+90,Madhya Pradesh,Rewa,exact,approved,424,1,,resolved
+91,Madhya Pradesh,Sidhi,exact,approved,433,1,,resolved
+92,Madhya Pradesh,Satna,exact,approved,426,1,,resolved
+93,Madhya Pradesh,Shahdol,exact,approved,429,1,,resolved
+94,Madhya Pradesh,Gwalior,exact,approved,407,1,,resolved
+95,Madhya Pradesh,Shivpuri,exact,approved,432,1,,resolved
+96,Madhya Pradesh,Guna,exact,approved,406,1,,resolved
+97,Madhya Pradesh,Datia,exact,approved,401,1,,resolved
+98,Madhya Pradesh,Morena,exact,approved,417,1,,resolved
+99,Madhya Pradesh,Bhind,exact,approved,395,1,,resolved
+100,Madhya Pradesh,Indore,exact,approved,410,1,,resolved
+101,Madhya Pradesh,Ratlam,exact,approved,423,1,,resolved
+102,Madhya Pradesh,Ujjain,exact,approved,435,1,,resolved
+103,Madhya Pradesh,Mandsaur,exact,approved,416,1,,resolved
+104,Madhya Pradesh,Dewas,exact,approved,402,1,,resolved
+105,Madhya Pradesh,Dhar,exact,approved,403,1,,resolved
+106,Madhya Pradesh,Jhabua,exact,approved,412,1,,resolved
+107,Madhya Pradesh,Khargone,exact,approved,414,1,,resolved
+108,Madhya Pradesh,Sehore,exact,approved,427,1,,resolved
+109,Madhya Pradesh,Raisen,exact,approved,421,1,,resolved
+110,Madhya Pradesh,Vidisha,exact,approved,437,1,,resolved
+111,Madhya Pradesh,Betul,exact,approved,394,1,,resolved
+112,Madhya Pradesh,Rajgarh,exact,approved,422,1,,resolved
+113,Madhya Pradesh,Shajapur,exact,approved,430,1,,resolved
+114,Madhya Pradesh,Bhopal,exact,approved,396,1,,resolved
+115,Maharashtra,Thane,exact,approved,497,1,,resolved
+116,Maharashtra,Raigad,exact,approved,491,1,,resolved
+117,Maharashtra,Ratnagiri,exact,approved,492,1,,resolved
+118,Maharashtra,Dhule,exact,approved,474,1,,resolved
+119,Maharashtra,Jalgaon,exact,approved,478,1,,resolved
+120,Maharashtra,Ahmednagar,exact,approved,466,1,,resolved
+121,Maharashtra,Pune,exact,approved,490,1,,resolved
+122,Maharashtra,Satara,exact,approved,494,1,,resolved
+123,Maharashtra,Sangli,exact,approved,493,1,,resolved
+124,Maharashtra,Solapur,exact,approved,496,1,,resolved
+125,Maharashtra,Kolhapur,exact,approved,480,1,,resolved
+126,Maharashtra,Aurangabad,exact,approved,469,1,,resolved
+127,Maharashtra,Parbhani,exact,approved,489,1,,resolved
+128,Maharashtra,Beed,exact,approved,470,1,,resolved
+129,Maharashtra,Nanded,exact,approved,485,1,,resolved
+130,Maharashtra,Osmanabad,exact,approved,488,1,,resolved
+131,Maharashtra,Buldhana,exact,approved,472,1,,resolved
+132,Maharashtra,Akola,exact,approved,467,1,,resolved
+133,Maharashtra,Wardha,exact,approved,498,1,,resolved
+134,Maharashtra,Nagpur,exact,approved,484,1,,resolved
+135,Maharashtra,Bhandara,exact,approved,471,1,,resolved
+136,Maharashtra,Chandrapur,exact,approved,473,1,,resolved
+137,Maharashtra,Jalna,exact,approved,479,1,,resolved
+138,Maharashtra,Latur,exact,approved,481,1,,resolved
+139,Maharashtra,Gadchiroli,exact,approved,475,1,,resolved
+140,Maharashtra,Sindhudurg,exact,approved,495,1,,resolved
+141,Punjab,Gurdaspur,exact,approved,32,1,,resolved
+142,Punjab,Amritsar,exact,approved,27,1,,resolved
+143,Punjab,Kapurthala,exact,approved,35,1,,resolved
+144,Punjab,Jalandhar,exact,approved,34,1,,resolved
+145,Punjab,Hoshiarpur,exact,approved,33,1,,resolved
+146,Punjab,Ludhiana,exact,approved,36,1,,resolved
+147,Punjab,Faridkot,exact,approved,29,1,,resolved
+148,Punjab,Sangrur,exact,approved,43,1,,resolved
+149,Punjab,Patiala,exact,approved,41,1,,resolved
+150,Punjab,Mansa,exact,approved,37,1,,resolved
+151,Punjab,Fatehgarh Sahib,exact,approved,30,1,,resolved
+152,Punjab,Moga,exact,approved,38,1,,resolved
+153,Rajasthan,Ajmer,exact,approved,86,1,,resolved
+154,Rajasthan,Alwar,exact,approved,87,1,,resolved
+155,Rajasthan,Banswara,exact,approved,88,1,,resolved
+156,Rajasthan,Barmer,exact,approved,90,1,,resolved
+157,Rajasthan,Bharatpur,exact,approved,91,1,,resolved
+158,Rajasthan,Bhilwara,exact,approved,92,1,,resolved
+159,Rajasthan,Bikaner,exact,approved,93,1,,resolved
+160,Rajasthan,Bundi,exact,approved,94,1,,resolved
+161,Rajasthan,Chittorgarh,exact,approved,95,1,,resolved
+162,Rajasthan,Churu,exact,approved,96,1,,resolved
+163,Rajasthan,Dungarpur,exact,approved,99,1,,resolved
+164,Rajasthan,Ganganagar,exact,approved,100,1,,resolved
+165,Rajasthan,Jaipur,exact,approved,102,1,,resolved
+166,Rajasthan,Jaisalmer,exact,approved,103,1,,resolved
+167,Rajasthan,Jalore,exact,approved,104,1,,resolved
+168,Rajasthan,Jhalawar,exact,approved,105,1,,resolved
+169,Rajasthan,Jhunjhunu,exact,approved,106,1,,resolved
+170,Rajasthan,Jodhpur,exact,approved,107,1,,resolved
+171,Rajasthan,Kota,exact,approved,109,1,,resolved
+172,Rajasthan,Nagaur,exact,approved,110,1,,resolved
+173,Rajasthan,Pali,exact,approved,111,1,,resolved
+174,Rajasthan,Sikar,exact,approved,114,1,,resolved
+175,Rajasthan,Sirohi,exact,approved,115,1,,resolved
+176,Rajasthan,Tonk,exact,approved,116,1,,resolved
+177,Rajasthan,Udaipur,exact,approved,117,1,,resolved
+178,Rajasthan,Dholpur,exact,approved,98,1,,resolved
+179,Rajasthan,Baran,exact,approved,89,1,,resolved
+180,Rajasthan,Dausa,exact,approved,97,1,,resolved
+181,Rajasthan,Rajsamand,exact,approved,112,1,,resolved
+182,Rajasthan,Hanumangarh,exact,approved,101,1,,resolved
+183,Tamil Nadu,Salem,exact,approved,584,1,,resolved
+184,Tamil Nadu,Coimbatore,exact,approved,569,1,,resolved
+185,Tamil Nadu,Thanjavur,exact,approved,586,1,,resolved
+186,Tamil Nadu,Madurai,exact,approved,578,1,,resolved
+187,Tamil Nadu,The Nilgiris,exact,approved,587,1,,resolved
+188,Tamil Nadu,Dharmapuri,exact,approved,571,1,,resolved
+189,Tamil Nadu,Pudukkottai,exact,approved,582,1,,resolved
+190,Tamil Nadu,Nagapattinam,exact,approved,579,1,,resolved
+191,Tamil Nadu,Villupuram,exact,approved,596,1,,resolved
+192,Tamil Nadu,Karur,exact,approved,576,1,,resolved
+193,Tamil Nadu,Namakkal,exact,approved,580,1,,resolved
+194,Tamil Nadu,Theni,exact,approved,588,1,,resolved
+195,Tamil Nadu,Thiruvallur,exact,approved,589,1,,resolved
+196,Uttar Pradesh,Saharanpur,exact,approved,177,1,,resolved
+197,Uttar Pradesh,Muzaffarnagar,exact,approved,172,1,,resolved
+198,Uttar Pradesh,Meerut,exact,approved,169,1,,resolved
+199,Uttar Pradesh,Ghaziabad,exact,approved,145,1,,resolved
+200,Uttar Pradesh,Aligarh,exact,approved,119,1,,resolved
+201,Uttar Pradesh,Mathura,exact,approved,167,1,,resolved
+202,Uttar Pradesh,Agra,exact,approved,118,1,,resolved
+203,Uttar Pradesh,Mainpuri,exact,approved,166,1,,resolved
+204,Uttar Pradesh,Etah,exact,approved,138,1,,resolved
+205,Uttar Pradesh,Bareilly,exact,approved,130,1,,resolved
+206,Uttar Pradesh,Budaun,exact,approved,133,1,,resolved
+207,Uttar Pradesh,Moradabad,exact,approved,171,1,,resolved
+208,Uttar Pradesh,Shahjahanpur,exact,approved,180,1,,resolved
+209,Uttar Pradesh,Pilibhit,exact,approved,173,1,,resolved
+210,Uttar Pradesh,Rampur,exact,approved,176,1,,resolved
+211,Uttar Pradesh,Bijnor,exact,approved,132,1,,resolved
+212,Uttar Pradesh,Farrukhabad,exact,approved,141,1,,resolved
+213,Uttar Pradesh,Etawah,exact,approved,139,1,,resolved
+214,Uttar Pradesh,Fatehpur,exact,approved,142,1,,resolved
+215,Uttar Pradesh,Jhansi,exact,approved,153,1,,resolved
+216,Uttar Pradesh,Lalitpur,exact,approved,161,1,,resolved
+217,Uttar Pradesh,Jalaun,exact,approved,151,1,,resolved
+218,Uttar Pradesh,Hamirpur,exact,approved,149,1,,resolved
+219,Uttar Pradesh,Banda,exact,approved,128,1,,resolved
+220,Uttar Pradesh,Varanasi,exact,approved,187,1,,resolved
+221,Uttar Pradesh,Jaunpur,exact,approved,152,1,,resolved
+222,Uttar Pradesh,Ghazipur,exact,approved,146,1,,resolved
+223,Uttar Pradesh,Ballia,exact,approved,126,1,,resolved
+224,Uttar Pradesh,Gorakhpur,exact,approved,148,1,,resolved
+225,Uttar Pradesh,Deoria,exact,approved,137,1,,resolved
+226,Uttar Pradesh,Basti,exact,approved,131,1,,resolved
+227,Uttar Pradesh,Azamgarh,exact,approved,123,1,,resolved
+228,Uttar Pradesh,Lucknow,exact,approved,162,1,,resolved
+229,Uttar Pradesh,Unnao,exact,approved,186,1,,resolved
+230,Uttar Pradesh,Sitapur,exact,approved,183,1,,resolved
+231,Uttar Pradesh,Hardoi,exact,approved,150,1,,resolved
+232,Uttar Pradesh,Kheri,exact,approved,159,1,,resolved
+233,Uttar Pradesh,Gonda,exact,approved,147,1,,resolved
+234,Uttar Pradesh,Bahraich,exact,approved,125,1,,resolved
+235,Uttar Pradesh,Sultanpur,exact,approved,185,1,,resolved
+236,Uttar Pradesh,Pratapgarh,exact,approved,174,1,,resolved
+237,Uttar Pradesh,Barabanki,exact,approved,129,1,,resolved
+238,Uttar Pradesh,Firozabad,exact,approved,143,1,,resolved
+239,Uttar Pradesh,Sonbhadra,exact,approved,184,1,,resolved
+240,Uttar Pradesh,Mau,exact,approved,168,1,,resolved
+241,Uttar Pradesh,Mahoba,exact,approved,165,1,,resolved
+242,Uttar Pradesh,Kanpur Nagar,exact,approved,157,1,,resolved
+243,Uttar Pradesh,Kanpur Dehat,exact,approved,156,1,,resolved
+244,Uttar Pradesh,Ambedkar Nagar,exact,approved,121,1,,resolved
+245,West Bengal,24-Paraganas South,exact,approved,304,1,,resolved
+246,West Bengal,24-Paraganas North,exact,approved,303,1,,resolved
+247,West Bengal,Nadia,exact,approved,320,1,,resolved
+248,West Bengal,Murshidabad,exact,approved,319,1,,resolved
+249,West Bengal,Birbhum,exact,approved,307,1,,resolved
+250,West Bengal,Bankura,exact,approved,305,1,,resolved
+251,West Bengal,Hooghly,exact,approved,312,1,,resolved
+252,West Bengal,Jhargram,exact,approved,703,1,,resolved
+253,West Bengal,Jalpaiguri,exact,approved,314,1,,resolved
+254,West Bengal,Darjeeling,exact,approved,309,1,,resolved
+255,West Bengal,Cooch Behar,exact,approved,308,1,,resolved
+256,West Bengal,Purulia,exact,approved,321,1,,resolved
+257,Chhattisgarh,Durg,exact,approved,378,1,,resolved
+258,Chhattisgarh,Bastar,exact,approved,374,1,,resolved
+259,Chhattisgarh,Raipur,exact,approved,387,1,,resolved
+260,Chhattisgarh,Bilaspur,exact,approved,375,1,,resolved
+261,Chhattisgarh,Raigarh,exact,approved,386,1,,resolved
+262,Chhattisgarh,Surguja,exact,approved,389,1,,resolved
+263,Chhattisgarh,Rajnandgaon,exact,approved,388,1,,resolved
+264,Jharkhand,Hazaribagh,exact,approved,332,1,,resolved
+265,Jharkhand,Dhanbad,exact,approved,325,1,,resolved
+266,Jharkhand,Ranchi,exact,approved,339,1,,resolved
+267,Jharkhand,Giridih,exact,approved,329,1,,resolved
+268,Jharkhand,Godda,exact,approved,330,1,,resolved
+269,Jharkhand,Sahebganj,exact,approved,340,1,,resolved
+270,Jharkhand,Gumla,exact,approved,331,1,,resolved
+271,Jharkhand,Chatra,exact,approved,323,1,,resolved
+272,Jharkhand,Bokaro,exact,approved,322,1,,resolved
+273,Uttarakhand,Nainital,exact,approved,51,1,,resolved
+274,Uttarakhand,Chamoli,exact,approved,47,1,,resolved
+275,Uttarakhand,Uttar Kashi,exact,approved,57,1,,resolved
+276,Uttarakhand,Tehri Garhwal,exact,approved,55,1,,resolved
+277,Uttarakhand,Dehradun,exact,approved,49,1,,resolved
+278,Uttarakhand,Haridwar,exact,approved,50,1,,resolved
+279,Assam,Cachar,exact,approved,282,1,,resolved
+280,Assam,Darrang,exact,approved,283,1,,resolved
+281,Assam,Dibrugarh,exact,approved,286,1,,resolved
+282,Assam,Goalpara,exact,approved,287,1,,resolved
+283,Assam,Kamrup,exact,approved,291,1,,resolved
+284,Assam,Karbi Anglong,exact,approved,292,1,,resolved
+285,Assam,Lakhimpur,exact,approved,295,1,,resolved
+286,Assam,Nagaon,exact,approved,297,1,,resolved
+287,Assam,Barpeta,exact,approved,280,1,,resolved
+288,Assam,Dhubri,exact,approved,285,1,,resolved
+289,Assam,Golaghat,exact,approved,288,1,,resolved
+290,Assam,Jorhat,exact,approved,290,1,,resolved
+291,Assam,Karimganj,exact,approved,293,1,,resolved
+292,Assam,Kokrajhar,exact,approved,294,1,,resolved
+293,Assam,Nalbari,exact,approved,298,1,,resolved
+294,Assam,Sonitpur,exact,approved,301,1,,resolved
+295,Assam,Bongaigaon,exact,approved,281,1,,resolved
+296,Assam,Dhemaji,exact,approved,284,1,,resolved
+297,Assam,Hailakandi,exact,approved,289,1,,resolved
+298,Assam,Marigaon,exact,approved,296,1,,resolved
+299,Assam,Tinsukia,exact,approved,302,1,,resolved
+300,Himachal Pradesh,Chamba,exact,approved,16,1,,resolved
+301,Himachal Pradesh,Hamirpur,exact,approved,17,1,,resolved
+302,Himachal Pradesh,Kangra,exact,approved,18,1,,resolved
+303,Himachal Pradesh,Kinnaur,exact,approved,19,1,,resolved
+304,Himachal Pradesh,Kullu,exact,approved,20,1,,resolved
+305,Himachal Pradesh,Solan,exact,approved,25,1,,resolved
+306,Himachal Pradesh,Mandi,exact,approved,22,1,,resolved
+307,Himachal Pradesh,Shimla,exact,approved,23,1,,resolved
+308,Himachal Pradesh,Sirmaur,exact,approved,24,1,,resolved
+309,Himachal Pradesh,Una,exact,approved,26,1,,resolved
+310,Kerala,Alappuzha,exact,approved,554,1,,resolved
+311,Kerala,Kannur,exact,approved,557,1,,resolved
+312,Kerala,Idukki,exact,approved,556,1,,resolved
+313,Kerala,Kottayam,exact,approved,560,1,,resolved
+314,Kerala,Kozhikode,exact,approved,561,1,,resolved
+315,Kerala,Malappuram,exact,approved,562,1,,resolved
+316,Kerala,Palakkad,exact,approved,563,1,,resolved
+317,Kerala,Kollam,exact,approved,559,1,,resolved
+318,Kerala,Thrissur,exact,approved,566,1,,resolved
+319,Kerala,Thiruvananthapuram,exact,approved,565,1,,resolved
+320,Kerala,Kasaragod,exact,approved,558,1,,resolved
+321,Kerala,Pathanamthitta,exact,approved,564,1,,resolved
+322,Kerala,Wayanad,exact,approved,567,1,,resolved
+323,Telangana,Hyderabad,exact,approved,507,1,,resolved
+324,Telangana,Nizamabad,exact,approved,516,1,,resolved
+325,Telangana,Medak,exact,approved,513,1,,resolved
+326,Telangana,Mahabubnagar,exact,approved,512,1,,resolved
+327,Telangana,Nalgonda,exact,approved,514,1,,resolved
+328,Telangana,Warangal,exact,approved,522,1,,resolved
+329,Telangana,Khammam,exact,approved,509,1,,resolved
+330,Telangana,Karimnagar,exact,approved,508,1,,resolved
+331,Telangana,Adilabad,exact,approved,501,1,,resolved
+332,Telangana,Rangareddy,exact,approved,518,1,,resolved
+333,Andhra Pradesh,Visakhapatnam,spelling,approved,520,1,,resolved
+334,Andhra Pradesh,S.P.S. Nellore,spelling,approved,515,1,,resolved
+335,Andhra Pradesh,Kadapa YSR,uncertain,pending,504,1,,resolved
+336,Bihar,Purnea,spelling,approved,214,1,,resolved
+337,Bihar,Mungair,uncertain,pending,207,1,,resolved
+338,Bihar,Champaran (East),uncertain,pending,213,1,,resolved
+339,Bihar,Champaran (West),uncertain,pending,213,1,,resolved
+340,Bihar,Bhabhua / Kaimur,uncertain,pending,192,1,,resolved
+341,Bihar,Sheikapura,spelling,approved,219,1,,resolved
+342,Gujarat,Ahmedabad,spelling,approved,438,1,,resolved
+343,Gujarat,Dangs,spelling,approved,444,1,,resolved
+344,Gujarat,Kutch,uncertain,pending,442,1,,resolved
+345,Gujarat,Mehsana,spelling,approved,451,1,,resolved
+346,Gujarat,Panchmahal,spelling,approved,454,1,,resolved
+347,Haryana,Hissar,spelling,approved,63,1,,resolved
+348,Haryana,Gurgaon,uncertain,pending,62,1,,resolved
+349,Haryana,Sonepat,spelling,approved,75,1,,resolved
+350,Karnataka,Tumkur,spelling,approved,548,1,,resolved
+351,Karnataka,Mysore,uncertain,pending,545,1,,resolved
+352,Karnataka,Shimoge,uncertain,pending,547,1,,resolved
+353,Karnataka,Chickmagalur,spelling,approved,532,1,,resolved
+354,Karnataka,Bellary,uncertain,pending,528,1,,resolved
+355,Karnataka,Belgaum,uncertain,pending,527,1,,resolved
+356,Karnataka,Bijapur,uncertain,pending,530,1,,resolved
+357,Karnataka,Gulbarga,renamed,approved,538,1,,resolved
+358,Karnataka,Bangalore (Rural),split,pending,526,1,,resolved
+359,Karnataka,Bangalore (Urban),split,pending,525,1,,resolved
+360,Madhya Pradesh,Khandwa,uncertain,pending,408,1,,resolved
+361,Madhya Pradesh,Hoshangabad,renamed,approved,409,1,,resolved
+362,Maharashtra,Nasik,spelling,approved,487,1,,resolved
+363,Maharashtra,Amarawati,spelling,approved,468,1,,resolved
+364,Maharashtra,Yeotmal,uncertain,pending,500,1,,resolved
+365,Orissa,Balasore,uncertain,pending,,0,,missing_geometry
+366,Orissa,Bolangir,uncertain,pending,,0,,missing_geometry
+367,Orissa,Cuttack,uncertain,pending,,0,,missing_geometry
+368,Orissa,Dhenkanal,uncertain,pending,,0,,missing_geometry
+369,Orissa,Ganjam,uncertain,pending,,0,,missing_geometry
+370,Orissa,Kalahandi,uncertain,pending,,0,,missing_geometry
+371,Orissa,Keonjhar,uncertain,pending,,0,,missing_geometry
+372,Orissa,Koraput,uncertain,pending,,0,,missing_geometry
+373,Orissa,Mayurbhanja,uncertain,pending,,0,,missing_geometry
+374,Orissa,Phulbani ( Kandhamal ),uncertain,pending,,0,,missing_geometry
+375,Orissa,Puri,uncertain,pending,,0,,missing_geometry
+376,Orissa,Sambalpur,uncertain,pending,,0,,missing_geometry
+377,Orissa,Sundargarh,uncertain,pending,,0,,missing_geometry
+378,Orissa,Bhadrak,uncertain,pending,,0,,missing_geometry
+379,Orissa,Jagatsinghapur,uncertain,pending,,0,,missing_geometry
+380,Orissa,Jajapur,uncertain,pending,,0,,missing_geometry
+381,Orissa,Kendrapara,uncertain,pending,,0,,missing_geometry
+382,Orissa,Angul,uncertain,pending,,0,,missing_geometry
+383,Orissa,Gajapati,uncertain,pending,,0,,missing_geometry
+384,Orissa,Nuapada,uncertain,pending,,0,,missing_geometry
+385,Orissa,Malkangiri,uncertain,pending,,0,,missing_geometry
+386,Orissa,Nawarangpur,uncertain,pending,,0,,missing_geometry
+387,Orissa,Rayagada,uncertain,pending,,0,,missing_geometry
+388,Orissa,Khurda,uncertain,pending,,0,,missing_geometry
+389,Orissa,Nayagarh,uncertain,pending,,0,,missing_geometry
+390,Orissa,Boudh,uncertain,pending,,0,,missing_geometry
+391,Orissa,Bargarh,uncertain,pending,,0,,missing_geometry
+392,Orissa,Deogarh,uncertain,pending,,0,,missing_geometry
+393,Orissa,Jharsuguda,uncertain,pending,,0,,missing_geometry
+394,Orissa,Sonepur,uncertain,pending,,0,,missing_geometry
+395,Punjab,Roopnagar,spelling,approved,42,1,,resolved
+396,Punjab,Ferozpur,spelling,approved,31,1,,resolved
+397,Punjab,Bhatinda,spelling,approved,28,1,,resolved
+398,Punjab,S.B.S Nagar,spelling,approved,608,1,,resolved
+399,Punjab,Shri Mukatsar Sahib,spelling,approved,39,1,,resolved
+400,Rajasthan,Swami Madhopur,spelling,approved,113,1,,resolved
+401,Tamil Nadu,Chengalpattu MGR / Kancheepuram,split,pending,574 | 730,2,,resolved
+402,Tamil Nadu,South Arcot / Cuddalore,split,pending,570,1,,resolved
+403,Tamil Nadu,North Arcot / Vellore,split,pending,595,1,,resolved
+404,Tamil Nadu,Tiruchirapalli / Trichy,spelling,approved,591,1,,resolved
+405,Tamil Nadu,Ramananthapuram,spelling,approved,583,1,,resolved
+406,Tamil Nadu,Thirunelveli,spelling,approved,592,1,,resolved
+407,Tamil Nadu,Kanyakumari,spelling,approved,575,1,,resolved
+408,Tamil Nadu,Periyar (Erode),uncertain,pending,573,1,,resolved
+409,Tamil Nadu,Dindigul Anna,spelling,approved,572,1,,resolved
+410,Tamil Nadu,Virudhunagar / Kamarajar,uncertain,pending,597,1,,resolved
+411,Tamil Nadu,Sivagangai / Pasumpon,uncertain,pending,585,1,,resolved
+412,Tamil Nadu,Chidambanar / Toothukudi,renamed,pending,,0,,missing_geometry
+413,Tamil Nadu,Thiruvannamalai,spelling,approved,593,1,,resolved
+414,Tamil Nadu,Perambular,spelling,approved,581,1,,resolved
+415,Tamil Nadu,Tiruvarur,spelling,approved,590,1,,resolved
+416,Uttar Pradesh,Buland Shahar,spelling,approved,134,1,,resolved
+417,Uttar Pradesh,Allahabad,renamed,approved,120,1,,resolved
+418,Uttar Pradesh,Mirzpur,spelling,approved,170,1,,resolved
+419,Uttar Pradesh,Rae-Bareily,spelling,approved,175,1,,resolved
+420,Uttar Pradesh,Faizabad,renamed,approved,140,1,,resolved
+421,Uttar Pradesh,Mahrajgani,spelling,approved,164,1,,resolved
+422,Uttar Pradesh,Sidharthnagar,spelling,approved,182,1,,resolved
+423,Uttar Pradesh,Kushi Nagar / Padrauna,uncertain,pending,160,1,,resolved
+424,Uttar Pradesh,Santh Ravi Das Nagar / Bhadoi,uncertain,pending,178,1,,resolved
+425,West Bengal,Burdwan,split,pending,306 | 704,2,,resolved
+426,West Bengal,Malda,spelling,approved,316,1,,resolved
+427,West Bengal,Uttar Dinajpur,uncertain,pending,311,1,,resolved
+428,West Bengal,Dakshin Dinajpur,uncertain,pending,311,1,,resolved
+429,West Bengal,East Midnapore / Purba Midnapore,uncertain,pending,664,1,,resolved
+430,West Bengal,West Midnapore,uncertain,pending,317,1,,resolved
+431,Jharkhand,Santhal Paragana / Dumka,uncertain,pending,341,1,,resolved
+432,Jharkhand,Palamau,spelling,approved,338,1,,resolved
+433,Jharkhand,Devghar / Deogarh,uncertain,pending,324,1,,resolved
+434,Jharkhand,Lohardagga,spelling,approved,336,1,,resolved
+435,Jharkhand,Singhbhum East,uncertain,pending,343,1,,resolved
+436,Jharkhand,Singhbhum West,uncertain,pending,343,1,,resolved
+437,Jharkhand,Gadva / Garhwa,uncertain,pending,328,1,,resolved
+438,Uttarakhand,Almorah,spelling,approved,45,1,,resolved
+439,Uttarakhand,Pithorgarh,spelling,approved,53,1,,resolved
+440,Uttarakhand,Garhwal,uncertain,pending,52,1,,resolved
+441,Uttarakhand,Udham Singh Nagar,spelling,approved,56,1,,resolved
+442,Assam,North Cachar Hil,uncertain,pending,282,1,,resolved
+443,Assam,Sibsagar,spelling,approved,300,1,,resolved
+444,Himachal Pradesh,Bilashpur,spelling,approved,15,1,,resolved
+445,Himachal Pradesh,Lahul & Spiti,spelling,approved,21,1,,resolved
+446,Kerala,Eranakulam,spelling,approved,555,1,,resolved
