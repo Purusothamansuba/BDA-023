@@ -4,6 +4,7 @@ import {
   LineChart, Line, ScatterChart, Scatter, Legend, Cell
 } from "recharts";
 import { LayoutDashboard, Map, Sprout, CloudRain, Search } from "lucide-react";
+import IndiaMap from "./IndiaMap";
 
 const COLORS = ["#2563eb", "#16a34a", "#ea580c", "#9333ea", "#dc2626", "#0891b2"];
 const CROPS = ["RICE", "CHICKPEA", "GROUNDNUT", "PEARL MILLET", "SUGARCANE"];
@@ -18,6 +19,7 @@ const NAV = [
 
 export default function App() {
   const [page, setPage] = useState("overview");
+  const [mapDistrict, setMapDistrict] = useState(null);
   const [crop, setCrop] = useState("RICE");
   const [overview, setOverview] = useState(null);
   const [cropData, setCropData] = useState(null);
@@ -26,6 +28,7 @@ export default function App() {
   const [selectedDist, setSelectedDist] = useState(null);
   const [distDetail, setDistDetail] = useState(null);
   const [clusterFilter, setClusterFilter] = useState("ALL");
+  const [stateFilter, setStateFilter] = useState("ALL");
 
   useEffect(() => {
     fetch("/api/overview").then((r) => r.json()).then(setOverview);
@@ -33,6 +36,8 @@ export default function App() {
 
   useEffect(() => {
     setClusterFilter("ALL");
+    setStateFilter("ALL");
+    setMapDistrict(null);
     fetch(`/api/crops/${encodeURIComponent(crop)}`).then((r) => r.json()).then(setCropData);
     fetch(`/api/climate/${encodeURIComponent(crop)}`).then((r) => r.json()).then(setClimateData);
     fetch(`/api/districts?crop=${encodeURIComponent(crop)}`)
@@ -74,9 +79,8 @@ export default function App() {
           <button
             key={id}
             onClick={() => setPage(id)}
-            className={`flex items-center gap-2 px-4 py-3 text-sm font-medium border-b-2 transition ${
-              page === id ? "border-blue-600 text-blue-600" : "border-transparent text-slate-600 hover:text-slate-900"
-            }`}
+            className={`flex items-center gap-2 px-4 py-3 text-sm font-medium border-b-2 transition ${page === id ? "border-blue-600 text-blue-600" : "border-transparent text-slate-600 hover:text-slate-900"
+              }`}
           >
             <Icon className="w-4 h-4" />
             {label}
@@ -190,23 +194,87 @@ export default function App() {
 
         {page === "geography" && cropData && (
           <div className="space-y-6">
-            <div className="flex items-center gap-4">
-              <label className="text-sm font-medium">Filter Cluster:</label>
-              <select
-                value={clusterFilter}
-                onChange={(e) => setClusterFilter(e.target.value)}
-                className="bg-white border border-slate-300 rounded px-3 py-1.5 text-sm"
-              >
-                <option value="ALL">All Clusters ({cropData.districts.length})</option>
-                {cropData.profiles.map((p) => (
-                  <option key={p.cluster} value={String(p.cluster)}>
-                    Cluster {p.cluster}: {p.cluster_name} ({p.n_districts})
-                  </option>
-                ))}
-              </select>
+            <div className="flex flex-wrap items-center gap-4">
+              <div className="flex items-center gap-2">
+                <label className="text-sm font-medium">State:</label>
+                <select
+                  value={stateFilter}
+                  onChange={(e) => setStateFilter(e.target.value)}
+                  className="bg-white border border-slate-300 rounded px-3 py-1.5 text-sm"
+                >
+                  <option value="ALL">All States</option>
+                  {[...new Set(cropData.districts.map((d) => d["State Name"]))].sort().map((st) => (
+                    <option key={st} value={st}>{st}</option>
+                  ))}
+                </select>
+              </div>
+              <div className="flex items-center gap-2">
+                <label className="text-sm font-medium">Cluster:</label>
+                <select
+                  value={clusterFilter}
+                  onChange={(e) => setClusterFilter(e.target.value)}
+                  className="bg-white border border-slate-300 rounded px-3 py-1.5 text-sm"
+                >
+                  <option value="ALL">All Clusters</option>
+                  {cropData.profiles.map((p) => (
+                    <option key={p.cluster} value={String(p.cluster)}>
+                      Cluster {p.cluster}: {p.cluster_name} ({p.n_districts})
+                    </option>
+                  ))}
+                </select>
+              </div>
             </div>
-            <Card title={`Districts by Cluster — ${crop}`}>
-              <div className="max-h-96 overflow-y-auto">
+
+            <Card title={`District-wise Yield Stability — ${crop}`}>
+              <IndiaMap
+                crop={crop}
+                onDistrictSelect={setMapDistrict}
+              />
+            </Card>
+
+            {mapDistrict && (
+              <Card title="Selected District Details">
+                <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                  <KpiCard
+                    title="District"
+                    value={mapDistrict.district}
+                    sub={mapDistrict.state}
+                  />
+                  <KpiCard
+                    title="Cluster"
+                    value={`Cluster ${mapDistrict.cluster}`}
+                    sub={mapDistrict.cluster_name}
+                  />
+                  <KpiCard
+                    title="Mean Yield"
+                    value={`${Number(mapDistrict.mean_yield).toFixed(1)} Kg/ha`}
+                  />
+                  <KpiCard
+                    title="Detrended CV"
+                    value={Number(mapDistrict.yield_cv).toFixed(3)}
+                  />
+                </div>
+                <div className="mt-4">
+                  <button
+                    onClick={() => {
+                      const match = districtsList.find(
+                        (d) =>
+                          d["Dist Name"].toLowerCase() === String(mapDistrict.district).toLowerCase() &&
+                          d["State Name"].toLowerCase() === String(mapDistrict.state).toLowerCase()
+                      );
+                      if (match) setSelectedDist(match);
+                      setPage("districts");
+                    }}
+                    className="text-sm bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition"
+                  >
+                    View Full Time-Series in District Explorer →
+                  </button>
+                </div>
+              </Card>
+            )}
+
+            <Card title={stateFilter === "ALL" ? `All Districts — ${crop}` : `Districts in ${stateFilter} — ${crop}`}>
+              <div className="max-h-80 overflow-y-auto">
                 <table className="w-full text-sm text-left">
                   <thead className="bg-slate-100 sticky top-0">
                     <tr>
@@ -220,11 +288,28 @@ export default function App() {
                   </thead>
                   <tbody>
                     {cropData.districts
-                      .filter((d) => clusterFilter === "ALL" || String(d.cluster) === clusterFilter)
+                      .filter(
+                        (d) =>
+                          (stateFilter === "ALL" || d["State Name"] === stateFilter) &&
+                          (clusterFilter === "ALL" || String(d.cluster) === clusterFilter)
+                      )
                       .map((d) => (
-                        <tr key={`${d["State Code"]}-${d["Dist Code"]}`} className="border-t border-slate-100">
+                        <tr
+                          key={`${d["State Code"]}-${d["Dist Code"]}`}
+                          onClick={() =>
+                            setMapDistrict({
+                              state: d["State Name"],
+                              district: d["Dist Name"],
+                              cluster: d.cluster,
+                              cluster_name: d.cluster_name,
+                              mean_yield: d.mean_yield,
+                              yield_cv: d.detrended_yield_cv,
+                            })
+                          }
+                          className="border-t border-slate-100 hover:bg-blue-50 cursor-pointer"
+                        >
                           <td className="p-2">{d["State Name"]}</td>
-                          <td className="p-2 font-medium">{d["Dist Name"]}</td>
+                          <td className="p-2 font-medium text-blue-700">{d["Dist Name"]}</td>
                           <td className="p-2">{d.cluster}</td>
                           <td className="p-2 text-xs">{d.cluster_name}</td>
                           <td className="p-2">{d.mean_yield.toFixed(1)}</td>

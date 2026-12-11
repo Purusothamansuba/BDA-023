@@ -7,4 +7,4 @@ boundary_coordinates/district_nwic.GeoJSON
     ./data/processed/district_mapping/icrisat_approved_boundaries.geojson \
     ./data/processed/district_mapping/icrisat_resolved_boundaries.geojson \
     ./data/raw/NASA_POWER/nasa_power_daily.csv \
-    ./data/processed/district_mapping/backups/icrisat_resolved_boundaries_20261210_221246.geojson
+    ./data/processed/district_mapping/backups/icrisat_resolved_boundaries_20261210_221246.geojsonmain/geography/district_nwic.GeoJSON

@@ -8,6 +8,15 @@ MAIN_DIR = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(MAIN_DIR / "config"))
 from season_config import FINAL_K_BY_CROP
 
+
+import json
+from copy import deepcopy
+
+GEOJSON_PATH = MAIN_DIR / "geography/district_boundaries_map.geojson"
+
+with open(GEOJSON_PATH, encoding="utf-8") as f:
+    DISTRICT_GEOJSON = json.load(f)
+
 app = FastAPI(title="BDA-023 Yield Stability Segmentation API", version="1.0.0")
 app.add_middleware(
     CORSMiddleware,
@@ -149,3 +158,19 @@ def get_district_detail(crop: str, state_code: int, dist_code: int):
         "time_series": ts,
         "cluster_peers": peers,
     }
+
+
+@app.get("/api/geography/{crop}")
+def get_geography(crop: str):
+    c = _norm_crop(crop)
+
+    geojson = deepcopy(DISTRICT_GEOJSON)
+
+    for feature in geojson["features"]:
+        properties = feature["properties"]
+
+        properties["selected_crop"] = (
+            properties.get("crop_clusters", {}).get(c)
+        )
+
+    return geojson
