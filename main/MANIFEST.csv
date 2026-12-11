@@ -1,0 +1,58 @@
+file,source_path,rows,columns,size_mb,copy_date
+README.md,generated,,,0.001,2026-12-11 11:05:51
+clustering/k_selection/all_crops_kmeans_metrics.csv,combined dataset/clustering/all_crops_kmeans_metrics.csv,33,4,0.002,2026-12-11 11:05:51
+clustering/k_selection/chickpea_metrics.csv,combined dataset/clustering/chickpea_metrics.csv,9,4,0.0,2026-12-11 11:05:51
+clustering/k_selection/clustering_chickpea_metrics.png,combined dataset/visualization/clustering_chickpea_metrics.png,,,0.067,2026-12-11 11:05:51
+clustering/k_selection/clustering_groundnut_metrics.png,combined dataset/visualization/clustering_groundnut_metrics.png,,,0.072,2026-12-11 11:05:51
+clustering/k_selection/clustering_pearl_millet_metrics.png,combined dataset/visualization/clustering_pearl_millet_metrics.png,,,0.075,2026-12-11 11:05:51
+clustering/k_selection/clustering_rice_metrics.png,combined dataset/visualization/clustering_rice_metrics.png,,,0.07,2026-12-11 11:05:51
+clustering/k_selection/clustering_sugarcane_metrics.png,combined dataset/visualization/clustering_sugarcane_metrics.png,,,0.068,2026-12-11 11:05:51
+clustering/k_selection/groundnut_metrics.csv,combined dataset/clustering/groundnut_metrics.csv,5,4,0.0,2026-12-11 11:05:51
+clustering/k_selection/pearl_millet_metrics.csv,combined dataset/clustering/pearl_millet_metrics.csv,5,4,0.0,2026-12-11 11:05:51
+clustering/k_selection/rice_metrics.csv,combined dataset/clustering/rice_metrics.csv,9,4,0.0,2026-12-11 11:05:51
+clustering/k_selection/sugarcane_metrics.csv,combined dataset/clustering/sugarcane_metrics.csv,5,4,0.0,2026-12-11 11:05:51
+clustering/results/final_chickpea_labelled_districts.csv,combined dataset/clustering/final_chickpea_labelled_districts.csv,251,21,0.069,2026-12-11 11:05:51
+clustering/results/final_chickpea_profiles.csv,combined dataset/clustering/final_chickpea_profiles.csv,4,16,0.001,2026-12-11 11:05:51
+clustering/results/final_groundnut_labelled_districts.csv,combined dataset/clustering/final_groundnut_labelled_districts.csv,209,21,0.061,2026-12-11 11:05:51
+clustering/results/final_groundnut_profiles.csv,combined dataset/clustering/final_groundnut_profiles.csv,3,16,0.001,2026-12-11 11:05:51
+clustering/results/final_pearl_millet_labelled_districts.csv,combined dataset/clustering/final_pearl_millet_labelled_districts.csv,165,21,0.048,2026-12-11 11:05:51
+clustering/results/final_pearl_millet_profiles.csv,combined dataset/clustering/final_pearl_millet_profiles.csv,4,16,0.001,2026-12-11 11:05:51
+clustering/results/final_rice_labelled_districts.csv,combined dataset/clustering/final_rice_labelled_districts.csv,347,21,0.1,2026-12-11 11:05:51
+clustering/results/final_rice_profiles.csv,combined dataset/clustering/final_rice_profiles.csv,4,16,0.001,2026-12-11 11:05:51
+clustering/results/final_sugarcane_labelled_districts.csv,combined dataset/clustering/final_sugarcane_labelled_districts.csv,259,21,0.075,2026-12-11 11:05:51
+clustering/results/final_sugarcane_profiles.csv,combined dataset/clustering/final_sugarcane_profiles.csv,2,17,0.001,2026-12-11 11:05:51
+clustering/scripts/build_district_crop_features.py,scripts/ICRISAT/build_district_crop_features.py,,,0.005,2026-12-11 11:05:51
+clustering/scripts/run_final_clustering.py,scripts/ICRISAT/run_final_clustering.py,,,0.005,2026-12-11 11:05:51
+clustering/scripts/run_kmeans_clustering.py,scripts/ICRISAT/run_kmeans_clustering.py,,,0.005,2026-12-11 11:05:51
+config/season_config.py,config/season_config.py,,,0.002,2026-12-11 11:05:51
+data/crop_panel/icrisat_crop_season_final_v1.parquet,combined dataset/data/icrisat_crop_season_final_v1.parquet,30541,31,2.589,2026-12-11 11:05:51
+data/features/icrisat_district_crop_features_v1.parquet,combined dataset/data/icrisat_district_crop_features_v1.parquet,1231,18,0.119,2026-12-11 11:05:51
+data/master/icrisat_imd_nasa_master_v1.parquet,combined dataset/data/icrisat_imd_nasa_master_v1.parquet,11372,196,7.938,2026-12-11 11:05:51
+docs/dictionaries/master_v1_data_dictionary.csv,combined dataset/text/master_v1_data_dictionary.csv,196,5,0.014,2026-12-11 11:05:51
+docs/dictionaries/v1_data_dictionary.csv,combined dataset/text/v1_data_dictionary.csv,31,4,0.002,2026-12-11 11:05:51
+docs/dictionaries/v1_features_data_dictionary.csv,combined dataset/text/v1_features_data_dictionary.csv,18,4,0.001,2026-12-11 11:05:51
+docs/figures/districts_per_state.png,visualization/ICRISAT_dataset_visualization/districts_per_state.png,,,0.174,2026-12-11 11:05:51
+docs/figures/imd_seasonal_rainfall_boxplot.png,combined dataset/visualization/imd_seasonal_rainfall_boxplot.png,,,0.033,2026-12-11 11:05:51
+docs/figures/mean_crop_yields.png,combined dataset/visualization/mean_crop_yields.png,,,0.026,2026-12-11 11:05:51
+docs/figures/missing_values.png,visualization/ICRISAT_dataset_visualization/missing_values.png,,,0.268,2026-12-11 11:05:51
+docs/figures/records_by_year.png,combined dataset/visualization/records_by_year.png,,,0.048,2026-12-11 11:05:51
+docs/figures/yield_boxplots.png,visualization/ICRISAT_dataset_visualization/yield_boxplots.png,,,0.16,2026-12-11 11:05:51
+docs/figures/yield_correlation.png,visualization/ICRISAT_dataset_visualization/yield_correlation.png,,,0.19,2026-12-11 11:05:51
+docs/figures/yield_distribution_CHICKPEA_YIELD_(Kg_per_ha).png,visualization/ICRISAT_dataset_visualization/yield_distribution_CHICKPEA_YIELD_(Kg_per_ha).png,,,0.069,2026-12-11 11:05:51
+docs/figures/yield_distribution_GROUNDNUT_YIELD_(Kg_per_ha).png,visualization/ICRISAT_dataset_visualization/yield_distribution_GROUNDNUT_YIELD_(Kg_per_ha).png,,,0.083,2026-12-11 11:05:51
+docs/figures/yield_distribution_PEARL_MILLET_YIELD_(Kg_per_ha).png,visualization/ICRISAT_dataset_visualization/yield_distribution_PEARL_MILLET_YIELD_(Kg_per_ha).png,,,0.073,2026-12-11 11:05:51
+docs/figures/yield_distribution_RICE_YIELD_(Kg_per_ha).png,visualization/ICRISAT_dataset_visualization/yield_distribution_RICE_YIELD_(Kg_per_ha).png,,,0.076,2026-12-11 11:05:51
+docs/figures/yield_distribution_SUGARCANE_YIELD_(Kg_per_ha).png,visualization/ICRISAT_dataset_visualization/yield_distribution_SUGARCANE_YIELD_(Kg_per_ha).png,,,0.08,2026-12-11 11:05:51
+docs/figures/yield_trend_CHICKPEA_YIELD_(Kg_per_ha).png,visualization/ICRISAT_dataset_visualization/yield_trend_CHICKPEA_YIELD_(Kg_per_ha).png,,,0.203,2026-12-11 11:05:51
+docs/figures/yield_trend_GROUNDNUT_YIELD_(Kg_per_ha).png,visualization/ICRISAT_dataset_visualization/yield_trend_GROUNDNUT_YIELD_(Kg_per_ha).png,,,0.199,2026-12-11 11:05:51
+docs/figures/yield_trend_PEARL_MILLET_YIELD_(Kg_per_ha).png,visualization/ICRISAT_dataset_visualization/yield_trend_PEARL_MILLET_YIELD_(Kg_per_ha).png,,,0.189,2026-12-11 11:05:51
+docs/figures/yield_trend_RICE_YIELD_(Kg_per_ha).png,visualization/ICRISAT_dataset_visualization/yield_trend_RICE_YIELD_(Kg_per_ha).png,,,0.192,2026-12-11 11:05:51
+docs/figures/yield_trend_SUGARCANE_YIELD_(Kg_per_ha).png,visualization/ICRISAT_dataset_visualization/yield_trend_SUGARCANE_YIELD_(Kg_per_ha).png,,,0.205,2026-12-11 11:05:51
+docs/reports/imd_vs_nasa_agreement.csv,generated,3,5,0.0,2026-12-11 11:05:51
+docs/reports/limitations.md,generated,,,0.001,2026-12-11 11:05:51
+docs/reports/master_v1_build_report.txt,combined dataset/text/master_v1_build_report.txt,,,0.002,2026-12-11 11:05:51
+docs/reports/v1_summary_report.txt,combined dataset/text/v1_summary_report.txt,,,0.002,2026-12-11 11:05:51
+geography/district_boundaries_map.geojson,generated,,,0.0,2026-12-11 11:05:51
+geography/district_match_status.csv,data/processed/district_mapping/district_match_status.csv,514,4,0.024,2026-12-11 11:05:51
+geography/district_nwic.GeoJSON,boundary_coordinates/district_nwic.GeoJSON,,,160.557,2026-12-11 11:05:51
+geography/icrisat_nwic_crosswalk.csv,data/processed/district_mapping/icrisat_nwic_crosswalk.csv,447,7,0.041,2026-12-11 11:05:51

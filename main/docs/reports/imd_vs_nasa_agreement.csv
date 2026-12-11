@@ -1,0 +1,4 @@
+season,n_obs,pearson_r,mean_bias_nasa_minus_imd_mm,mae_mm
+kharif,9745,0.749,-67.4,233.45
+rabi,9365,0.8662,-13.07,54.97
+summer,9745,0.8484,-4.57,38.08

@@ -1,0 +1,19 @@
+column,meaning,unit,source
+State Code,ICRISAT State identifier,integer,ICRISAT
+Dist Code,ICRISAT District identifier,integer,ICRISAT
+State Name,State name,string,ICRISAT
+Dist Name,District name,string,ICRISAT
+Crop,Crop name,string,ICRISAT
+Season,Crop growing season,string,config
+n_years,Number of valid years (>= 18),years,Reference
+mean_yield,Mean crop yield over valid years,Kg/ha,ICRISAT
+detrended_yield_cv,Std of linear-detrended yield residuals / mean_yield,ratio,ICRISAT
+yield_trend_slope,Linear yield trend slope,Kg/ha/yr,ICRISAT
+worst_year_drop_pct,Minimum yield residual / mean_yield,ratio,ICRISAT
+rain_mean,Mean seasonal rainfall,mm,IMD
+rain_cv,Coefficient of variation of seasonal rainfall,ratio,IMD
+temp_mean,Mean seasonal 2m air temperature,deg C,NASA POWER
+hot_days_mean,Mean seasonal count of days >= 35 C,days,NASA POWER
+solar_mean,Mean seasonal solar irradiance,MJ/m2/day,NASA POWER
+rain_yield_corr,"Within-district corr(detrended yield, rainfall anomaly)",r,ICRISAT + IMD
+drought_year_yield_drop,Mean yield residual in driest 25% years / mean_yield,ratio,ICRISAT + IMD

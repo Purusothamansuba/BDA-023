@@ -1,0 +1,32 @@
+column,meaning,unit,source
+State Code,ICRISAT State identifier,integer,ICRISAT
+Dist Code,ICRISAT District identifier,integer,ICRISAT
+State Name,State name,string,ICRISAT
+Dist Name,District name,string,ICRISAT
+Crop,"Crop name (RICE, PEARL MILLET, GROUNDNUT, CHICKPEA)",string,ICRISAT
+Season,Crop growing season (KHARIF or RABI),string,config/season_config.py
+Agricultural Year,Crop year (Rabi Y = Oct-Dec Y + Jan-Mar Y+1),year,ICRISAT / config
+Yield (Kg per ha),"Crop yield (target, strictly > 0)",Kg/ha,ICRISAT
+Area (1000 ha),"Crop area (reference only, strictly > 0)",1000 ha,ICRISAT
+imd_total_rainfall_mm,Seasonal total rainfall,mm,IMD
+imd_max_daily_rainfall_mm,Maximum daily rainfall in season,mm,IMD
+imd_rain_days_2_5mm,Count of rainy days (>= 2.5 mm),days,IMD
+nasa_t2m_mean,Seasonal mean 2m air temperature,deg C,NASA POWER
+nasa_t2m_max_mean,Seasonal mean daily max temperature,deg C,NASA POWER
+nasa_t2m_max_abs,Seasonal absolute max temperature,deg C,NASA POWER
+nasa_t2m_min_mean,Seasonal mean daily min temperature,deg C,NASA POWER
+nasa_t2m_min_abs,Seasonal absolute min temperature,deg C,NASA POWER
+nasa_solar_mean,Seasonal mean solar irradiance (ALLSKY_SFC_SW_DWN),MJ/m2/day,NASA POWER
+nasa_hot_days_35c,Count of days with T2M_MAX >= 35 C,days,NASA POWER
+nasa_diurnal_range_mean,Mean diurnal temperature range (max_mean - min_mean),deg C,NASA POWER
+nasa_diurnal_range_abs,Absolute diurnal temperature range (max_abs - min_abs),deg C,NASA POWER
+nasa_precip_total_mm,NASA seasonal total precipitation (validation only),mm,NASA POWER
+nasa_t2m_mean_clim_mean,District-season climatological mean temperature,deg C,NASA POWER
+nasa_t2m_mean_anom_abs,Temperature anomaly (actual - clim_mean),deg C,NASA POWER
+nasa_t2m_mean_anom_z,Standardized temperature anomaly (z-score),z-score,NASA POWER
+nasa_precip_total_mm_clim_mean,District-season climatological mean precip,mm,NASA POWER
+nasa_precip_total_mm_anom_abs,Precipitation anomaly (actual - clim_mean),mm,NASA POWER
+nasa_precip_total_mm_anom_z,Standardized precipitation anomaly (z-score),z-score,NASA POWER
+has_IMD,Boolean flag: IMD rainfall available,bool,Quality flag
+has_NASA,Boolean flag: NASA POWER weather available,bool,Quality flag
+crop_valid_years,Number of valid years for this district-crop (>= 18),years,Quality flag

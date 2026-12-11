@@ -1,0 +1,515 @@
+ICRISAT_State,ICRISAT_District,status,reason
+Andhra Pradesh,Srikakulam,matched,existing_crosswalk
+Andhra Pradesh,East Godavari,matched,existing_crosswalk
+Andhra Pradesh,West Godavari,matched,existing_crosswalk
+Andhra Pradesh,Krishna,matched,existing_crosswalk
+Andhra Pradesh,Guntur,matched,existing_crosswalk
+Andhra Pradesh,Kurnool,matched,existing_crosswalk
+Andhra Pradesh,Anantapur,matched,existing_crosswalk
+Andhra Pradesh,Chittoor,matched,existing_crosswalk
+Andhra Pradesh,Vizianagaram,matched,existing_crosswalk
+Andhra Pradesh,Prakasam,matched,existing_crosswalk
+Bihar,Muzaffarpur,matched,existing_crosswalk
+Bihar,Darbhanga,matched,existing_crosswalk
+Bihar,Saharsa,matched,existing_crosswalk
+Bihar,Saran,matched,existing_crosswalk
+Bihar,Patna,matched,existing_crosswalk
+Bihar,Bhagalpur,matched,existing_crosswalk
+Bihar,Gaya,matched,existing_crosswalk
+Bihar,Nalanda,matched,existing_crosswalk
+Bihar,Nawada,matched,existing_crosswalk
+Bihar,Aurangabad,matched,existing_crosswalk
+Bihar,Bhojpur,matched,existing_crosswalk
+Bihar,Rohtas,matched,existing_crosswalk
+Bihar,Siwan,matched,existing_crosswalk
+Bihar,Gopalganj,matched,existing_crosswalk
+Bihar,Vaishali,matched,existing_crosswalk
+Bihar,Sitamarhi,matched,existing_crosswalk
+Bihar,Madhubani,matched,existing_crosswalk
+Bihar,Samastipur,matched,existing_crosswalk
+Bihar,Begusarai,matched,existing_crosswalk
+Bihar,Katihar,matched,existing_crosswalk
+Bihar,Jehanabad,matched,existing_crosswalk
+Bihar,Madhepura,matched,existing_crosswalk
+Bihar,Khagaria,matched,existing_crosswalk
+Bihar,Araria,matched,existing_crosswalk
+Bihar,Kishanganj,matched,existing_crosswalk
+Bihar,Buxar,matched,existing_crosswalk
+Bihar,Banka,matched,existing_crosswalk
+Bihar,Jamui,matched,existing_crosswalk
+Bihar,Supaul,matched,existing_crosswalk
+Bihar,Lakhisarai,matched,existing_crosswalk
+Bihar,Sheohar,matched,existing_crosswalk
+Gujarat,Amreli,matched,existing_crosswalk
+Gujarat,Banaskantha,matched,existing_crosswalk
+Gujarat,Bharuch,matched,existing_crosswalk
+Gujarat,Vadodara,matched,existing_crosswalk
+Gujarat,Bhavnagar,matched,existing_crosswalk
+Gujarat,Valsad,matched,existing_crosswalk
+Gujarat,Jamnagar,matched,existing_crosswalk
+Gujarat,Junagadh,matched,existing_crosswalk
+Gujarat,Kheda,matched,existing_crosswalk
+Gujarat,Rajkot,matched,existing_crosswalk
+Gujarat,Sabarkantha,matched,existing_crosswalk
+Gujarat,Surat,matched,existing_crosswalk
+Gujarat,Surendranagar,matched,existing_crosswalk
+Gujarat,Gandhinagar,matched,existing_crosswalk
+Haryana,Sirsa,matched,existing_crosswalk
+Haryana,Bhiwani,matched,existing_crosswalk
+Haryana,Jind,matched,existing_crosswalk
+Haryana,Mahendragarh,matched,existing_crosswalk
+Haryana,Ambala,matched,existing_crosswalk
+Haryana,Karnal,matched,existing_crosswalk
+Haryana,Kurukshetra,matched,existing_crosswalk
+Haryana,Rohtak,matched,existing_crosswalk
+Haryana,Faridabad,matched,existing_crosswalk
+Haryana,Yamunanagar,matched,existing_crosswalk
+Haryana,Kaithal,matched,existing_crosswalk
+Haryana,Panipat,matched,existing_crosswalk
+Haryana,Rewari,matched,existing_crosswalk
+Haryana,Panchkula,matched,existing_crosswalk
+Karnataka,Kolar,matched,existing_crosswalk
+Karnataka,Mandya,matched,existing_crosswalk
+Karnataka,Hassan,matched,existing_crosswalk
+Karnataka,Chitradurga,matched,existing_crosswalk
+Karnataka,Dharwad,matched,existing_crosswalk
+Karnataka,Bidar,matched,existing_crosswalk
+Karnataka,Raichur,matched,existing_crosswalk
+Karnataka,Dakshina Kannada,matched,existing_crosswalk
+Karnataka,Uttara Kannada,matched,existing_crosswalk
+Karnataka,Kodagu,matched,existing_crosswalk
+Madhya Pradesh,Jabalpur,matched,existing_crosswalk
+Madhya Pradesh,Balaghat,matched,existing_crosswalk
+Madhya Pradesh,Chhindwara,matched,existing_crosswalk
+Madhya Pradesh,Narsinghpur,matched,existing_crosswalk
+Madhya Pradesh,Seoni,matched,existing_crosswalk
+Madhya Pradesh,Mandla,matched,existing_crosswalk
+Madhya Pradesh,Sagar,matched,existing_crosswalk
+Madhya Pradesh,Damoh,matched,existing_crosswalk
+Madhya Pradesh,Tikamgarh,matched,existing_crosswalk
+Madhya Pradesh,Chhatarpur,matched,existing_crosswalk
+Madhya Pradesh,Panna,matched,existing_crosswalk
+Madhya Pradesh,Rewa,matched,existing_crosswalk
+Madhya Pradesh,Sidhi,matched,existing_crosswalk
+Madhya Pradesh,Satna,matched,existing_crosswalk
+Madhya Pradesh,Shahdol,matched,existing_crosswalk
+Madhya Pradesh,Gwalior,matched,existing_crosswalk
+Madhya Pradesh,Shivpuri,matched,existing_crosswalk
+Madhya Pradesh,Guna,matched,existing_crosswalk
+Madhya Pradesh,Datia,matched,existing_crosswalk
+Madhya Pradesh,Morena,matched,existing_crosswalk
+Madhya Pradesh,Bhind,matched,existing_crosswalk
+Madhya Pradesh,Indore,matched,existing_crosswalk
+Madhya Pradesh,Ratlam,matched,existing_crosswalk
+Madhya Pradesh,Ujjain,matched,existing_crosswalk
+Madhya Pradesh,Mandsaur,matched,existing_crosswalk
+Madhya Pradesh,Dewas,matched,existing_crosswalk
+Madhya Pradesh,Dhar,matched,existing_crosswalk
+Madhya Pradesh,Jhabua,matched,existing_crosswalk
+Madhya Pradesh,Khargone,matched,existing_crosswalk
+Madhya Pradesh,Sehore,matched,existing_crosswalk
+Madhya Pradesh,Raisen,matched,existing_crosswalk
+Madhya Pradesh,Vidisha,matched,existing_crosswalk
+Madhya Pradesh,Betul,matched,existing_crosswalk
+Madhya Pradesh,Rajgarh,matched,existing_crosswalk
+Madhya Pradesh,Shajapur,matched,existing_crosswalk
+Madhya Pradesh,Bhopal,matched,existing_crosswalk
+Maharashtra,Thane,matched,existing_crosswalk
+Maharashtra,Raigad,matched,existing_crosswalk
+Maharashtra,Ratnagiri,matched,existing_crosswalk
+Maharashtra,Dhule,matched,existing_crosswalk
+Maharashtra,Jalgaon,matched,existing_crosswalk
+Maharashtra,Ahmednagar,matched,existing_crosswalk
+Maharashtra,Pune,matched,existing_crosswalk
+Maharashtra,Satara,matched,existing_crosswalk
+Maharashtra,Sangli,matched,existing_crosswalk
+Maharashtra,Solapur,matched,existing_crosswalk
+Maharashtra,Kolhapur,matched,existing_crosswalk
+Maharashtra,Aurangabad,matched,existing_crosswalk
+Maharashtra,Parbhani,matched,existing_crosswalk
+Maharashtra,Beed,matched,existing_crosswalk
+Maharashtra,Nanded,matched,existing_crosswalk
+Maharashtra,Osmanabad,matched,existing_crosswalk
+Maharashtra,Buldhana,matched,existing_crosswalk
+Maharashtra,Akola,matched,existing_crosswalk
+Maharashtra,Wardha,matched,existing_crosswalk
+Maharashtra,Nagpur,matched,existing_crosswalk
+Maharashtra,Bhandara,matched,existing_crosswalk
+Maharashtra,Chandrapur,matched,existing_crosswalk
+Maharashtra,Jalna,matched,existing_crosswalk
+Maharashtra,Latur,matched,existing_crosswalk
+Maharashtra,Gadchiroli,matched,existing_crosswalk
+Maharashtra,Sindhudurg,matched,existing_crosswalk
+Punjab,Gurdaspur,matched,existing_crosswalk
+Punjab,Amritsar,matched,existing_crosswalk
+Punjab,Kapurthala,matched,existing_crosswalk
+Punjab,Jalandhar,matched,existing_crosswalk
+Punjab,Hoshiarpur,matched,existing_crosswalk
+Punjab,Ludhiana,matched,existing_crosswalk
+Punjab,Faridkot,matched,existing_crosswalk
+Punjab,Sangrur,matched,existing_crosswalk
+Punjab,Patiala,matched,existing_crosswalk
+Punjab,Mansa,matched,existing_crosswalk
+Punjab,Fatehgarh Sahib,matched,existing_crosswalk
+Punjab,Moga,matched,existing_crosswalk
+Rajasthan,Ajmer,matched,existing_crosswalk
+Rajasthan,Alwar,matched,existing_crosswalk
+Rajasthan,Banswara,matched,existing_crosswalk
+Rajasthan,Barmer,matched,existing_crosswalk
+Rajasthan,Bharatpur,matched,existing_crosswalk
+Rajasthan,Bhilwara,matched,existing_crosswalk
+Rajasthan,Bikaner,matched,existing_crosswalk
+Rajasthan,Bundi,matched,existing_crosswalk
+Rajasthan,Chittorgarh,matched,existing_crosswalk
+Rajasthan,Churu,matched,existing_crosswalk
+Rajasthan,Dungarpur,matched,existing_crosswalk
+Rajasthan,Ganganagar,matched,existing_crosswalk
+Rajasthan,Jaipur,matched,existing_crosswalk
+Rajasthan,Jaisalmer,matched,existing_crosswalk
+Rajasthan,Jalore,matched,existing_crosswalk
+Rajasthan,Jhalawar,matched,existing_crosswalk
+Rajasthan,Jhunjhunu,matched,existing_crosswalk
+Rajasthan,Jodhpur,matched,existing_crosswalk
+Rajasthan,Kota,matched,existing_crosswalk
+Rajasthan,Nagaur,matched,existing_crosswalk
+Rajasthan,Pali,matched,existing_crosswalk
+Rajasthan,Sikar,matched,existing_crosswalk
+Rajasthan,Sirohi,matched,existing_crosswalk
+Rajasthan,Tonk,matched,existing_crosswalk
+Rajasthan,Udaipur,matched,existing_crosswalk
+Rajasthan,Dholpur,matched,existing_crosswalk
+Rajasthan,Baran,matched,existing_crosswalk
+Rajasthan,Dausa,matched,existing_crosswalk
+Rajasthan,Rajsamand,matched,existing_crosswalk
+Rajasthan,Hanumangarh,matched,existing_crosswalk
+Tamil Nadu,Salem,matched,existing_crosswalk
+Tamil Nadu,Coimbatore,matched,existing_crosswalk
+Tamil Nadu,Thanjavur,matched,existing_crosswalk
+Tamil Nadu,Madurai,matched,existing_crosswalk
+Tamil Nadu,The Nilgiris,matched,existing_crosswalk
+Tamil Nadu,Dharmapuri,matched,existing_crosswalk
+Tamil Nadu,Pudukkottai,matched,existing_crosswalk
+Tamil Nadu,Nagapattinam,matched,existing_crosswalk
+Tamil Nadu,Villupuram,matched,existing_crosswalk
+Tamil Nadu,Karur,matched,existing_crosswalk
+Tamil Nadu,Namakkal,matched,existing_crosswalk
+Tamil Nadu,Theni,matched,existing_crosswalk
+Tamil Nadu,Thiruvallur,matched,existing_crosswalk
+Uttar Pradesh,Saharanpur,matched,existing_crosswalk
+Uttar Pradesh,Muzaffarnagar,matched,existing_crosswalk
+Uttar Pradesh,Meerut,matched,existing_crosswalk
+Uttar Pradesh,Ghaziabad,matched,existing_crosswalk
+Uttar Pradesh,Aligarh,matched,existing_crosswalk
+Uttar Pradesh,Mathura,matched,existing_crosswalk
+Uttar Pradesh,Agra,matched,existing_crosswalk
+Uttar Pradesh,Mainpuri,matched,existing_crosswalk
+Uttar Pradesh,Etah,matched,existing_crosswalk
+Uttar Pradesh,Bareilly,matched,existing_crosswalk
+Uttar Pradesh,Budaun,matched,existing_crosswalk
+Uttar Pradesh,Moradabad,matched,existing_crosswalk
+Uttar Pradesh,Shahjahanpur,matched,existing_crosswalk
+Uttar Pradesh,Pilibhit,matched,existing_crosswalk
+Uttar Pradesh,Rampur,matched,existing_crosswalk
+Uttar Pradesh,Bijnor,matched,existing_crosswalk
+Uttar Pradesh,Farrukhabad,matched,existing_crosswalk
+Uttar Pradesh,Etawah,matched,existing_crosswalk
+Uttar Pradesh,Fatehpur,matched,existing_crosswalk
+Uttar Pradesh,Jhansi,matched,existing_crosswalk
+Uttar Pradesh,Lalitpur,matched,existing_crosswalk
+Uttar Pradesh,Jalaun,matched,existing_crosswalk
+Uttar Pradesh,Hamirpur,matched,existing_crosswalk
+Uttar Pradesh,Banda,matched,existing_crosswalk
+Uttar Pradesh,Varanasi,matched,existing_crosswalk
+Uttar Pradesh,Jaunpur,matched,existing_crosswalk
+Uttar Pradesh,Ghazipur,matched,existing_crosswalk
+Uttar Pradesh,Ballia,matched,existing_crosswalk
+Uttar Pradesh,Gorakhpur,matched,existing_crosswalk
+Uttar Pradesh,Deoria,matched,existing_crosswalk
+Uttar Pradesh,Basti,matched,existing_crosswalk
+Uttar Pradesh,Azamgarh,matched,existing_crosswalk
+Uttar Pradesh,Lucknow,matched,existing_crosswalk
+Uttar Pradesh,Unnao,matched,existing_crosswalk
+Uttar Pradesh,Sitapur,matched,existing_crosswalk
+Uttar Pradesh,Hardoi,matched,existing_crosswalk
+Uttar Pradesh,Kheri,matched,existing_crosswalk
+Uttar Pradesh,Gonda,matched,existing_crosswalk
+Uttar Pradesh,Bahraich,matched,existing_crosswalk
+Uttar Pradesh,Sultanpur,matched,existing_crosswalk
+Uttar Pradesh,Pratapgarh,matched,existing_crosswalk
+Uttar Pradesh,Barabanki,matched,existing_crosswalk
+Uttar Pradesh,Firozabad,matched,existing_crosswalk
+Uttar Pradesh,Sonbhadra,matched,existing_crosswalk
+Uttar Pradesh,Mau,matched,existing_crosswalk
+Uttar Pradesh,Mahoba,matched,existing_crosswalk
+Uttar Pradesh,Kanpur Nagar,matched,existing_crosswalk
+Uttar Pradesh,Kanpur Dehat,matched,existing_crosswalk
+Uttar Pradesh,Ambedkar Nagar,matched,existing_crosswalk
+West Bengal,24-Paraganas South,matched,existing_crosswalk
+West Bengal,24-Paraganas North,matched,existing_crosswalk
+West Bengal,Nadia,matched,existing_crosswalk
+West Bengal,Murshidabad,matched,existing_crosswalk
+West Bengal,Birbhum,matched,existing_crosswalk
+West Bengal,Bankura,matched,existing_crosswalk
+West Bengal,Hooghly,matched,existing_crosswalk
+West Bengal,Jhargram,matched,existing_crosswalk
+West Bengal,Jalpaiguri,matched,existing_crosswalk
+West Bengal,Darjeeling,matched,existing_crosswalk
+West Bengal,Cooch Behar,matched,existing_crosswalk
+West Bengal,Purulia,matched,existing_crosswalk
+Chhattisgarh,Durg,matched,existing_crosswalk
+Chhattisgarh,Bastar,matched,existing_crosswalk
+Chhattisgarh,Raipur,matched,existing_crosswalk
+Chhattisgarh,Bilaspur,matched,existing_crosswalk
+Chhattisgarh,Raigarh,matched,existing_crosswalk
+Chhattisgarh,Surguja,matched,existing_crosswalk
+Chhattisgarh,Rajnandgaon,matched,existing_crosswalk
+Jharkhand,Hazaribagh,matched,existing_crosswalk
+Jharkhand,Dhanbad,matched,existing_crosswalk
+Jharkhand,Ranchi,matched,existing_crosswalk
+Jharkhand,Giridih,matched,existing_crosswalk
+Jharkhand,Godda,matched,existing_crosswalk
+Jharkhand,Sahebganj,matched,existing_crosswalk
+Jharkhand,Gumla,matched,existing_crosswalk
+Jharkhand,Chatra,matched,existing_crosswalk
+Jharkhand,Bokaro,matched,existing_crosswalk
+Uttarakhand,Nainital,matched,existing_crosswalk
+Uttarakhand,Chamoli,matched,existing_crosswalk
+Uttarakhand,Uttar Kashi,matched,existing_crosswalk
+Uttarakhand,Tehri Garhwal,matched,existing_crosswalk
+Uttarakhand,Dehradun,matched,existing_crosswalk
+Uttarakhand,Haridwar,matched,existing_crosswalk
+Assam,Cachar,matched,existing_crosswalk
+Assam,Darrang,matched,existing_crosswalk
+Assam,Dibrugarh,matched,existing_crosswalk
+Assam,Goalpara,matched,existing_crosswalk
+Assam,Kamrup,matched,existing_crosswalk
+Assam,Karbi Anglong,matched,existing_crosswalk
+Assam,Lakhimpur,matched,existing_crosswalk
+Assam,Nagaon,matched,existing_crosswalk
+Assam,Barpeta,matched,existing_crosswalk
+Assam,Dhubri,matched,existing_crosswalk
+Assam,Golaghat,matched,existing_crosswalk
+Assam,Jorhat,matched,existing_crosswalk
+Assam,Karimganj,matched,existing_crosswalk
+Assam,Kokrajhar,matched,existing_crosswalk
+Assam,Nalbari,matched,existing_crosswalk
+Assam,Sonitpur,matched,existing_crosswalk
+Assam,Bongaigaon,matched,existing_crosswalk
+Assam,Dhemaji,matched,existing_crosswalk
+Assam,Hailakandi,matched,existing_crosswalk
+Assam,Marigaon,matched,existing_crosswalk
+Assam,Tinsukia,matched,existing_crosswalk
+Himachal Pradesh,Chamba,matched,existing_crosswalk
+Himachal Pradesh,Hamirpur,matched,existing_crosswalk
+Himachal Pradesh,Kangra,matched,existing_crosswalk
+Himachal Pradesh,Kinnaur,matched,existing_crosswalk
+Himachal Pradesh,Kullu,matched,existing_crosswalk
+Himachal Pradesh,Solan,matched,existing_crosswalk
+Himachal Pradesh,Mandi,matched,existing_crosswalk
+Himachal Pradesh,Shimla,matched,existing_crosswalk
+Himachal Pradesh,Sirmaur,matched,existing_crosswalk
+Himachal Pradesh,Una,matched,existing_crosswalk
+Kerala,Alappuzha,matched,existing_crosswalk
+Kerala,Kannur,matched,existing_crosswalk
+Kerala,Idukki,matched,existing_crosswalk
+Kerala,Kottayam,matched,existing_crosswalk
+Kerala,Kozhikode,matched,existing_crosswalk
+Kerala,Malappuram,matched,existing_crosswalk
+Kerala,Palakkad,matched,existing_crosswalk
+Kerala,Kollam,matched,existing_crosswalk
+Kerala,Thrissur,matched,existing_crosswalk
+Kerala,Thiruvananthapuram,matched,existing_crosswalk
+Kerala,Kasaragod,matched,existing_crosswalk
+Kerala,Pathanamthitta,matched,existing_crosswalk
+Kerala,Wayanad,matched,existing_crosswalk
+Telangana,Hyderabad,matched,existing_crosswalk
+Telangana,Nizamabad,matched,existing_crosswalk
+Telangana,Medak,matched,existing_crosswalk
+Telangana,Mahabubnagar,matched,existing_crosswalk
+Telangana,Nalgonda,matched,existing_crosswalk
+Telangana,Warangal,matched,existing_crosswalk
+Telangana,Khammam,matched,existing_crosswalk
+Telangana,Karimnagar,matched,existing_crosswalk
+Telangana,Adilabad,matched,existing_crosswalk
+Telangana,Rangareddy,matched,existing_crosswalk
+Andhra Pradesh,Visakhapatnam,matched,existing_crosswalk
+Andhra Pradesh,S.P.S. Nellore,matched,existing_crosswalk
+Andhra Pradesh,Kadapa YSR,matched,existing_crosswalk
+Bihar,Purnea,matched,existing_crosswalk
+Bihar,Mungair,matched,existing_crosswalk
+Bihar,Champaran (East),matched,existing_crosswalk
+Bihar,Champaran (West),matched,existing_crosswalk
+Bihar,Bhabhua / Kaimur,matched,existing_crosswalk
+Bihar,Sheikapura,matched,existing_crosswalk
+Gujarat,Ahmedabad,matched,existing_crosswalk
+Gujarat,Dangs,matched,existing_crosswalk
+Gujarat,Kutch,matched,existing_crosswalk
+Gujarat,Mehsana,matched,existing_crosswalk
+Gujarat,Panchmahal,matched,existing_crosswalk
+Haryana,Hissar,matched,existing_crosswalk
+Haryana,Gurgaon,matched,existing_crosswalk
+Haryana,Sonepat,matched,existing_crosswalk
+Karnataka,Tumkur,matched,existing_crosswalk
+Karnataka,Mysore,matched,existing_crosswalk
+Karnataka,Shimoge,matched,existing_crosswalk
+Karnataka,Chickmagalur,matched,existing_crosswalk
+Karnataka,Bellary,matched,existing_crosswalk
+Karnataka,Belgaum,matched,existing_crosswalk
+Karnataka,Bijapur,matched,existing_crosswalk
+Karnataka,Gulbarga,matched,existing_crosswalk
+Karnataka,Bangalore (Rural),matched,existing_crosswalk
+Karnataka,Bangalore (Urban),matched,existing_crosswalk
+Madhya Pradesh,Khandwa,matched,existing_crosswalk
+Madhya Pradesh,Hoshangabad,matched,existing_crosswalk
+Maharashtra,Nasik,matched,existing_crosswalk
+Maharashtra,Amarawati,matched,existing_crosswalk
+Maharashtra,Yeotmal,matched,existing_crosswalk
+Orissa,Balasore,matched,existing_crosswalk
+Orissa,Bolangir,matched,existing_crosswalk
+Orissa,Cuttack,matched,existing_crosswalk
+Orissa,Dhenkanal,matched,existing_crosswalk
+Orissa,Ganjam,matched,existing_crosswalk
+Orissa,Kalahandi,matched,existing_crosswalk
+Orissa,Keonjhar,matched,existing_crosswalk
+Orissa,Koraput,matched,existing_crosswalk
+Orissa,Mayurbhanja,matched,existing_crosswalk
+Orissa,Phulbani ( Kandhamal ),matched,existing_crosswalk
+Orissa,Puri,matched,existing_crosswalk
+Orissa,Sambalpur,matched,existing_crosswalk
+Orissa,Sundargarh,matched,existing_crosswalk
+Orissa,Bhadrak,matched,existing_crosswalk
+Orissa,Jagatsinghapur,matched,existing_crosswalk
+Orissa,Jajapur,matched,existing_crosswalk
+Orissa,Kendrapara,matched,existing_crosswalk
+Orissa,Angul,matched,existing_crosswalk
+Orissa,Gajapati,matched,existing_crosswalk
+Orissa,Nuapada,matched,existing_crosswalk
+Orissa,Malkangiri,matched,existing_crosswalk
+Orissa,Nawarangpur,matched,existing_crosswalk
+Orissa,Rayagada,matched,existing_crosswalk
+Orissa,Khurda,matched,existing_crosswalk
+Orissa,Nayagarh,matched,existing_crosswalk
+Orissa,Boudh,matched,existing_crosswalk
+Orissa,Bargarh,matched,existing_crosswalk
+Orissa,Deogarh,matched,existing_crosswalk
+Orissa,Jharsuguda,matched,existing_crosswalk
+Orissa,Sonepur,matched,existing_crosswalk
+Punjab,Roopnagar,matched,existing_crosswalk
+Punjab,Ferozpur,matched,existing_crosswalk
+Punjab,Bhatinda,matched,existing_crosswalk
+Punjab,S.B.S Nagar,matched,existing_crosswalk
+Punjab,Shri Mukatsar Sahib,matched,existing_crosswalk
+Rajasthan,Swami Madhopur,matched,existing_crosswalk
+Tamil Nadu,Chengalpattu MGR / Kancheepuram,matched,existing_crosswalk
+Tamil Nadu,South Arcot / Cuddalore,matched,existing_crosswalk
+Tamil Nadu,North Arcot / Vellore,matched,existing_crosswalk
+Tamil Nadu,Tiruchirapalli / Trichy,matched,existing_crosswalk
+Tamil Nadu,Ramananthapuram,matched,existing_crosswalk
+Tamil Nadu,Thirunelveli,matched,existing_crosswalk
+Tamil Nadu,Kanyakumari,matched,existing_crosswalk
+Tamil Nadu,Periyar (Erode),matched,existing_crosswalk
+Tamil Nadu,Dindigul Anna,matched,existing_crosswalk
+Tamil Nadu,Virudhunagar / Kamarajar,matched,existing_crosswalk
+Tamil Nadu,Sivagangai / Pasumpon,matched,existing_crosswalk
+Tamil Nadu,Chidambanar / Toothukudi,matched,existing_crosswalk
+Tamil Nadu,Thiruvannamalai,matched,existing_crosswalk
+Tamil Nadu,Perambular,matched,existing_crosswalk
+Tamil Nadu,Tiruvarur,matched,existing_crosswalk
+Uttar Pradesh,Buland Shahar,matched,existing_crosswalk
+Uttar Pradesh,Allahabad,matched,existing_crosswalk
+Uttar Pradesh,Mirzpur,matched,existing_crosswalk
+Uttar Pradesh,Rae-Bareily,matched,existing_crosswalk
+Uttar Pradesh,Faizabad,matched,existing_crosswalk
+Uttar Pradesh,Mahrajgani,matched,existing_crosswalk
+Uttar Pradesh,Sidharthnagar,matched,existing_crosswalk
+Uttar Pradesh,Kushi Nagar / Padrauna,matched,existing_crosswalk
+Uttar Pradesh,Santh Ravi Das Nagar / Bhadoi,matched,existing_crosswalk
+West Bengal,Burdwan,matched,existing_crosswalk
+West Bengal,Malda,matched,existing_crosswalk
+West Bengal,Uttar Dinajpur,matched,existing_crosswalk
+West Bengal,Dakshin Dinajpur,matched,existing_crosswalk
+West Bengal,East Midnapore / Purba Midnapore,matched,existing_crosswalk
+West Bengal,West Midnapore,matched,existing_crosswalk
+Jharkhand,Santhal Paragana / Dumka,matched,existing_crosswalk
+Jharkhand,Palamau,matched,existing_crosswalk
+Jharkhand,Devghar / Deogarh,matched,existing_crosswalk
+Jharkhand,Lohardagga,matched,existing_crosswalk
+Jharkhand,Singhbhum East,matched,existing_crosswalk
+Jharkhand,Singhbhum West,matched,existing_crosswalk
+Jharkhand,Gadva / Garhwa,matched,existing_crosswalk
+Uttarakhand,Almorah,matched,existing_crosswalk
+Uttarakhand,Pithorgarh,matched,existing_crosswalk
+Uttarakhand,Garhwal,matched,existing_crosswalk
+Uttarakhand,Udham Singh Nagar,matched,existing_crosswalk
+Assam,North Cachar Hil,matched,existing_crosswalk
+Assam,Sibsagar,matched,existing_crosswalk
+Himachal Pradesh,Bilashpur,matched,existing_crosswalk
+Himachal Pradesh,Lahul & Spiti,matched,existing_crosswalk
+Kerala,Eranakulam,matched,existing_crosswalk
+Andhra Pradesh,Kadapa YSR,unmatched,state_not_in_nwic (Andhra Pradesh)
+Assam,North Cachar Hil,unmatched,state_not_in_nwic (Assam)
+Bihar,Bhabhua / Kaimur,unmatched,state_not_in_nwic (Bihar)
+Bihar,Champaran (East),unmatched,state_not_in_nwic (Bihar)
+Bihar,Champaran (West),unmatched,state_not_in_nwic (Bihar)
+Bihar,Mungair,unmatched,state_not_in_nwic (Bihar)
+Gujarat,Kutch,unmatched,state_not_in_nwic (Gujarat)
+Haryana,Gurgaon,unmatched,state_not_in_nwic (Haryana)
+Jharkhand,Devghar / Deogarh,unmatched,state_not_in_nwic (Jharkhand)
+Jharkhand,Gadva / Garhwa,unmatched,state_not_in_nwic (Jharkhand)
+Jharkhand,Santhal Paragana / Dumka,unmatched,state_not_in_nwic (Jharkhand)
+Jharkhand,Singhbhum East,unmatched,state_not_in_nwic (Jharkhand)
+Jharkhand,Singhbhum West,unmatched,state_not_in_nwic (Jharkhand)
+Karnataka,Bangalore (Rural),unmatched,state_not_in_nwic (Karnataka)
+Karnataka,Bangalore (Urban),unmatched,state_not_in_nwic (Karnataka)
+Karnataka,Belgaum,unmatched,state_not_in_nwic (Karnataka)
+Karnataka,Bellary,unmatched,state_not_in_nwic (Karnataka)
+Karnataka,Bijapur,unmatched,state_not_in_nwic (Karnataka)
+Karnataka,Mysore,unmatched,state_not_in_nwic (Karnataka)
+Karnataka,Shimoge,unmatched,state_not_in_nwic (Karnataka)
+Madhya Pradesh,Khandwa,unmatched,state_not_in_nwic (Madhya Pradesh)
+Maharashtra,Yeotmal,unmatched,state_not_in_nwic (Maharashtra)
+Orissa,Angul,unmatched,state_not_in_nwic (Orissa)
+Orissa,Balasore,unmatched,state_not_in_nwic (Orissa)
+Orissa,Bargarh,unmatched,state_not_in_nwic (Orissa)
+Orissa,Bhadrak,unmatched,state_not_in_nwic (Orissa)
+Orissa,Bolangir,unmatched,state_not_in_nwic (Orissa)
+Orissa,Boudh,unmatched,state_not_in_nwic (Orissa)
+Orissa,Cuttack,unmatched,state_not_in_nwic (Orissa)
+Orissa,Deogarh,unmatched,state_not_in_nwic (Orissa)
+Orissa,Dhenkanal,unmatched,state_not_in_nwic (Orissa)
+Orissa,Gajapati,unmatched,state_not_in_nwic (Orissa)
+Orissa,Ganjam,unmatched,state_not_in_nwic (Orissa)
+Orissa,Jagatsinghapur,unmatched,state_not_in_nwic (Orissa)
+Orissa,Jajapur,unmatched,state_not_in_nwic (Orissa)
+Orissa,Jharsuguda,unmatched,state_not_in_nwic (Orissa)
+Orissa,Kalahandi,unmatched,state_not_in_nwic (Orissa)
+Orissa,Kendrapara,unmatched,state_not_in_nwic (Orissa)
+Orissa,Keonjhar,unmatched,state_not_in_nwic (Orissa)
+Orissa,Khurda,unmatched,state_not_in_nwic (Orissa)
+Orissa,Koraput,unmatched,state_not_in_nwic (Orissa)
+Orissa,Malkangiri,unmatched,state_not_in_nwic (Orissa)
+Orissa,Mayurbhanja,unmatched,state_not_in_nwic (Orissa)
+Orissa,Nawarangpur,unmatched,state_not_in_nwic (Orissa)
+Orissa,Nayagarh,unmatched,state_not_in_nwic (Orissa)
+Orissa,Nuapada,unmatched,state_not_in_nwic (Orissa)
+Orissa,Phulbani ( Kandhamal ),unmatched,state_not_in_nwic (Orissa)
+Orissa,Puri,unmatched,state_not_in_nwic (Orissa)
+Orissa,Rayagada,unmatched,state_not_in_nwic (Orissa)
+Orissa,Sambalpur,unmatched,state_not_in_nwic (Orissa)
+Orissa,Sonepur,unmatched,state_not_in_nwic (Orissa)
+Orissa,Sundargarh,unmatched,state_not_in_nwic (Orissa)
+Tamil Nadu,Chengalpattu MGR / Kancheepuram,unmatched,state_not_in_nwic (Tamil Nadu)
+Tamil Nadu,Chidambanar / Toothukudi,unmatched,state_not_in_nwic (Tamil Nadu)
+Tamil Nadu,North Arcot / Vellore,unmatched,state_not_in_nwic (Tamil Nadu)
+Tamil Nadu,Periyar (Erode),unmatched,state_not_in_nwic (Tamil Nadu)
+Tamil Nadu,Sivagangai / Pasumpon,unmatched,state_not_in_nwic (Tamil Nadu)
+Tamil Nadu,South Arcot / Cuddalore,unmatched,state_not_in_nwic (Tamil Nadu)
+Tamil Nadu,Virudhunagar / Kamarajar,unmatched,state_not_in_nwic (Tamil Nadu)
+Uttar Pradesh,Kushi Nagar / Padrauna,unmatched,state_not_in_nwic (Uttar Pradesh)
+Uttar Pradesh,Santh Ravi Das Nagar / Bhadoi,unmatched,state_not_in_nwic (Uttar Pradesh)
+Uttarakhand,Garhwal,unmatched,state_not_in_nwic (Uttarakhand)
+West Bengal,Burdwan,unmatched,state_not_in_nwic (West Bengal)
+West Bengal,Dakshin Dinajpur,unmatched,state_not_in_nwic (West Bengal)
+West Bengal,East Midnapore / Purba Midnapore,unmatched,state_not_in_nwic (West Bengal)
+West Bengal,Uttar Dinajpur,unmatched,state_not_in_nwic (West Bengal)
+West Bengal,West Midnapore,unmatched,state_not_in_nwic (West Bengal)

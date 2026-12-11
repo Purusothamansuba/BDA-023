@@ -1,61 +1,31 @@
-FINAL COMBINED DATASET ANALYSIS (ICRISAT + IMD + NASA POWER)
-================================================================
-Final dataset path : combined dataset/data/icrisat_imd_nasa_final_dataset.parquet
-Total rows         : 29,235
-Total columns      : 147
-Year range         : 1990 - 2015
-Unique states      : 19
-Unique districts   : 378
-IMD feature cols   : 9
-NASA feature cols  : 30
+ICRISAT + IMD + NASA POWER: CROP PANEL (v1, DERIVED FROM MASTER)
+====================================================================
+Source Master  : combined dataset/data/icrisat_imd_nasa_master_v1.parquet
+Output Parquet : combined dataset/data/icrisat_crop_season_final_v1.parquet
+Master rows    : 11,372 | Matched rows (has_imd & has_nasa): 9,745
+Coverage rule  : MIN_CROP_YEARS = 18, MIN_CROP_AREA_1000_HA = 0.05
 
-1. YIELD TARGET COVERAGE & SUMMARY STATS
-----------------------------------------------------------------
-  RICE YIELD (Kg per ha)         | non-null=29157 ( 99.7%) | mean=  1808.0 | median=  1771.0 | std=  1055.4
-  PEARL MILLET YIELD (Kg per ha) | non-null=28083 ( 96.1%) | mean=   622.6 | median=   499.0 | std=   691.9
-  CHICKPEA YIELD (Kg per ha)     | non-null=29121 ( 99.6%) | mean=   685.4 | median=   714.0 | std=   450.5
-  GROUNDNUT YIELD (Kg per ha)    | non-null=28620 ( 97.9%) | mean=   780.1 | median=   804.0 | std=   717.2
-  SUGARCANE YIELD (Kg per ha)    | non-null=28536 ( 97.6%) | mean=  4459.6 | median=  4678.0 | std=  3241.7
+1. FILTERING & DROPPED COUNTS PER CROP
+--------------------------------------------------------------------
+  RICE          (kharif): raw=9,745 | null=  26 | zero/neg=  781 | pos=8,938 | dropped_cov(<18y)= 135 | kept=8,803 rows (347/365 districts)
+  PEARL MILLET  (kharif): raw=9,745 | null= 384 | zero/neg=4,532 | pos=4,829 | dropped_cov(<18y)= 703 | kept=4,126 rows (165/280 districts)
+  GROUNDNUT     (kharif): raw=9,745 | null= 205 | zero/neg=3,744 | pos=5,796 | dropped_cov(<18y)= 557 | kept=5,239 rows (209/289 districts)
+  CHICKPEA      (rabi  ): raw=9,365 | null=  38 | zero/neg=2,465 | pos=6,862 | dropped_cov(<18y)= 833 | kept=6,029 rows (251/342 districts)
+  SUGARCANE     (annual): raw=9,745 | null= 233 | zero/neg=2,378 | pos=7,134 | dropped_cov(<18y)= 790 | kept=6,344 rows (259/339 districts)
 
-2. KEY CLIMATE SUMMARY STATS
-----------------------------------------------------------------
-  imd_total_rainfall_mm_kharif   | non-null=29235 | mean=  884.16 | min=   13.66 | max= 4719.55
-  imd_total_rainfall_mm_rabi     | non-null=29235 | mean=  146.51 | min=    0.00 | max= 1696.93
-  imd_total_rainfall_mm_summer   | non-null=29235 | mean=  110.31 | min=    0.00 | max= 1378.75
-  nasa_precip_total_mm           | non-null=29235 | mean=  351.76 | min=    0.00 | max= 4152.93
-  nasa_t2m_mean                  | non-null=29235 | mean=   25.86 | min=  -15.10 | max=   36.80
-  nasa_t2m_max_abs               | non-null=29235 | mean=   39.87 | min=    0.67 | max=   50.43
-  nasa_solar_mean                | non-null=29235 | mean=   18.95 | min=   10.56 | max=   26.44
+2. FINAL CROP PANEL PROFILE
+--------------------------------------------------------------------
+  Total rows       : 30,541
+  Total columns    : 31
+  Unique districts : 377
+  Unique states    : 19
+  Year range       : 1990 - 2015
+  Duplicate keys   : 0
 
-3. TOP CORRELATIONS WITH EACH CROP YIELD (NUMERIC FEATURES)
-----------------------------------------------------------------
-  [RICE YIELD (Kg per ha)]
-    + RICE PRODUCTION (1000 tons)         : +0.521
-    + NITROGEN CONSUMPTION (tons)         : +0.382
-    + TOTAL FERTILISER CONSUMPTION (tons) : +0.350
-    + SUGARCANE YIELD (Kg per ha)         : +0.341
-    + Autumn OCT-DEC PERCIPITATION (Millimeters): +0.336
-  [PEARL MILLET YIELD (Kg per ha)]
-    + nasa_hot_days_35c_clim_mean         : +0.409
-    + JUNE MAXIMUM TEMPERATURE (Centigrate): +0.356
-    + Rainy JUN-SEP MAXIMUM TEMPERATURE (Centigrate): +0.351
-    + JULY MAXIMUM TEMPERATURE (Centigrate): +0.349
-    + JUNE MINIMUM TEMPERATURE (Centigrate): +0.328
-  [CHICKPEA YIELD (Kg per ha)]
-    + MAY MAXIMUM TEMPERATURE (Centigrate): +0.367
-    + JUNE MAXIMUM TEMPERATURE (Centigrate): +0.353
-    + nasa_hot_days_35c_clim_mean         : +0.326
-    + JUNE MINIMUM TEMPERATURE (Centigrate): +0.321
-    + APRIL MAXIMUM TEMPERATURE (Centigrate): +0.304
-  [GROUNDNUT YIELD (Kg per ha)]
-    + nasa_solar_mean_clim_mean           : +0.414
-    + JUNE WINDSPEED (Meter per second)   : +0.361
-    + Rainy JUN-SEP WINDSPEED (Meter per second): +0.350
-    + Winter JAN-FEB MAXIMUM TEMPERATURE (Centigrate): +0.339
-    + JANUARY MAXIMUM TEMPERATURE (Centigrate): +0.337
-  [SUGARCANE YIELD (Kg per ha)]
-    + TOTAL FERTILISER CONSUMPTION (tons) : +0.367
-    + POTASH CONSUMPTION (tons)           : +0.356
-    + RICE YIELD (Kg per ha)              : +0.341
-    + NITROGEN CONSUMPTION (tons)         : +0.337
-    + GROUNDNUT YIELD (Kg per ha)         : +0.335
+3. CLIMATE RANGES & NULL CHECKS PER CROP
+--------------------------------------------------------------------
+  CHICKPEA      | rows=6,029 | dists=251 | yrs_per_dist=[18..25] | imd_rain=[0.0, 924.2] mm | t2m_mean=[13.0, 27.0] C | nulls=0
+  GROUNDNUT     | rows=5,239 | dists=209 | yrs_per_dist=[18..26] | imd_rain=[13.7, 4719.5] mm | t2m_mean=[21.4, 36.8] C | nulls=0
+  PEARL MILLET  | rows=4,126 | dists=165 | yrs_per_dist=[18..26] | imd_rain=[13.7, 4314.0] mm | t2m_mean=[22.7, 36.8] C | nulls=0
+  RICE          | rows=8,803 | dists=347 | yrs_per_dist=[18..26] | imd_rain=[13.7, 4719.5] mm | t2m_mean=[6.4, 36.8] C | nulls=0
+  SUGARCANE     | rows=6,344 | dists=259 | yrs_per_dist=[18..26] | imd_rain=[53.0, 4429.4] mm | t2m_mean=[16.6, 28.8] C | nulls=0

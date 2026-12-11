@@ -55,6 +55,11 @@ def main() -> None:
 
     cfg = load_season_config(SEASON_CFG_PATH)
     df["season"] = assign_season(df, cfg)
+    df["year"] = np.where(
+        (df["season"] == "rabi") & (df["date"].dt.month.isin([1, 2, 3])),
+        df["date"].dt.year - 1,
+        df["date"].dt.year,
+    )
     df["is_rain_day"] = df["rainfall_mm"] >= 2.5  # IMD rainy-day standard (>= 2.5 mm)
 
     # 1. Audit coverage per district and year

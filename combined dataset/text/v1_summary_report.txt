@@ -1,0 +1,31 @@
+ICRISAT + IMD + NASA POWER: CROP PANEL (v1, DERIVED FROM MASTER)
+====================================================================
+Source Master  : combined dataset/data/icrisat_imd_nasa_master_v1.parquet
+Output Parquet : combined dataset/data/icrisat_crop_season_final_v1.parquet
+Master rows    : 11,372 | Matched rows (has_imd & has_nasa): 9,745
+Coverage rule  : MIN_CROP_YEARS = 18, MIN_CROP_AREA_1000_HA = 0.05
+
+1. FILTERING & DROPPED COUNTS PER CROP
+--------------------------------------------------------------------
+  RICE          (kharif): raw=9,745 | null=  26 | zero/neg=  781 | pos=8,938 | dropped_cov(<18y)= 135 | kept=8,803 rows (347/365 districts)
+  PEARL MILLET  (kharif): raw=9,745 | null= 384 | zero/neg=4,532 | pos=4,829 | dropped_cov(<18y)= 703 | kept=4,126 rows (165/280 districts)
+  GROUNDNUT     (kharif): raw=9,745 | null= 205 | zero/neg=3,744 | pos=5,796 | dropped_cov(<18y)= 557 | kept=5,239 rows (209/289 districts)
+  CHICKPEA      (rabi  ): raw=9,365 | null=  38 | zero/neg=2,465 | pos=6,862 | dropped_cov(<18y)= 833 | kept=6,029 rows (251/342 districts)
+  SUGARCANE     (annual): raw=9,745 | null= 233 | zero/neg=2,378 | pos=7,134 | dropped_cov(<18y)= 790 | kept=6,344 rows (259/339 districts)
+
+2. FINAL CROP PANEL PROFILE
+--------------------------------------------------------------------
+  Total rows       : 30,541
+  Total columns    : 31
+  Unique districts : 377
+  Unique states    : 19
+  Year range       : 1990 - 2015
+  Duplicate keys   : 0
+
+3. CLIMATE RANGES & NULL CHECKS PER CROP
+--------------------------------------------------------------------
+  CHICKPEA      | rows=6,029 | dists=251 | yrs_per_dist=[18..25] | imd_rain=[0.0, 924.2] mm | t2m_mean=[13.0, 27.0] C | nulls=0
+  GROUNDNUT     | rows=5,239 | dists=209 | yrs_per_dist=[18..26] | imd_rain=[13.7, 4719.5] mm | t2m_mean=[21.4, 36.8] C | nulls=0
+  PEARL MILLET  | rows=4,126 | dists=165 | yrs_per_dist=[18..26] | imd_rain=[13.7, 4314.0] mm | t2m_mean=[22.7, 36.8] C | nulls=0
+  RICE          | rows=8,803 | dists=347 | yrs_per_dist=[18..26] | imd_rain=[13.7, 4719.5] mm | t2m_mean=[6.4, 36.8] C | nulls=0
+  SUGARCANE     | rows=6,344 | dists=259 | yrs_per_dist=[18..26] | imd_rain=[53.0, 4429.4] mm | t2m_mean=[16.6, 28.8] C | nulls=0

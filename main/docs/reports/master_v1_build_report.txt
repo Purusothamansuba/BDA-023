@@ -1,0 +1,33 @@
+ICRISAT + IMD + NASA POWER: MASTER DATASET (v1) BUILD REPORT
+====================================================================
+File             : combined dataset/data/icrisat_imd_nasa_master_v1.parquet
+Rows             : 11,372 (matches cleaned ICRISAT: 11,372)
+Columns          : 196
+Duplicate keys   : 0
+Unique districts : 447 total (380 matched, 67 unmatched)
+Unique states    : 20
+Year range       : 1990 - 2015
+Rabi 2015 note   : Values are present in master and flagged via flag_rabi_incomplete=True (excluded from Chickpea panel).
+Sugarcane note   : Sugarcane climate uses the calendar year only; rainfall sensitivity is expected to be weak because of irrigation.
+
+1. NULL RATES BY COLUMN GROUP
+--------------------------------------------------------------------
+  Keys                              :   5 cols | avg null =  0.00%
+  ICRISAT Crops/Inputs (icrisat_)   :  22 cols | avg null =  6.44%
+  ICRISAT Weather (icrisat_wx_)     :  80 cols | avg null =  2.05%
+  IMD Climate (imd_)                :  28 cols | avg null = 14.31%
+  NASA Climate (nasa_)              :  48 cols | avg null = 14.31%
+  Quality & Match Flags (flag_)     :  13 cols | avg null =  0.00%
+
+2. MATCH STATUS COUNTS (DISTRICT-YEARS)
+--------------------------------------------------------------------
+flag_match_status
+matched      9745
+unmatched    1627
+
+3. SEASON-MATCHED IMD vs NASA CORRELATION (MATCHED ROWS)
+--------------------------------------------------------------------
+  kharif  : r = 0.7490 (n=9,745)
+  rabi    : r = 0.8662 (n=9,365)
+  summer  : r = 0.8484 (n=9,745)
+  annual  : r = 0.7787 (n=9,745)

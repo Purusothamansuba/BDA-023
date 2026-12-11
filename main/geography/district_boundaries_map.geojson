@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "district_boundaries_map",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::7755" } },
+"features": [
+
+]
+}

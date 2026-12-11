@@ -67,6 +67,11 @@ def main() -> None:
     df["year"] = df["date"].dt.year
     cfg = load_season_config(SEASON_CFG_PATH)
     df["season"] = assign_season(df, cfg)
+    df["year"] = np.where(
+        (df["season"] == "rabi") & (df["date"].dt.month.isin([1, 2, 3])),
+        df["date"].dt.year - 1,
+        df["date"].dt.year,
+    )
 
     # Agronomic heat/precipitation indicators
     if "T2M_MAX" in df.columns:

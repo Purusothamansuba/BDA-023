@@ -1,0 +1,197 @@
+column,group,source,season_window,null_pct
+State Code,Keys,ICRISAT,N/A,0.0
+Dist Code,Keys,ICRISAT,N/A,0.0
+Year,Keys,ICRISAT,N/A,0.0
+State Name,Keys,ICRISAT,N/A,0.0
+Dist Name,Keys,ICRISAT,N/A,0.0
+icrisat_RICE AREA (1000 ha),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,0.32
+icrisat_RICE PRODUCTION (1000 tons),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,0.3
+icrisat_RICE YIELD (Kg per ha),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,0.32
+icrisat_PEARL MILLET AREA (1000 ha),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,4.33
+icrisat_PEARL MILLET PRODUCTION (1000 tons),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,4.31
+icrisat_PEARL MILLET YIELD (Kg per ha),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,4.34
+icrisat_CHICKPEA AREA (1000 ha),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,0.27
+icrisat_CHICKPEA PRODUCTION (1000 tons),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,0.4
+icrisat_CHICKPEA YIELD (Kg per ha),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,0.4
+icrisat_GROUNDNUT AREA (1000 ha),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,1.85
+icrisat_GROUNDNUT PRODUCTION (1000 tons),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,2.03
+icrisat_GROUNDNUT YIELD (Kg per ha),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,2.06
+icrisat_SUGARCANE AREA (1000 ha),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,2.7
+icrisat_SUGARCANE PRODUCTION (1000 tons),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,2.52
+icrisat_SUGARCANE YIELD (Kg per ha),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,2.71
+icrisat_GROSS CROPPED AREA (1000 ha),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,2.77
+icrisat_NITROGEN CONSUMPTION (tons),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,1.69
+icrisat_PHOSPHATE CONSUMPTION (tons),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,1.69
+icrisat_POTASH CONSUMPTION (tons),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,1.7
+icrisat_TOTAL FERTILISER CONSUMPTION (tons),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,1.69
+icrisat_TOTAL AGRICULTURAL LABOUR POPULATION (1000 Number),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,88.69
+icrisat_GROSS IRRIGATED AREA (1000 ha),ICRISAT Crops/Inputs,ICRISAT,Agricultural Year,14.68
+icrisat_wx_JANUARY MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.15
+icrisat_wx_FEBRUARY MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_MARCH MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_APRIL MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_MAY MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_JUNE MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_JULY MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_AUGUST MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_SEPTEMBER MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_OCTOBER MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_NOVEMBER MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_DECEMBER MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Winter JAN-FEB MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Summer MAR-MAY MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Rainy JUN-SEP MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Autumn OCT-DEC MAXIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_JANUARY MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_FEBRUARY MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_MARCH MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_APRIL MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_MAY MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.15
+icrisat_wx_JUNE MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.15
+icrisat_wx_JULY MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_AUGUST MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_SEPTEMBER MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_OCTOBER MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_NOVEMBER MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_DECEMBER MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Winter JAN-FEB MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Summer MAR-MAY MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Rainy JUN-SEP MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Autumn OCT-DEC MINIMUM TEMPERATURE (Centigrate),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_JANUARY PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_FEBRUARY PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_MARCH PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_APRIL PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_MAY PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_JUNE PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_JULY PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_AUGUST PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_SEPTEMBER PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_OCTOBER PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_NOVEMBER PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_DECEMBER PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Winter JAN-FEB PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Summer MAR-MAY PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Rainy JUN-SEP PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Autumn OCT-DEC PERCIPITATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_JANUARY ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_FEBRUARY ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_MARCH ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_APRIL ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_MAY ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_JUNE ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_JULY ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_AUGUST ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_SEPTEMBER ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_OCTOBER ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_NOVEMBER ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_DECEMBER ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Winter JAN-FEB ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Summer MAR-MAY ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Rainy JUN-SEP ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_Autumn OCT-DEC ACTUAL EVAPOTRANSPIRATION (Millimeters),ICRISAT Weather,ICRISAT,Monthly/Seasonal,1.14
+icrisat_wx_JAN WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_FEB WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_MARCH WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_APRIL WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_MAY WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_JUNE WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_JULY WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_AUG WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_SEPT WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_OCT WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_NOV WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_DEC WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_Winter JAN-FEB WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_Summer MAR-MAY WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_Rainy JUN-SEP WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+icrisat_wx_Autumn OCT-DEC WINDSPEED (Meter per second),ICRISAT Weather,ICRISAT,Monthly/Seasonal,5.68
+imd_rain_total_annual,IMD Climate,IMD,annual,14.31
+imd_rain_total_kharif,IMD Climate,IMD,kharif,14.31
+imd_rain_total_rabi,IMD Climate,IMD,rabi,14.31
+imd_rain_total_summer,IMD Climate,IMD,summer,14.31
+imd_rain_mean_daily_annual,IMD Climate,IMD,annual,14.31
+imd_rain_mean_daily_kharif,IMD Climate,IMD,kharif,14.31
+imd_rain_mean_daily_rabi,IMD Climate,IMD,rabi,14.31
+imd_rain_mean_daily_summer,IMD Climate,IMD,summer,14.31
+imd_rain_max_daily_annual,IMD Climate,IMD,annual,14.31
+imd_rain_max_daily_kharif,IMD Climate,IMD,kharif,14.31
+imd_rain_max_daily_rabi,IMD Climate,IMD,rabi,14.31
+imd_rain_max_daily_summer,IMD Climate,IMD,summer,14.31
+imd_rain_days_2_5mm_annual,IMD Climate,IMD,annual,14.31
+imd_rain_days_2_5mm_kharif,IMD Climate,IMD,kharif,14.31
+imd_rain_days_2_5mm_rabi,IMD Climate,IMD,rabi,14.31
+imd_rain_days_2_5mm_summer,IMD Climate,IMD,summer,14.31
+flag_imd_cov_annual,Flags,Pipeline,N/A,0.0
+flag_imd_cov_kharif,Flags,Pipeline,N/A,0.0
+flag_imd_cov_rabi,Flags,Pipeline,N/A,0.0
+flag_imd_cov_summer,Flags,Pipeline,N/A,0.0
+imd_rain_total_kharif_clim_mean,IMD Climate,IMD,kharif,14.31
+imd_rain_total_kharif_anom_abs,IMD Climate,IMD,kharif,14.31
+imd_rain_total_kharif_anom_z,IMD Climate,IMD,kharif,14.31
+imd_rain_total_rabi_clim_mean,IMD Climate,IMD,rabi,14.31
+imd_rain_total_rabi_anom_abs,IMD Climate,IMD,rabi,14.31
+imd_rain_total_rabi_anom_z,IMD Climate,IMD,rabi,14.31
+imd_rain_total_summer_clim_mean,IMD Climate,IMD,summer,14.31
+imd_rain_total_summer_anom_abs,IMD Climate,IMD,summer,14.31
+imd_rain_total_summer_anom_z,IMD Climate,IMD,summer,14.31
+imd_rain_total_annual_clim_mean,IMD Climate,IMD,annual,14.31
+imd_rain_total_annual_anom_abs,IMD Climate,IMD,annual,14.31
+imd_rain_total_annual_anom_z,IMD Climate,IMD,annual,14.31
+nasa_t2m_mean_annual,NASA Climate,NASA POWER,annual,14.31
+nasa_t2m_mean_kharif,NASA Climate,NASA POWER,kharif,14.31
+nasa_t2m_mean_rabi,NASA Climate,NASA POWER,rabi,14.31
+nasa_t2m_mean_summer,NASA Climate,NASA POWER,summer,14.31
+nasa_t2m_max_mean_annual,NASA Climate,NASA POWER,annual,14.31
+nasa_t2m_max_mean_kharif,NASA Climate,NASA POWER,kharif,14.31
+nasa_t2m_max_mean_rabi,NASA Climate,NASA POWER,rabi,14.31
+nasa_t2m_max_mean_summer,NASA Climate,NASA POWER,summer,14.31
+nasa_t2m_max_abs_annual,NASA Climate,NASA POWER,annual,14.31
+nasa_t2m_max_abs_kharif,NASA Climate,NASA POWER,kharif,14.31
+nasa_t2m_max_abs_rabi,NASA Climate,NASA POWER,rabi,14.31
+nasa_t2m_max_abs_summer,NASA Climate,NASA POWER,summer,14.31
+nasa_t2m_min_mean_annual,NASA Climate,NASA POWER,annual,14.31
+nasa_t2m_min_mean_kharif,NASA Climate,NASA POWER,kharif,14.31
+nasa_t2m_min_mean_rabi,NASA Climate,NASA POWER,rabi,14.31
+nasa_t2m_min_mean_summer,NASA Climate,NASA POWER,summer,14.31
+nasa_t2m_min_abs_annual,NASA Climate,NASA POWER,annual,14.31
+nasa_t2m_min_abs_kharif,NASA Climate,NASA POWER,kharif,14.31
+nasa_t2m_min_abs_rabi,NASA Climate,NASA POWER,rabi,14.31
+nasa_t2m_min_abs_summer,NASA Climate,NASA POWER,summer,14.31
+nasa_solar_mean_annual,NASA Climate,NASA POWER,annual,14.31
+nasa_solar_mean_kharif,NASA Climate,NASA POWER,kharif,14.31
+nasa_solar_mean_rabi,NASA Climate,NASA POWER,rabi,14.31
+nasa_solar_mean_summer,NASA Climate,NASA POWER,summer,14.31
+nasa_hot_days_35c_annual,NASA Climate,NASA POWER,annual,14.31
+nasa_hot_days_35c_kharif,NASA Climate,NASA POWER,kharif,14.31
+nasa_hot_days_35c_rabi,NASA Climate,NASA POWER,rabi,14.31
+nasa_hot_days_35c_summer,NASA Climate,NASA POWER,summer,14.31
+nasa_diurnal_range_mean_annual,NASA Climate,NASA POWER,annual,14.31
+nasa_diurnal_range_mean_kharif,NASA Climate,NASA POWER,kharif,14.31
+nasa_diurnal_range_mean_rabi,NASA Climate,NASA POWER,rabi,14.31
+nasa_diurnal_range_mean_summer,NASA Climate,NASA POWER,summer,14.31
+nasa_precip_total_mm_annual,NASA Climate,NASA POWER,annual,14.31
+nasa_precip_total_mm_kharif,NASA Climate,NASA POWER,kharif,14.31
+nasa_precip_total_mm_rabi,NASA Climate,NASA POWER,rabi,14.31
+nasa_precip_total_mm_summer,NASA Climate,NASA POWER,summer,14.31
+flag_nasa_cov_annual,Flags,Pipeline,N/A,0.0
+flag_nasa_cov_kharif,Flags,Pipeline,N/A,0.0
+flag_nasa_cov_rabi,Flags,Pipeline,N/A,0.0
+flag_nasa_cov_summer,Flags,Pipeline,N/A,0.0
+nasa_t2m_mean_kharif_clim_mean,NASA Climate,NASA POWER,kharif,14.31
+nasa_t2m_mean_kharif_anom_abs,NASA Climate,NASA POWER,kharif,14.31
+nasa_t2m_mean_kharif_anom_z,NASA Climate,NASA POWER,kharif,14.31
+nasa_t2m_mean_rabi_clim_mean,NASA Climate,NASA POWER,rabi,14.31
+nasa_t2m_mean_rabi_anom_abs,NASA Climate,NASA POWER,rabi,14.31
+nasa_t2m_mean_rabi_anom_z,NASA Climate,NASA POWER,rabi,14.31
+nasa_t2m_mean_summer_clim_mean,NASA Climate,NASA POWER,summer,14.31
+nasa_t2m_mean_summer_anom_abs,NASA Climate,NASA POWER,summer,14.31
+nasa_t2m_mean_summer_anom_z,NASA Climate,NASA POWER,summer,14.31
+nasa_t2m_mean_annual_clim_mean,NASA Climate,NASA POWER,annual,14.31
+nasa_t2m_mean_annual_anom_abs,NASA Climate,NASA POWER,annual,14.31
+nasa_t2m_mean_annual_anom_z,NASA Climate,NASA POWER,annual,14.31
+flag_match_status,Flags,Pipeline,N/A,0.0
+flag_match_reason,Flags,Pipeline,N/A,0.0
+flag_has_imd,Flags,Pipeline,N/A,0.0
+flag_has_nasa,Flags,Pipeline,N/A,0.0
+flag_rabi_incomplete,Flags,Pipeline,N/A,0.0
