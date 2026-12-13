@@ -28,11 +28,11 @@ docker run -p 8000:8000 bda-app
 
 ### Docker Repository
 
-- Docker Hub / Registry: `<your-docker-repo-link>`
+- Docker Hub / Registry: `https://hub.docker.com/r/purushothaman491/bda-023`
 
 Pull and run from the repository:
 
 ```bash
-docker pull <your-docker-repo-link>
-docker run -p 8000:8000 <your-docker-repo-link>
+docker pull https://hub.docker.com/r/purushothaman491/bda-023
+docker run -p 8000:8000 https://hub.docker.com/r/purushothaman491/bda-023
 ```
