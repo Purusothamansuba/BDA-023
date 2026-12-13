@@ -1,10 +1,12 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid,
   LineChart, Line, ScatterChart, Scatter, Legend, Cell
 } from "recharts";
-import { LayoutDashboard, Map, Sprout, CloudRain, Search } from "lucide-react";
+import { LayoutDashboard, Map, Sprout, CloudRain, Search, GitCompare, Table, FileDown } from "lucide-react";
 import IndiaMap from "./IndiaMap";
+import CompareView from "./CompareView";
+import DataExplorer from "./DataExplorer";
 
 const COLORS = ["#2563eb", "#16a34a", "#ea580c", "#9333ea", "#dc2626", "#0891b2"];
 const CROPS = ["RICE", "CHICKPEA", "GROUNDNUT", "PEARL MILLET", "SUGARCANE"];
@@ -15,11 +17,14 @@ const NAV = [
   { id: "crops", label: "Crops", icon: Sprout },
   { id: "climate", label: "Climate", icon: CloudRain },
   { id: "districts", label: "Districts", icon: Search },
+  { id: "compare", label: "Compare", icon: GitCompare },
+  { id: "explorer", label: "Data Explorer", icon: Table },
 ];
 
 export default function App() {
   const [page, setPage] = useState("overview");
   const [mapDistrict, setMapDistrict] = useState(null);
+  const mapDetailRef = useRef(null);
   const [crop, setCrop] = useState("RICE");
   const [overview, setOverview] = useState(null);
   const [cropData, setCropData] = useState(null);
@@ -29,9 +34,24 @@ export default function App() {
   const [distDetail, setDistDetail] = useState(null);
   const [clusterFilter, setClusterFilter] = useState("ALL");
   const [stateFilter, setStateFilter] = useState("ALL");
+  const [startYear, setStartYear] = useState(1990);
+  const [endYear, setEndYear] = useState(2015);
+  const [error, setError] = useState(null);
 
   useEffect(() => {
-    fetch("/api/overview").then((r) => r.json()).then(setOverview);
+    if (mapDistrict && mapDetailRef.current) {
+      mapDetailRef.current.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+  }, [mapDistrict]);
+
+  useEffect(() => {
+    fetch("/api/overview")
+      .then((r) => {
+        if (!r.ok) throw new Error("Failed to load overview");
+        return r.json();
+      })
+      .then(setOverview)
+      .catch((e) => setError(e.message));
   }, []);
 
   useEffect(() => {
@@ -57,29 +77,34 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <header className="bg-slate-900 text-white px-6 py-4 flex flex-wrap items-center justify-between gap-4">
-        <div>
-          <h1 className="text-xl font-bold tracking-tight">BDA-023: Yield Stability Segmentation</h1>
-          <p className="text-xs text-slate-300">ICRISAT + IMD + NASA POWER (1990–2015) • Spark MLlib K-Means</p>
+      <header className="bg-slate-950 text-white px-6 py-4 border-b border-slate-800/80 flex flex-wrap items-center justify-between gap-4">
+        <div className="flex items-center gap-3">
+          <div className="w-9 h-9 rounded-xl bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-400 font-bold text-sm">
+            B23
+          </div>
+          <div>
+            <h1 className="text-lg font-bold tracking-tight text-white">Yield Stability Segmentation</h1>
+            <p className="text-xs text-slate-400">ICRISAT · IMD · NASA POWER (1990–2015) · Spark MLlib K-Means</p>
+          </div>
         </div>
-        <div className="flex items-center gap-2">
-          <span className="text-xs text-slate-300">Active Crop:</span>
+        <div className="flex items-center gap-2.5 bg-slate-900/90 px-3 py-1.5 rounded-xl border border-slate-800">
+          <span className="text-xs font-medium text-slate-400">Active Crop</span>
           <select
             value={crop}
             onChange={(e) => setCrop(e.target.value)}
-            className="bg-slate-800 text-white text-sm rounded px-3 py-1.5 border border-slate-700"
+            className="bg-slate-800 text-emerald-300 font-semibold text-xs rounded-lg px-2.5 py-1 border border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500/50"
           >
             {CROPS.map((c) => <option key={c} value={c}>{c}</option>)}
           </select>
         </div>
       </header>
 
-      <nav className="bg-white border-b border-slate-200 px-6 flex gap-2 overflow-x-auto">
+      <nav className="bg-white/95 backdrop-blur border-b border-slate-200/80 px-6 flex gap-1.5 overflow-x-auto sticky top-0 z-20">
         {NAV.map(({ id, label, icon: Icon }) => (
           <button
             key={id}
             onClick={() => setPage(id)}
-            className={`flex items-center gap-2 px-4 py-3 text-sm font-medium border-b-2 transition ${page === id ? "border-blue-600 text-blue-600" : "border-transparent text-slate-600 hover:text-slate-900"
+            className={`flex items-center gap-2 px-3.5 py-3 text-sm font-semibold border-b-2 transition-colors whitespace-nowrap ${page === id ? "border-emerald-600 text-emerald-700" : "border-transparent text-slate-500 hover:text-slate-900"
               }`}
           >
             <Icon className="w-4 h-4" />
@@ -89,6 +114,11 @@ export default function App() {
       </nav>
 
       <main className="flex-1 p-6 max-w-7xl w-full mx-auto space-y-6">
+        {error && (
+          <div className="bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg text-sm">
+            {error} — Ensure the FastAPI backend is running on port 8000.
+          </div>
+        )}
         {page === "overview" && overview && (
           <div className="space-y-6">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -233,7 +263,8 @@ export default function App() {
             </Card>
 
             {mapDistrict && (
-              <Card title="Selected District Details">
+              <div ref={mapDetailRef}>
+                <Card title="Selected District Details">
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                   <KpiCard
                     title="District"
@@ -270,7 +301,8 @@ export default function App() {
                     View Full Time-Series in District Explorer →
                   </button>
                 </div>
-              </Card>
+                </Card>
+              </div>
             )}
 
             <Card title={stateFilter === "ALL" ? `All Districts — ${crop}` : `Districts in ${stateFilter} — ${crop}`}>
@@ -375,24 +407,95 @@ export default function App() {
           </div>
         )}
 
-        {page === "districts" && distDetail && (
+        {page === "districts" && distDetail && (() => {
+          const tsFiltered = (distDetail.time_series || []).filter(
+            (r) => r["Agricultural Year"] >= startYear && r["Agricultural Year"] <= endYear
+          );
+          const avgRain = tsFiltered.length
+            ? tsFiltered.reduce((s, r) => s + (r.imd_total_rainfall_mm || 0), 0) / tsFiltered.length
+            : 0;
+          const droughtThreshold = avgRain * 0.75;
+
+          const exportReport = () => {
+            const d = distDetail.district;
+            const md = [
+              `# District Analytical Report: ${d["Dist Name"]} (${d["State Name"]})`,
+              `- **Crop**: ${crop}`,
+              `- **Period**: ${startYear}–${endYear}`,
+              `- **Assigned Cluster**: Cluster ${d.cluster} (${d.cluster_name})`,
+              `- **Mean Yield**: ${d.mean_yield.toFixed(1)} Kg/ha`,
+              `- **Detrended CV**: ${d.detrended_yield_cv.toFixed(3)}`,
+              `- **Rain-Yield Correlation**: ${d.rain_yield_corr.toFixed(3)}`,
+              `- **Drought Threshold (75% of period mean)**: ${droughtThreshold.toFixed(1)} mm`,
+            ].join("\n");
+            const blob = new Blob([md], { type: "text/markdown;charset=utf-8;" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = `report_${crop.toLowerCase()}_${d["Dist Name"].toLowerCase().replace(/\s+/g, "_")}.md`;
+            a.click();
+            URL.revokeObjectURL(url);
+          };
+
+          const renderDroughtDot = (props) => {
+            const { cx, cy, payload } = props;
+            if (!cx || !cy || !payload) return null;
+            if (payload.imd_total_rainfall_mm < droughtThreshold) {
+              return <circle cx={cx} cy={cy} r={4} fill="#dc2626" stroke="#fff" strokeWidth={1.5} />;
+            }
+            return null;
+          };
+
+          return (
           <div className="space-y-6">
-            <div className="flex flex-wrap items-center gap-4">
-              <label className="text-sm font-medium">Select District:</label>
-              <select
-                value={selectedDist ? `${selectedDist["State Code"]}-${selectedDist["Dist Code"]}` : ""}
-                onChange={(e) => {
-                  const [sc, dc] = e.target.value.split("-").map(Number);
-                  setSelectedDist(districtsList.find((d) => d["State Code"] === sc && d["Dist Code"] === dc));
-                }}
-                className="bg-white border border-slate-300 rounded px-3 py-1.5 text-sm"
-              >
-                {districtsList.map((d) => (
-                  <option key={`${d["State Code"]}-${d["Dist Code"]}`} value={`${d["State Code"]}-${d["Dist Code"]}`}>
-                    {d["State Name"]} — {d["Dist Name"]}
-                  </option>
-                ))}
-              </select>
+            <div className="flex flex-wrap items-center justify-between gap-4 bg-white p-4 rounded-xl border border-slate-200/90 shadow-xs">
+              <div className="flex flex-wrap items-center gap-3">
+                <label className="text-sm font-medium">Select District:</label>
+                <select
+                  value={selectedDist ? `${selectedDist["State Code"]}-${selectedDist["Dist Code"]}` : ""}
+                  onChange={(e) => {
+                    const [sc, dc] = e.target.value.split("-").map(Number);
+                    setSelectedDist(districtsList.find((d) => d["State Code"] === sc && d["Dist Code"] === dc));
+                  }}
+                  className="bg-white border border-slate-300 rounded-lg px-3 py-1.5 text-sm"
+                >
+                  {districtsList.map((d) => (
+                    <option key={`${d["State Code"]}-${d["Dist Code"]}`} value={`${d["State Code"]}-${d["Dist Code"]}`}>
+                      {d["State Name"]} — {d["Dist Name"]}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-4">
+                <div className="flex items-center gap-2 text-xs text-slate-600">
+                  <span className="font-medium">Years:</span>
+                  <input
+                    type="number"
+                    min={1990}
+                    max={endYear}
+                    value={startYear}
+                    onChange={(e) => setStartYear(Math.max(1990, Math.min(endYear, Number(e.target.value))))}
+                    className="w-16 border border-slate-300 rounded px-2 py-1 text-xs tabular-nums"
+                  />
+                  <span>to</span>
+                  <input
+                    type="number"
+                    min={startYear}
+                    max={2015}
+                    value={endYear}
+                    onChange={(e) => setEndYear(Math.min(2015, Math.max(startYear, Number(e.target.value))))}
+                    className="w-16 border border-slate-300 rounded px-2 py-1 text-xs tabular-nums"
+                  />
+                </div>
+                <button
+                  onClick={exportReport}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-900 text-white hover:bg-slate-800 transition"
+                >
+                  <FileDown className="w-3.5 h-3.5" />
+                  Export Report
+                </button>
+              </div>
             </div>
 
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -403,30 +506,45 @@ export default function App() {
             </div>
 
             <div className="grid md:grid-cols-2 gap-6">
-              <Card title="Historical Yield Trend (1990–2015)">
+              <Card title={`Historical Yield Trend (${startYear}–${endYear}) • Red = Drought Year`}>
                 <ResponsiveContainer width="100%" height={260}>
-                  <LineChart data={distDetail.time_series}>
+                  <LineChart data={tsFiltered}>
                     <CartesianGrid strokeDasharray="3 3" />
                     <XAxis dataKey="Agricultural Year" />
                     <YAxis />
                     <Tooltip />
-                    <Line type="monotone" dataKey="Yield (Kg per ha)" stroke="#2563eb" strokeWidth={2} dot={false} />
+                    <Line type="monotone" dataKey="Yield (Kg per ha)" stroke="#2563eb" strokeWidth={2} dot={renderDroughtDot} />
                   </LineChart>
                 </ResponsiveContainer>
               </Card>
-              <Card title="Seasonal Rainfall Trend (mm)">
+              <Card title={`Seasonal Rainfall Trend (mm) • Red = <75% Mean`}>
                 <ResponsiveContainer width="100%" height={260}>
-                  <LineChart data={distDetail.time_series}>
+                  <LineChart data={tsFiltered}>
                     <CartesianGrid strokeDasharray="3 3" />
                     <XAxis dataKey="Agricultural Year" />
                     <YAxis />
                     <Tooltip />
-                    <Line type="monotone" dataKey="imd_total_rainfall_mm" stroke="#0891b2" strokeWidth={2} dot={false} />
+                    <Line type="monotone" dataKey="imd_total_rainfall_mm" stroke="#0891b2" strokeWidth={2} dot={renderDroughtDot} />
                   </LineChart>
                 </ResponsiveContainer>
               </Card>
             </div>
           </div>
+          );
+        })()}
+        {page === "compare" && (
+          <CompareView
+            overview={overview}
+            crop={crop}
+            districts={cropData?.districts || []}
+          />
+        )}
+
+        {page === "explorer" && (
+          <DataExplorer
+            crop={crop}
+            districts={cropData?.districts || []}
+          />
         )}
       </main>
     </div>
@@ -435,9 +553,9 @@ export default function App() {
 
 function KpiCard({ title, value, sub }) {
   return (
-    <div className="bg-white rounded-lg border border-slate-200 p-4 shadow-sm">
-      <div className="text-xs font-medium text-slate-500 uppercase">{title}</div>
-      <div className="text-2xl font-bold mt-1">{value}</div>
+    <div className="bg-white rounded-xl border border-slate-200/90 p-4 shadow-xs hover:shadow-sm transition-shadow">
+      <div className="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">{title}</div>
+      <div className="text-2xl font-bold text-slate-900 mt-1.5 tabular-nums">{value}</div>
       {sub && <div className="text-xs text-slate-500 mt-1">{sub}</div>}
     </div>
   );
@@ -445,8 +563,8 @@ function KpiCard({ title, value, sub }) {
 
 function Card({ title, children }) {
   return (
-    <div className="bg-white rounded-lg border border-slate-200 p-4 shadow-sm">
-      <h2 className="text-sm font-semibold text-slate-800 mb-3">{title}</h2>
+    <div className="bg-white rounded-xl border border-slate-200/90 p-5 shadow-xs">
+      <h2 className="text-sm font-bold text-slate-800 tracking-tight mb-3.5">{title}</h2>
       {children}
     </div>
   );
