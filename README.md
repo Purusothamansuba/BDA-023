@@ -1,5 +1,9 @@
 # BDA Project
 
+## Live Link
+
+[View Live Site](https://bda-023.onrender.com/)
+
 ## Run Commands
 
 ### Backend (FastAPI + Uvicorn)
